@@ -1,15 +1,15 @@
-[1] Config.pm:329> INFO - This is Biber 2.22
-[1] Config.pm:332> INFO - Logfile is 'build/main.blg'
-[513] biber-MSWIN64:342> INFO - === 
-[619] Biber.pm:421> INFO - Reading 'build/main.bcf'
-[1005] Biber.pm:1002> INFO - Found 7 citekeys in bib section 0
-[1066] Biber.pm:4487> INFO - Processing section 0
-[1099] Biber.pm:4680> INFO - Looking for bibtex file 'references.bib' for section 0
-[1249] bibtex.pm:1713> INFO - LaTeX decoding ...
-[1311] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
-[1668] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1668] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1668] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
-[1668] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[1725] bbl.pm:676> INFO - Writing 'build/main.bbl' with encoding 'UTF-8'
-[1750] bbl.pm:779> INFO - Output to build/main.bbl
+[0] Config.pm:329> INFO - This is Biber 2.22
+[0] Config.pm:332> INFO - Logfile is 'build/main.blg'
+[149] biber-MSWIN64:342> INFO - === 
+[195] Biber.pm:421> INFO - Reading 'build/main.bcf'
+[362] Biber.pm:1002> INFO - Found 7 citekeys in bib section 0
+[388] Biber.pm:4487> INFO - Processing section 0
+[402] Biber.pm:4680> INFO - Looking for bibtex file 'references.bib' for section 0
+[465] bibtex.pm:1713> INFO - LaTeX decoding ...
+[479] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
+[549] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[549] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[549] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
+[549] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[562] bbl.pm:676> INFO - Writing 'build/main.bbl' with encoding 'UTF-8'
+[566] bbl.pm:779> INFO - Output to build/main.bbl

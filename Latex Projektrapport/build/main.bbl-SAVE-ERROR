@@ -80,6 +80,36 @@
       \field{note}{Chapter 31, Section 2}
       \field{title}{Damped Oscillations in an RLC Circuit}
     \endentry
+    \entry{physicsbootcamp_damping_resistance}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b6bdaf09bd1a6cdc02e3983f38647a03}{%
+           family={{Physics Bootcamp}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{fullhash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{fullhashraw}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{bibnamehash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{authorbibnamehash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{authornamehash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{authorfullhash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{authorfullhashraw}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Damping by Resistance}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.physicsbootcamp.org/Damping-by-Resistance
+      \endverb
+      \verb{url}
+      \verb https://www.physicsbootcamp.org/Damping-by-Resistance
+      \endverb
+    \endentry
     \entry{storr_series_rlc}{online}{}{}
       \name{author}{1}{}{%
         {{hash=fd429e0791c3ccbecaebc8595b389f12}{%

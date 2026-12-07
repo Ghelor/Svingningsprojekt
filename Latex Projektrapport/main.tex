@@ -93,10 +93,32 @@ separate-uncertainty = true
 \usepackage{longtable}
 \usepackage{multirow}
 \usepackage{enumitem}
+\usepackage{listings}
 
 \setlist{topsep=0.35em,itemsep=0.2em}
 \renewcommand{\arraystretch}{1.2}
 \setlength{\tabcolsep}{6pt}
+
+\lstset{
+basicstyle=\ttfamily\scriptsize,
+breaklines=true,
+breakatwhitespace=false,
+columns=fullflexible,
+frame=single,
+numbers=left,
+numberstyle=\tiny\color{gray},
+numbersep=5pt,
+keepspaces=true,
+showstringspaces=false,
+tabsize=2,
+literate=
+  {æ}{{\ae}}1
+  {ø}{{\o}}1
+  {å}{{\aa}}1
+  {Æ}{{\AE}}1
+  {Ø}{{\O}}1
+  {Å}{{\AA}}1
+}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % BOKSE
@@ -259,22 +281,6 @@ hyperref=false
 \clearpage
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% FIGURER
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-\listoffigures
-
-\clearpage
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% TABELLER
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-\listoftables
-
-\clearpage
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % HOVEDDEL
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -307,6 +313,22 @@ hyperref=false
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \appendix
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% FIGURER
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\listoffigures
+
+\clearpage
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% TABELLER
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\listoftables
+
+\clearpage
 
 \include{bilag/bilagA}
 

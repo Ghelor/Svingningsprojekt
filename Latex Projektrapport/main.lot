@@ -3,11 +3,17 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {4.1}{\ignorespaces Underdamped models using the measured resistance as the model resistance.}}{14}{table.caption.9}%
-\contentsline {table}{\numberline {4.2}{\ignorespaces Near-critical measured models and the exact critical solution.}}{16}{table.caption.12}%
-\contentsline {table}{\numberline {4.3}{\ignorespaces Overdamped models; each row uses the model resistance in parentheses.}}{17}{table.caption.15}%
-\contentsline {table}{\numberline {4.4}{\ignorespaces Theoretical forced-response values calculated for \(R=10\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\). The impedance and capacitor-voltage gain and phase are evaluated at \(\omega _0\); \(f_{\mathrm {peak}}\) is the frequency of maximum capacitor-voltage gain. The analyzer uses the opposite phase sign, so its corresponding capacitor-voltage phase at \(\omega _0\) is \(+90^\circ \).}}{20}{table.caption.19}%
-\contentsline {table}{\numberline {4.5}{\ignorespaces Theoretical forced-response values for \(R=1000\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\).}}{21}{table.caption.21}%
+\contentsline {table}{\numberline {4.1}{\ignorespaces Underdamped models using the measured resistance as the model resistance.}}{14}{table.caption.7}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Near-critical measured models and the exact critical solution.}}{16}{table.caption.10}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Overdamped models; each row uses the model resistance in parentheses.}}{17}{table.caption.13}%
+\contentsline {table}{\numberline {4.4}{\ignorespaces Theoretical forced-response values calculated for \(R=10\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\). The impedance and capacitor-voltage gain and phase are evaluated at \(\omega _0\); \(f_{\mathrm {peak}}\) is the frequency of maximum capacitor-voltage gain. The analyzer uses the opposite phase sign, so its corresponding capacitor-voltage phase at \(\omega _0\) is \(+90^\circ \).}}{20}{table.caption.17}%
+\contentsline {table}{\numberline {4.5}{\ignorespaces Theoretical forced-response values for \(R=1000\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\).}}{21}{table.caption.19}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {5.1}{\ignorespaces Your table caption}}{23}{table.caption.23}%
+\contentsline {table}{\numberline {5.1}{\ignorespaces Your table caption}}{23}{table.caption.21}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {D.1}{\ignorespaces Planned and recorded project schedule}}{66}{table.D.1}%
 \addvspace {10\p@ }

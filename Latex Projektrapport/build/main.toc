@@ -34,3 +34,8 @@
 \contentsline {section}{\numberline {5.5}question 5}{24}{section.5.5}%
 \contentsline {section}{\numberline {5.6}question 6}{25}{section.5.6}%
 \contentsline {chapter}{\numberline {6}konklusion}{26}{chapter.6}%
+\contentsline {chapter}{\numberline {A}List of signs}{30}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Matlab script code}{32}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Group contract}{64}{appendix.C}%
+\contentsline {chapter}{\numberline {D}Project schedule}{66}{appendix.D}%
+\contentsline {chapter}{\numberline {E}Declaration of the use of AI}{67}{appendix.E}%

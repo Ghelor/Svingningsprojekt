@@ -1,0 +1,209 @@
+\chapter{List of signs}
+\section*{Mechanical system}
+\begin{longtable}{@{}p{0.17\textwidth}p{0.36\textwidth}p{0.38\textwidth}@{}}
+\toprule
+Sign & Meaning & Unit \\ 
+\midrule
+\endfirsthead
+\toprule
+Sign & Meaning & Unit \\ 
+\midrule
+\endhead
+\(\theta\) & Angular displacement & rad \\
+\(\dot{\theta}\) & Angular velocity & rad/s \\
+\(\ddot{\theta}\) & Angular acceleration & rad/s\(^{2}\) \\
+\(\tau\) & Torque & N\,m \\
+\(\tau_{\mathrm{k}}\) & Restoring torsion torque & N\,m \\
+\(\tau_{\mathrm{d}}\) & Damping torque & N\,m \\
+\(\tau_{\mathrm{motor}}\) & Applied motor torque & N\,m \\
+\(I\) & Moment of inertia & kg\,m\(^{2}\) \\
+\(k\) & Torsional spring constant & N\,m/rad \\
+\(b\) & Mechanical damping coefficient & N\,m\,s/rad \\
+\(\zeta\) & Damping ratio & -- \\
+\(\omega_0\) & Undamped natural angular frequency & rad/s \\
+\(\omega_{\mathrm d}\) & Damped angular frequency & rad/s \\
+\(\omega_{\mathrm r}\) & Resonance angular frequency & rad/s \\
+\(\varphi\) & Phase angle & rad or degrees \\
+\(A,B,C_1,C_2\) & Constants determined by initial conditions & varies \\
+\(T_0\) & Amplitude of the applied motor torque & N\,m \\
+\(f_0\) & Natural frequency & Hz \\
+\bottomrule
+\end{longtable}
+
+\section*{Electrical system}
+\begin{longtable}{@{}p{0.17\textwidth}p{0.36\textwidth}p{0.38\textwidth}@{}}
+\toprule
+Sign & Meaning & Unit \\
+\midrule
+\(V_s\) & Supply voltage & V \\
+\(V_R,V_L,V_C\) & Voltage across resistor, inductor, and capacitor & V \\
+\(V_{\mathrm{in}}\) & Input voltage & V \\
+\(V_C(t)\) & Capacitor voltage as a function of time & V \\
+\(I\) & Electric current & A \\
+\(Q\) & Electric charge & C \\
+\(R\) & Resistance & \(\Omega\) \\
+\(R_{\mathrm{model}}\) & Resistance used in the theoretical model & \(\Omega\) \\
+\(R_{\mathrm{critical}}\) & Critical resistance & \(\Omega\) \\
+\(L\) & Inductance & H \\
+\(C\) & Capacitance & F \\
+\(\alpha\) & Damping factor \(R/(2L)\) & s\(^{-1}\) \\
+\(\omega\) & Angular driving frequency & rad/s \\
+\(\omega_{\mathrm d}\) & Damped angular frequency & rad/s \\
+\(Z\) & Complex impedance magnitude & \(\Omega\) \\
+\(f\) & Frequency & Hz \\
+\(f_{\mathrm{peak}}\) & Frequency at maximum capacitor-voltage gain & Hz \\
+\(Q\) & Quality factor & -- \\
+\(\tau_{\mathrm d}\) & Damping time constant & s \\
+\(r,r_1,r_2\) & Characteristic roots & s\(^{-1}\) \\
+\(\mathrm{e}\) & Euler's number & -- \\
+\(\mathrm{i}\) & Imaginary unit & -- \\
+\(\pi\) & Circle constant & -- \\
+\bottomrule
+\end{longtable}
+
+\clearpage
+\chapter{Matlab script code}
+\section*{Torsion pendulum}
+\lstinputlisting[
+language=Matlab,
+caption={Free torsion-pendulum analysis},
+label={lst:torsion-pendulum}
+]{bilag/scripts/ProjektFrieSvingninger.m}
+
+\section*{RLC circuit}
+\lstinputlisting[
+language=Matlab,
+caption={Main RLC report plot script},
+label={lst:rlc-main}
+]{bilag/scripts/Matlabscript.m}
+
+\lstinputlisting[
+language=Matlab,
+caption={Forced-response plot script},
+label={lst:rlc-forced}
+]{bilag/scripts/Plot_RCL_Forced_Response.m}
+
+\lstinputlisting[
+language=Matlab,
+caption={Network-analyzer theory plot script},
+label={lst:rlc-network}
+]{bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m}
+
+\lstinputlisting[
+language=Matlab,
+caption={Transient-response theory plot script},
+label={lst:rlc-transient}
+]{bilag/scripts/Plot_RCL_Transient_Theory.m}
+
+\lstinputlisting[
+language=Matlab,
+caption={Selected RLC CSV plot script},
+label={lst:rlc-selected-csv}
+]{bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m}
+
+\lstinputlisting[
+language=Matlab,
+caption={All RLC CSV plot script},
+label={lst:rlc-all-csv}
+]{bilag/scripts/Plot_all_RCL_CSV.m}
+
+\lstinputlisting[
+language=Matlab,
+caption={All RLC CSV plot script without theory},
+label={lst:rlc-all-csv-no-theory}
+]{bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m}
+
+\lstinputlisting[
+language=Matlab,
+caption={Critical-damping plot script},
+label={lst:rlc-critical}
+]{bilag/scripts/Plot_critical_damping_136_8Ohm.m}
+
+\clearpage
+\chapter{Group contract}
+\section*{Gruppekontrakt FT503 2026}
+\subsection*{Punkt 1: Overordnet}
+Vi følger SDU's retningslinjer, Code of conduct og AI-retningslinjer.
+
+\subsection*{Punkt 2: Mødetider og gruppeforhold}
+\begin{itemize}
+\item 2 gange om ugen: fredag i eksperimentel design og modellering og flydende online eller fysisk.
+\item Vi afholder det akademiske kvarter, og man anses for at komme for sent hvis man ikke gør.
+\item Vi begynder til aftalt tid, uanset fremmøde.
+\item Vi afholder pause på 15 minutter efter hver time, med hyggesnak. Der sættes evt. en timer hvis vi er trætte.
+\item Alle skal have hørt og sagt god for en større beslutning. Beslutningen kan godkendes på mødet eller på Messenger.
+\item Vi laver en Messenger-gruppe, hvor vi kommunikerer med hinanden uden for studietid.
+\item I ferier og weekend er det forståeligt ikke at følge med, men generelt har man set hvad andre har skrevet inden for 24 timer.
+\item Ved akut situation må man ringe til gruppen.
+\item Man kan ikke blive tildelt arbejde fra et møde, man ikke selv deltog i og gav mundtlig accept til.
+\item Når vi aftaler møder, aftaler vi hvor lang tid mødet skal vare.
+\item Vi aftaler næste mødegang under det igangværende møde og skriver det i Messengergruppen.
+\end{itemize}
+
+\subsection*{Arbejdsbyrde og arbejdstider}
+\begin{itemize}
+\item Efter kl. 21:00--09:00 skal man ikke forvente kontakt fra gruppen, og man er ikke forpligtet til at være aktiv. Ved ferie og weekend gælder reglen ikke.
+\item Når man vælger at stå for et stykke arbejde, angiver man mundtligt, hvornår arbejdet kan være færdigt.
+\item Arbejdsbyrden forventes at være 20\,\% per person.
+\item Man er ikke forpligtet til at lave mere end to timers arbejde mellem hvert møde.
+\item Fire af fem personer kan pålægge en person en opgave.
+\item Roller kan være flydende, men har et oprindelsespunkt.
+\end{itemize}
+
+\subsection*{Motivation og forventninger}
+Alle skal føle, at de kan stå inde for og sige god for afleveringer.
+
+\subsection*{Styrke og udviklingspunkter}
+\begin{description}
+\item[Holger] Kan godt lide at koordinere og organisere gruppearbejde og arbejdsprocesser og er arbejdsom og flittig. Kan blive utålmodig, hvis han kan se, at han selv kan løse en opgave alene, og kan opleve angst, hvis gruppen sakker bagud i forhold til andre grupper og tidsplanen.
+\item[Casper] Er god til at stille de rigtige spørgsmål og sikre, at teorien kan forklares, så alle forstår den. Kan godt blive overvældet af en arbejdsopgave.
+\item[Nicole] Er god til at tænke positivt og elsker at hjælpe andre. Kan nemt blive distraheret.
+\item[Liv] Har en tendens til at distrahere andre gennem samtaler. Målsætning: være mere fokuseret.
+\item[Sebastian] Er en sand skrivemaskine, særligt i teori. Målsætning: skrive mere med færre, vigtigere sætninger.
+\end{description}
+
+\vfill
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.38\textheight,keepaspectratio]{../Gruppekontrakt underskrifter.png}
+\caption{Signatures for the group contract}
+\end{figure}
+
+\clearpage
+\chapter{Project schedule}
+\label{app:project-schedule}
+
+The schedule below is transcribed from the project-planning spreadsheet and is still a work in progress. Its timeline is labelled only as periods, so the start and duration values are retained without assigning calendar dates or a unit.
+
+\begin{longtable}{@{}p{0.34\textwidth}p{0.09\textwidth}p{0.09\textwidth}p{0.09\textwidth}p{0.09\textwidth}p{0.12\textwidth}@{}}
+\caption{Planned and recorded project schedule}\\
+\toprule
+Activity & Planned start & Planned duration & Actual start & Actual duration & Complete \\
+\midrule
+\endfirsthead
+\caption[]{Planned and recorded project schedule (continued)}\\
+\toprule
+Activity & Planned start & Planned duration & Actual start & Actual duration & Complete \\
+\midrule
+\endhead
+Data collection for torsion pendulum & 1 & 2 & 1 & 4 & 25\% \\
+Write general RLC theory & 1 & 3 & -- & -- & -- \\
+Conduct RLC experiment & 3 & 3 & -- & -- & -- \\
+Write torsion-pendulum theory & 2 & 3 & -- & -- & -- \\
+Write experimental setup section & 5 & 2 & -- & -- & -- \\
+Write analogies/discussion section & 6 & 3 & -- & -- & -- \\
+Write conclusion & 8 & 1 & -- & -- & -- \\
+Review & 9 & 1 & -- & -- & -- \\
+Submit report & 10 & -- & -- & -- & -- \\
+\bottomrule
+\end{longtable}
+
+\clearpage
+\chapter{Declaration of the use of AI}
+\label{app:ai-declaration}
+\section*{AI declaration}
+\textit{This appendix is reserved for the signed SDU AI declaration. The declaration was not written or filled out by the AI assistant and is included here only as a designated appendix section.}
+\vspace{1.5cm}
+\begin{tcolorbox}[title={No declaration document was available}]
+Please insert the complete and signed declaration document before submission.
+\end{tcolorbox}
