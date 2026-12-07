@@ -1,0 +1,422 @@
+
+\documentclass[aspectratio=169,10pt]{beamer}
+
+% ==================================================
+% PACKAGES
+% ==================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[danish]{babel}
+
+\usepackage{amsmath, amssymb, mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{physics}
+
+\usetikzlibrary{
+    arrows.meta,
+    positioning,
+    calc,
+    decorations.pathmorphing,
+    shapes.geometric
+}
+
+\pgfplotsset{compat=1.18}
+
+% ==================================================
+% COLOUR PALETTE
+% ==================================================
+\definecolor{background}{HTML}{101827}
+\definecolor{surface}{HTML}{192538}
+\definecolor{surfaceLight}{HTML}{24364D}
+\definecolor{accent}{HTML}{55C2E8}
+\definecolor{gold}{HTML}{E5B567}
+\definecolor{textlight}{HTML}{F0F4F8}
+\definecolor{textmuted}{HTML}{A8B6C7}
+\definecolor{success}{HTML}{78C9A3}
+
+% ==================================================
+% BEAMER DESIGN
+% ==================================================
+\usetheme{default}
+
+\setbeamercolor{normal text}{
+    fg=textlight,
+    bg=background
+}
+
+\setbeamercolor{background canvas}{
+    bg=background
+}
+
+\setbeamercolor{frametitle}{
+    fg=textlight,
+    bg=background
+}
+
+\setbeamercolor{title}{
+    fg=textlight
+}
+
+\setbeamercolor{subtitle}{
+    fg=textmuted
+}
+
+\setbeamercolor{structure}{
+    fg=accent
+}
+
+\setbeamercolor{block title}{
+    fg=accent,
+    bg=surface
+}
+
+\setbeamercolor{block body}{
+    fg=textlight,
+    bg=surface
+}
+
+\setbeamercolor{alerted text}{
+    fg=gold
+}
+
+\setbeamerfont{frametitle}{
+    size=\Large,
+    series=\bfseries
+}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+
+% Frame title decoration
+\setbeamertemplate{frametitle}{
+    \vspace{0.35cm}
+    \insertframetitle
+    \par
+    \vspace{0.1cm}
+    {\color{accent}\rule{0.12\textwidth}{1.5pt}}
+}
+
+% Footer
+\setbeamertemplate{footline}{
+    \leavevmode
+    \hbox{
+        \begin{beamercolorbox}[
+            wd=.82\paperwidth,
+            ht=2.8ex,
+            dp=1.2ex,
+            leftskip=1em
+        ]{author in head/foot}
+            \color{textmuted}
+            \scriptsize
+            Svingninger
+            \hspace{0.3cm}
+            \textcolor{surfaceLight}{|}
+            \hspace{0.3cm}
+            Midtvejsevaluering
+        \end{beamercolorbox}
+        \begin{beamercolorbox}[
+            wd=.18\paperwidth,
+            ht=2.8ex,
+            dp=1.2ex,
+            center
+        ]{date in head/foot}
+            \color{accent}
+            \scriptsize
+            \insertframenumber/\inserttotalframenumber
+        \end{beamercolorbox}
+    }
+}
+
+% Custom commands
+\newcommand{\highlight}[1]{
+    \textcolor{accent}{\textbf{#1}}
+}
+
+\newcommand{\goldtext}[1]{
+    \textcolor{gold}{\textbf{#1}}
+}
+
+\newcommand{\muted}[1]{
+    \textcolor{textmuted}{#1}
+}
+
+% ==================================================
+% PROJECT INFORMATION
+% ==================================================
+\title{Svingninger}
+\subtitle{Midtvejsevaluering -- Eksperimentel design og modellering}
+
+\author{
+    Sebastian \and Holger \and Nicole \and Liv
+}
+
+\institute{
+    Syddansk Universitet\\
+    Bachelor i Fysik og Teknologi
+}
+
+\date{\today}
+
+% ==================================================
+% DOCUMENT
+% ==================================================
+\begin{document}
+
+% --------------------------------------------------
+% SLIDE 1: TITLE
+% --------------------------------------------------
+{
+\setbeamertemplate{footline}{}
+
+\begin{frame}[plain]
+
+    \vspace{1.1cm}
+
+    {\color{accent}\small
+    EKSPERIMENTEL DESIGN OG MODELLERING
+    }
+
+    \vspace{0.5cm}
+
+    {\Huge\bfseries Svingninger}
+
+    \vspace{0.3cm}
+
+    {\large\color{textmuted}
+    Midtvejsevaluering
+    }
+
+    \vspace{0.8cm}
+
+    {\color{gold}\rule{2cm}{2pt}}
+
+    \vspace{0.5cm}
+
+    \normalsize
+    Sebastian \quad | \quad Holger \quad | \quad Nicole
+
+    \vfill
+
+    \begin{tikzpicture}[remember picture,overlay]
+        \node[
+            anchor=south east,
+            text=textmuted,
+            font=\scriptsize
+        ] at ([xshift=-0.6cm,yshift=0.5cm]
+            current page.south east)
+        {Syddansk Universitet \quad -- \quad \today};
+    \end{tikzpicture}
+
+\end{frame}
+}
+
+% --------------------------------------------------
+% SLIDE 2: PROJECT PURPOSE
+% --------------------------------------------------
+\begin{frame}{Hvad har vi nået}
+
+   
+
+    \vspace{0.4cm}
+
+   \begin{itemize}
+   	\item Lavet målinger og grov databehandling til forsøg.
+   	\item Opskrevet ligninger for torsionspendul
+   	\item Begyndt på databehandling og undersøgelse af dæmpet svingning for RCL kredsløbet
+   	
+   	\item Skrevet teori om svingning for RCL kredsløb
+   	
+   \end{itemize}
+    \vfill
+
+   
+
+\end{frame}
+
+% --------------------------------------------------
+% SLIDE 3: THEORY
+% --------------------------------------------------
+\begin{frame}{Forsøgsopstillinger}
+
+    \begin{columns}[T,onlytextwidth]
+
+        \column{0.52\textwidth}
+
+        \highlight{Torsionspendul}
+
+        \column{0.44\textwidth}
+
+        \begin{figure}
+        	\centering
+        	\includegraphics[angle=-90,width=0.8\linewidth]{"../../../../OneDrive - Syddansk Universitet/IMG_6768"}
+        	\caption[Forsøgsopstiling]{Forsøgsopstilling til Torsionspendul}
+        	\label{fig:img6768}
+        \end{figure}
+        
+
+      
+
+    \end{columns}
+
+    \vfill
+
+ 
+
+\end{frame}
+
+% --------------------------------------------------
+% SLIDE 4: EXPERIMENTAL SETUP
+% --------------------------------------------------
+\begin{frame}{Dataopsamling for Torsionspendul }
+
+   \begin{columns}[c]
+    \begin{column}{0.55\textwidth}
+        % Din tekst placeres her
+    \end{column}
+
+    \begin{column}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{PASCO2.png}
+
+        \vspace{0.1cm}
+
+        \includegraphics[width=\linewidth]{PASCO1.png}
+    \end{column}
+\end{columns}
+
+\end{frame}
+
+% --------------------------------------------------
+% SLIDE 5: METHOD AND MODELLING
+% --------------------------------------------------
+\begin{frame}{Opstilling for RLC-kredsløb}
+	
+	\begin{columns}[T,onlytextwidth]
+		
+		\column{0.48\textwidth}
+		\centering
+		\includegraphics[width=\linewidth]
+		{"../../../../OneDrive - Syddansk Universitet/IMG_6763"}
+		
+		\column{0.48\textwidth}
+		\centering
+		\includegraphics[width=\linewidth]
+		{"../../../../OneDrive - Syddansk Universitet/IMG_6769"}
+		
+	\end{columns}
+	
+	\vspace{0.3cm}
+	
+	
+\end{frame}
+
+% --------------------------------------------------
+% SLIDE 6: PRELIMINARY RESULTS
+% --------------------------------------------------
+\begin{frame}{Databehandling for RLC kredsløb}
+
+ 
+  	
+  	\begin{columns}[T,onlytextwidth]
+  		
+  		\column{0.333\textwidth}
+  		\centering
+  		\includegraphics[width=\linewidth,height=4cm,keepaspectratio]
+  		{screenshotafwaveforms}
+  		
+  		\vspace{0.2cm}
+  		{\small Målinger og testning i waveforms}
+  		
+  		\column{0.333\textwidth}
+  		\centering
+  		\includegraphics[width=\linewidth,height=4cm,keepaspectratio]
+  		{Matlabbillede}
+  		
+  		\vspace{0.2cm}
+  		{\small MATLAB-analyse}
+  		
+  		\column{0.333\textwidth}
+  		\centering
+  		\includegraphics[width=\linewidth,height=4cm,keepaspectratio]
+  		{Matlabbillede2}
+  		
+  		\vspace{0.2cm}
+  		{\small brug af script til Waveforms}
+  		
+  	\end{columns}
+  	
+   
+
+    \vfill
+
+   
+
+\end{frame}
+
+\begin{frame}
+    \highlight{Vores arbejdsprocess}
+    \begin{figure}
+    \centering
+    \begin{minipage}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{IMG_6772.jpeg}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{IMG_6777.jpeg}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{IMG_6770.jpeg}
+    \end{minipage}
+\end{figure}
+\end{frame}
+
+% --------------------------------------------------
+% SLIDE 7: PROGRESS AND NEXT STEPS
+% --------------------------------------------------
+\begin{frame}{Teoriskrivning og rapportarbejde}
+
+   \begin{figure}
+    \hspace*{3cm}
+    \includegraphics[width=0.55\linewidth]{PDF_billede}
+  
+   	\label{fig:pdfbillede}
+   \end{figure}
+   
+\end{frame}
+
+% --------------------------------------------------
+% SLIDE 8: CONCLUSION
+% --------------------------------------------------
+\begin{frame}{Hvad skal vi nu}
+
+    \vspace{0.3cm}
+
+
+
+   \hspace*{1.5cm}
+\begin{minipage}{\dimexpr\textwidth-1.5cm\relax}
+     \highlight{Mål fremadrettet} 
+    \begin{itemize} 
+        \item Indskrevet teori
+        \item Lavet teoretiske målinger for RCL kredsløb
+        \item Skrevet rapporten
+    \end{itemize}
+\end{minipage}
+
+    \vspace{0.6cm}
+
+   
+\end{frame}
+
+
+
+\end{document}

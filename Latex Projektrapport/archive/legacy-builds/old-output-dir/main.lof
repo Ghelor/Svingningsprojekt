@@ -1,0 +1,18 @@
+\babel@toc {english}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces https://www.electronics-tutorials.ws/accircuits/series-circuit.html}}{6}{figure.caption.5}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Overview of the damping regimes for an RLC circuit.}}{8}{figure.caption.6}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Measured transient response and theoretical model for nominal \(R = 10\,\mathrm {\Omega }\) (model resistance \(25\,\mathrm {\Omega }\)).}}{13}{figure.caption.8}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Measured transient response and theoretical model for \(R = 100\,\mathrm {\Omega }\).}}{13}{figure.caption.8}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Earlier measured transient response and theoretical model for nominal \(R = 130\,\mathrm {\Omega }\).}}{14}{figure.caption.10}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Measured transient response and fitted RLC model using the measured resistance \(R = 136.8\,\mathrm {\Omega }\), \(L = 4.7\,\mathrm {mH}\), and \(C = 1\,\mathrm {\mu F}\).}}{14}{figure.caption.10}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Measured transient response and theoretical model for nominal \(R = 1000\,\mathrm {\Omega }\).}}{15}{figure.caption.12}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Measured transient response and theoretical model for nominal \(R = 150\,\mathrm {\Omega }\).}}{15}{figure.caption.12}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Measured transient response and theoretical model for nominal \(R = 200\,\mathrm {\Omega }\).}}{15}{figure.caption.12}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Measured channel ratios and theoretical capacitor-voltage gain for \(R=10\,\mathrm {\Omega }\), \(L=4.7\,\mathrm {mH}\), \(C=1\,\mathrm {\mu F}\). The legend reports fit statistics for each ratio.}}{16}{figure.caption.13}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Measured and theoretical phase response for \(R=10\,\mathrm {\Omega }\), \(L=4.7\,\mathrm {mH}\), \(C=1\,\mathrm {\mu F}\), using the analyser's phase convention.}}{16}{figure.caption.13}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }

@@ -1,0 +1,9 @@
+= Introduction
+
+Vi oplever svingninger over alt omkring os i vores hverdag, fra den lyd som vi udsender og opfanger til de bølger vi oplever på havet og det lys vi ser. Nærmest alt i fysikken kan beskrives ud fra de teoretiske udledninger for svingninger, da alt i verden altid vil opleve en form for oscillation og bevægelse uanset størrelse og til en hver tid.
+
+Når vi kører bil og vi oplever hjulet kører over en sten, vil fjedre i bilens hjul og støddæmpere sikre at den svingning som der bliver dannet i fjedren langsomt bliver dæmpet i bilen. Ligeledes kan man for et torsionspendul og et elektrisk kredsløb opleve svingninger både i bevægelse, spænding og strømstyrke, over tid. Disse mere eksperimentielle svingninger følger ofte karakteriserbare formler for harmoniske svingninger som følger en karakteristisk sinuskurve.
+
+For torsionspendullet, kan der for den karakteristiske harmonisk svingning opstilles udtryk og formler, som kombinere både Newtons love for rotation, og inertimomenter for skiverne til at opstille den harmoniske svingning og bestemme amplitude, vinkelfrekvens og fase. Man kan ligeledes ud fra torsionspendullet, opsætte et modmoment som kan skabe den dæmpede harmoniske svingning i systemet. Herefter kan man også danne en dæmpet harmonisk svingning for torsionspendullet når denne ikke er udsat for en kraft som danner den harmoniske svingning.
+
+Ligeledes dannes der for det oscillerende elektriske kredsløb en form for harmonisk svingning, når vi forbinder en modstand, kondensator og induktor, som ved kontinuerlig tilførelse af en spænding fra en spændingskilde vil forblive ved med at oscillere ud fra den intuitive harmoniske svingning. Når spændingskilden fjernes, vil systemet opleve en dæmpning, som langsomt fører til at vores harmoniske svingning dør ud og amplituden bliver lavere og lavere.

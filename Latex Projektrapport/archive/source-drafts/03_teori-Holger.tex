@@ -1,0 +1,443 @@
+\chapter{Theory} 
+\section{The General harmoinic Oscillasion} 
+ 
+Damped Harmonic Oscillation in a system can in general be descriped from from the relation between the different motions descriped from the second order differental equation\footcite{wikipedia_harmonic_oscillator}:
+
+\begin{equation}
+	\frac{d^2x}{dt^2}+2\zeta \omega_0 \frac{dx}{dt} + \omega_0^2 x = f
+	\label{eq:generalsecond}
+\end{equation}
+
+Here \(\zeta\) is the damping ratio for our system, and \(\omega_0\) is the natural frequency of the oscillation\footcite{teacher_lecture}. 
+
+When descriping the harmonic oscillation the value of damping ratio varies from:
+\begin{itemize}
+	\item  Underdamped \(\zeta < 1\)
+	\item Critical damped \(\zeta = 1\)
+	\item Overdamped \(\zeta > 1\)
+\end{itemize}
+
+Solving the second order differential equation leads to different solutions depending on the damping of the system and also the forced responce the input function \(f\) drives the equation \eqref{eq:generalsecond} towards.
+
+For the general solution you first determine the homogeunus solution given by setting equation \eqref{eq:generalsecond} equal to zero. 
+And determening the roots of the second order polynominom that fulfills \eqref{eq:generalsecond}
+
+\begin{equation}
+	\begin{gathered}
+		\frac{d^2x}{dt^2} + 2\zeta\omega_0\frac{dx}{dt} + \omega_0^2 x = 0 \\
+		\Downarrow \\
+		r^2 + 2\zeta\omega_0 r + \omega_0^2 = 0
+	\end{gathered}
+\end{equation}
+
+
+Therafter you determine the particular solution wich also depend on the damping, amplitude (\(A\)) and phase (\(\varphi\))of the driven oscillation. 
+
+
+
+For både torsionspendullet og for det elektriske RCL-kredsløb, kan man ved fjernelse af det harmonisk svingningsskabende komponent opleve at se, at den harmoniske svingning som der dannes over tid, oscillere mindre og mindre kraftigt i amplitude og ender langtsomt med at falde næsten helt til ro. Denne form for aftagende harmonisk svingning kan beskrives ud fra læren om dæmpet harmonisk svingning. 
+Ved denne svingning skal man anskue en anden form for udtryk for svingningen i systemet givet ved den generelle formel:
+\begin{equation}
+    x(t)=A \cdot e^{-\gamma t} \cdot cos(\omega t + \phi)
+\end{equation}
+
+eller ved torsionspendullet ved fjedrende:
+
+\begin{equation}
+    \theta(t)=\theta_0 e^{- \frac{\alpha}{2m}}cos(\omega t + \phi)
+\end{equation}
+
+
+\begin{equation}
+    v(t)=v_0 e^{-\frac{R}{2L}t}cos(\omega t + \phi)
+\end{equation}
+\section{Harmonic oscillation in Torsion pendulum}
+
+From Newton’s second law for rotation, the net torque acting on a system is
+
+\[
+	\sum \tau = I\ddot{\theta},
+\]
+
+where \(I\) is the moment of inertia and \(\ddot{\theta}\) is the angular acceleration. In the torsion-pendulum system, three torques act on the disc.
+
+The restoring torque originates from the springs. For a torsion spring, Hooke’s law gives
+\[
+	\tau_{\mathrm{k}}=-k\theta,
+\]
+where \(k\) is the torsion spring constant and \(\theta\) is the angular displacement from equilibrium. The minus sign shows that the restoring torque acts in the direction opposite to the displacement.
+
+The damping torque originates from the magnet. It is assumed to depend on the damping coefficient \(b\) and acts against the angular velocity:
+\[
+	\tau_{\mathrm{d}}=-b\dot{\theta}.
+\]
+
+The final torque depends on the motor. Initially, the motor is assumed to be turned off, so
+\[
+	\tau_{\mathrm{motor}}=0.
+\]
+
+The sum of the torques is therefore
+\[
+	-k\theta-b\dot{\theta}=I\ddot{\theta}.
+\]
+This equation can be rearranged as
+\[
+	I\ddot{\theta}+b\dot{\theta}+k\theta=0.
+\]
+Dividing by \(I\) gives the standard second-order differential equation
+\[
+	\ddot{\theta}+2\zeta\omega_0\dot{\theta}+\omega_0^2\theta=0,
+\]
+where
+\[
+	2\zeta\omega_0=\frac{b}{I},
+	\qquad
+	\omega_0^2=\frac{k}{I}.
+\]
+
+We seek a solution of the form
+\[
+	\theta(t)=C\e^{rt},
+\]
+where \(\e\) is the exponential function and \(C\) and \(r\) are constants. Differentiation gives
+\[
+	\dot{\theta}=Cr\e^{rt},
+	\qquad
+	\ddot{\theta}=Cr^2\e^{rt}.
+\]
+Substitution into the differential equation gives
+\[
+	Cr^2\e^{rt}+2\zeta\omega_0Cr\e^{rt}+\omega_0^2C\e^{rt}=0.
+\]
+Factoring and using that \(\e^{rt}\neq0\) and \(C\neq0\), we obtain the characteristic equation
+\[
+	r^2+2\zeta\omega_0r+\omega_0^2=0.
+\]
+Its roots are
+\[
+	r=-\zeta\omega_0\pm\sqrt{\zeta^2\omega_0^2-\omega_0^2}
+	=-\zeta\omega_0\pm\omega_0\sqrt{\zeta^2-1}.
+\]
+Equivalently,
+\[
+	r=-\frac{b}{2I}\pm
+	\sqrt{\left(\frac{b}{2I}\right)^2-\frac{k}{I}}.
+\]
+
+For an underdamped system, \(\zeta<1\). The general homogeneous solution can be written as
+\[
+	\theta(t)=A\e^{-\zeta\omega_0t}
+	\cos\left(\omega_{\mathrm d}t+\varphi\right),
+\]
+where
+\[
+	\omega_{\mathrm d}
+	=\omega_0\sqrt{1-\zeta^2}
+	=\sqrt{\frac{k}{I}-\left(\frac{b}{2I}\right)^2}.
+\]
+The amplitude \(A\) and phase \(\varphi\) are determined from the initial conditions.
+
+\subsection*{Forced oscillations}
+
+When the motor is turned on, the system is driven by an external torque \(\tau_{\mathrm{motor}}(t)\). The differential equation becomes
+\[
+	I\ddot{\theta}+b\dot{\theta}+k\theta
+	=\tau_{\mathrm{motor}}(t).
+\]
+For a sinusoidal driving torque,
+\[
+	\tau_{\mathrm{motor}}(t)=T_0\cos(\omega t),
+\]
+and the equation can be written as
+\[
+	\ddot{\theta}+2\zeta\omega_0\dot{\theta}
+	+\omega_0^2\theta
+	=\frac{T_0}{I}\cos(\omega t).
+\]
+
+To find the steady-state particular solution, the equation is written using complex notation:
+\[
+	I\ddot{\theta}+b\dot{\theta}+k\theta=T_0\e^{\ii\omega t}.
+\]
+We assume a complex particular solution
+\[
+	\theta_{\mathrm p}(t)=C\e^{\ii\omega t},
+\]
+for which
+\[
+	\dot{\theta}_{\mathrm p}
+	=\ii\omega C\e^{\ii\omega t},
+	\qquad
+	\ddot{\theta}_{\mathrm p}
+	=-\omega^2C\e^{\ii\omega t}.
+\]
+Substitution gives
+\[
+	-\omega^2IC\e^{\ii\omega t}
+	+\ii\omega bC\e^{\ii\omega t}
+	+kC\e^{\ii\omega t}
+	=T_0\e^{\ii\omega t}.
+\]
+After removing the common factor \(\e^{\ii\omega t}\), we obtain
+\[
+	C=\frac{T_0}{k-I\omega^2+\ii b\omega}.
+\]
+
+The denominator can be written as a complex number
+\[
+	k-I\omega^2+\ii b\omega=Z\e^{\ii\varphi},
+\]
+with magnitude
+\[
+	Z=\sqrt{(k-I\omega^2)^2+(b\omega)^2}
+\]
+and argument
+\[
+	\varphi=\tan^{-1}\left(
+	\frac{b\omega}{k-I\omega^2}
+	\right).
+\]
+The steady-state solution is therefore
+\[
+	\theta_{\mathrm p}(t)
+	=\frac{T_0}{Z}
+	\cos(\omega t-\varphi).
+\]
+
+\subsection*{Resonance frequency}
+
+The amplitude is largest when the denominator \(Z\) is smallest. Differentiating
+\[
+	Z^2=(k-I\omega^2)^2+b^2\omega^2
+\]
+with respect to \(\omega^2\) gives
+\[
+	\frac{\mathrm dZ^2}{\mathrm d(\omega^2)}
+	=-2I(k-I\omega^2)+b^2.
+\]
+Setting this derivative equal to zero gives
+\[
+	\omega_{\mathrm r}^2
+	=\frac{k}{I}-\frac{b^2}{2I^2}
+	=\omega_0^2-\left(\frac{b}{2I}\right)^2.
+\]
+Thus,
+\[
+	\omega_{\mathrm r}
+	=\sqrt{\omega_0^2-\left(\frac{b}{2I}\right)^2}.
+\]
+
+\subsection*{Torsion-pendulum setup}
+
+We rotate the first spring and pull it so that it becomes longer. The opposite spring will then become shorter. The two spring torques act in opposite directions. We may write their sum as
+\[
+	(T_1-T_2)R-b\dot{\theta}=I\ddot{\theta},
+\]
+where \(T_1\) and \(T_2\) are the spring tensions, \(R\) is the radius at which the spring force acts, \(b\) is the damping coefficient, \(I\) is the moment of inertia, and \(\theta\) is the angular displacement.
+
+\section{Electrical harmonic Oscillation in RCL Curcuit}
+
+When speaking about an RCL Circuit we primarily see that this circuit is build up of the three components, as seen in figure: \ref{fig:screenshot002}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.7\linewidth]{Figurer/screenshot002}
+	\caption{https://www.electronics-tutorials.ws/accircuits/series-circuit.html}
+	\label{fig:screenshot002}
+\end{figure}
+
+
+\begin{itemize}
+    \item A resistor
+    \item A Inductor
+    \item A Capacitor 
+\end{itemize}
+
+Along the Circuit the voltage drop over each of the three components \footcite{trench_rlc_circuit} can be calculated separately, for the first component the resistor, the given voltage drop over the circuit are given by\footcite{electrical_engineering_transient}:
+\begin{equation}
+	V_r=IR
+\end{equation}
+Where I is the current through the system and R are the respective resistance for the resistor.
+
+For the next component the Inductor the voltage drop can be found by using the general definition of voltage drop over the conductor given by\footcite{halliday_damped_rlc}:
+
+\begin{equation}
+	V_I = L \frac{di}{dt}
+\end{equation}
+Where L is the inductance of the coil and \(\frac{di}{dt}\) are the change in current through the system.
+
+For the Last component the capacitor we find that the voltage over this capacitor can be seen as the change in stored electrical charge over the capacitance of the capacitor:
+\begin{equation}
+	V_c =\frac{Q}{C}
+\end{equation}
+
+The given change in charge over the time interval that the capacitor charges are given as:
+
+\begin{equation}
+	Q(t)=Q_0 + \int_{0}^{t} I(\tau)d\tau 
+\end{equation}
+
+If we follow the Kirchhoff Voltage law over the whole closed system we get that the systems combined voltage drop are given by the equation:
+\begin{equation}
+	L \frac{di}{dt} + RI +\frac{1}{C}Q =0
+\end{equation}
+
+When having an voltage source delivering the voltage to the system we se that for the Kirchsoffs voltage law the whole closed systems voltage are equal to\footcite{storr_series_rlc}:
+
+\begin{equation}
+	V_s-V_R-V_L-V_C=0
+\end{equation}
+
+And when we rearrange terms for the equation we se that we get:
+
+\begin{equation}
+	v_s=	L \frac{di}{dt} + RI+ \frac{1}{C}Q =0
+\end{equation}
+
+For the whole system we see that we can substitute \(I=\frac{dQ}{dt}\)
+and then we get the equation:
+
+\begin{equation}
+	V_s=L \frac{d^2Q}{dt^2} +R \frac{dQ}{dt} + \frac{1}{C} Q
+	\label{eq:andenordens}
+\end{equation}
+Since we are measuring the voltage over the capacitor, we want to calculate the differential equation for voltage, this we do by substituting \(V_c=Q/C\) 
+
+
+By this substitution  and dividing by \(LC\)we get:
+\begin{equation}
+	\frac{V_s}{LC} = \frac{d^2 V_c}{dt^2} + \frac{R}{L} \frac{dV_c}{dt}+\frac{V_c}{LC}
+	\label{eq:rigtigandenordens}
+\end{equation}
+ 
+
+We now see that we have created a inhomogones second order differental equation. 
+Where we have the general homogenous charcaterical equation that should be forfilled for this type of equation should be:
+
+\begin{equation}
+	r^2 + \frac{R}{L}r+\frac{1}{LC}=0
+	\label{eq:Andengrads}
+\end{equation}
+
+Here we can use the general formula for finding roots for the equation that are equal to:
+
+\begin{equation}
+	r = \frac{-\frac{R}{L}\pm \sqrt{(\frac{R}{L})^2-4/LC}}{2}
+\end{equation}
+
+\section{Damping oscillation}
+\begin{figure}
+	\centering
+	\includegraphics[width=0.7\linewidth]{Figurer/Dampingfigur}
+	\caption{Overview of the damping regimes for an RLC circuit.}
+	\label{fig:dampingfigur}
+\end{figure}
+
+When charactericisng the motion of the RCL Curcuit there are typicaly three types of oscillations depending on the damping of the system.
+These are characteristics of the roots, with the different damping regimes leading to different relations for the values.
+\begin{equation}
+	\alpha = \frac{R}{2L}
+\end{equation}
+
+and 
+\begin{equation}
+	\omega_0 = \frac{1}{\sqrt{LC}}
+\end{equation}\footcite{electrical_engineering_transient}
+\subsection{Underdamping}
+
+
+From the roots of the general solusion of the second order equation, we firstly can expericence an underdamped motion, descriped as when the discriminant \(\alpha < \omega_0\) and the damping ratio:
+\begin{equation}
+	\zeta=\frac{\alpha}{\omega_0}<1
+\end{equation}
+Under these curcumstances the general solution for the homogenous part of the equation are given by the complex solution characterized by the complex conjugate of our roots:\eqref{eq:Andengrads}
+\begin{equation}
+	V_c(t)=e^{-\alpha t}\left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)
+\end{equation}
+where \(\omega_d = \sqrt{\omega_0^2-\alpha^2}\)\footcite{halliday_damped_rlc}.
+
+
+
+
+\subsection{Critical damping}
+Under the expericence of critical damping the motion of the RLC-Curcuit decay as seen in figure exponentialy  \ref{fig:dampingfigur}
+
+
+At the critical damping point the discriminant of the equation \eqref{eq:Andengrads}
+are equal to \(\alpha=\omega_0,\) and \(\zeta =1\)since this are the case we have a double root at this specific damping given as:
+\begin{equation}
+	r_1=r_2=-\alpha
+\end{equation}
+The general solution for equation \eqref{eq:Andengrads} are equal to:
+\begin{equation}
+		V_c(t)=Ae^{-\alpha t}+Bte^{-\alpha t}
+\end{equation}
+
+\subsection{Overdamping}
+
+When a system expericence overdamping the effect of the harmonic oscillation are more abrubt than at critcal damping that leads to the damping being created by the resitance of the RLC curcuit are so large that it no longer expericence oscillation when coming to rest, the damping are so large that it takes more time for the system to come to rest than at critical damping.
+At overdamping the damping ratio are \(\zeta >1\) that leads to the real general homogenous solution to the second order differential equation \eqref{eq:andenordens}being equal to:
+\(r_{1,2}=-\alpha \pm \sqrt{\alpha^2-\omega_0^2}\)
+\begin{equation}
+	V_c(t)=Ae^{r_1 t} + Be^{r_2 t}
+\end{equation}
+
+\section{Forced response}
+
+The particular solution of a driven RLC circuit depends on the source
+voltage. For a constant source \(V_s\), the capacitor voltage approaches
+\(V_c=V_s\) after the transient has decayed. For a sinusoidal source, the
+steady-state capacitor voltage oscillates at the same frequency as the
+source, but generally has a different amplitude and phase.
+
+Let the source voltage be
+\begin{equation}
+	V_s(t)=V_0\cos(\omega t).
+\end{equation}
+Using the capacitor-voltage equation \eqref{eq:rigtigandenordens}, the
+driven differential equation becomes
+\begin{equation}
+	\frac{d^2V_c}{dt^2}+\frac{R}{L}\frac{dV_c}{dt}
+	+\frac{1}{LC}V_c=\frac{V_0}{LC}\cos(\omega t).
+\end{equation}
+With \(\omega_0=1/\sqrt{LC}\) and
+\(\zeta=R/(2L\omega_0)\), this can also be written as
+\begin{equation}
+	\frac{d^2V_c}{dt^2}+2\zeta\omega_0\frac{dV_c}{dt}
+	+\omega_0^2V_c=\frac{V_0}{LC}\cos(\omega t).
+\end{equation}
+The total response contains a transient and a steady-state part. The
+transient decays because of the resistance, leaving the forced response
+\begin{equation}
+	V_c(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
+	\label{Particulær}
+\end{equation}
+where \(Z\) is the magnitude of the series-circuit impedance:
+\begin{equation}
+	Z=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2}.
+\end{equation}
+The phase shift of the capacitor voltage relative to the source is
+\begin{equation}
+	\varphi=-\frac{\pi}{2}
+	-\operatorname{atan2}\!\left(\omega L-\frac{1}{\omega C},R\right).
+\end{equation}
+The \(\operatorname{atan2}\) function gives the phase in the correct
+quadrant. The amplitude and phase therefore depend on the driving
+frequency and on the resistance, inductance, and capacitance.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

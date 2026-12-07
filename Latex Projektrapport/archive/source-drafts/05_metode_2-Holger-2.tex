@@ -1,0 +1,269 @@
+\chapter{Experiment 2: Series RLC Oscillation}
+
+
+
+\section{Damping}
+
+When speaking about oscillation from the RCL curcuit, you can disentegrate the different oscillations into three main grupped depending on the damping for the oscillation
+
+
+
+\textbf{Underdamping}
+When having an underdamping characterized as \(R^2 \ll 4L/C\),
+The system will experience a slow but steadily increasing damping and lowering and amplitude.
+
+\textbf{Critical damping}
+Under critical damping, as shown in Figure~\ref{fig:dampingfigur}, the response decays without oscillation. This occurs when the relationship between resistance and capacitance is:
+\begin{equation}
+	R^2 =4L/C
+\end{equation}
+
+
+\textbf{Overdamping}
+
+
+
+
+\section{Forsøgsbeskrivelse}
+The purpose of this experiment is to examine the oscillatory motion in a mechanical torsion pendulum. A torsion pendulum consists of a disc that can rotate around a fixed axis, where a wire creates a turning force that works against the rotation when the disc is turned. The experiment aims to investigate the oscillations of the pendulum and examine how they are affected by factors such as damping and external forces. By measuring the angle of the pendulum as a function of time, the motion of the oscillations can be analysed and compared with the theoretical model of harmonic and damped oscillations
+
+\section{forsøgsopstilling}
+The experimental setup consists of a round metal disc mounted on a rotary motion sensor at the top of a stand. On each side of the disc, there is a spring connected to the disc with some strings. The strings are wrapped around the disc, so the springs hang vertically on each side. At the bottom of the setup, a motor is mounted. The motor pulls a string, which causes the disc to rotate. The motor is used to apply an external force to the system, allowing the oscillations of the disc to be investigated. The rotation sensor measures the angle of the disc as a function of time, and the measurements are transferred to a computer, where the motion can be analysed.
+\section{Forsøgsprocedure }
+The experimental setup shown in figure x was used to investigate both free and driven oscillations. During the measurements, one channel of the measurement unit recorded the amplified input voltage supplied to the circuit, while a second channel measured the voltage across a specific component, such as the resistor or capacitor to observe the system's response. To examine driven oscillations, matlab was used to sweep through a range of driving frequencies, making it possible to measure how the amplitude and phase angle changed and to identify the resonant frequency. Additionally, by changing the values of the resistor, capacitor, and inductor in the circuit, different damping regimes could be realized and recorded for comparison with the theoretical model.
+
+\begin{itemize}
+    \item Noget elektrisk noget
+\end{itemize}
+
+\section{Result}
+After empirically measuring and collecting data for the RLC experiment, we obtained measured data points for the different damping regimes and transient responses of the circuit. For the first measurements, we kept the capacitance and inductance constant at \(C = 1\,\mathrm{\mu F}\) and \(L = 4.7\,\mathrm{mH}\), and changed only the resistance to create the different damping regimes.
+For these values we get that the \(\omega_0\) are equal to:
+
+\begin{equation}
+    \omega_0 = \frac{1}{\sqrt{LC}}
+    = \frac{1}{\sqrt{1\,\mathrm{\mu F}\cdot4.7\,\mathrm{mH}}}
+    = 14586.50\,\mathrm{rad\,s^{-1}}
+\end{equation}
+
+From the formula for the damping factor \(\zeta\) we find that the critical damping for the specific components, are given as:
+
+\begin{equation}
+    R_{\mathrm{critical}}
+    = 2\sqrt{\frac{L}{C}}
+    = 2\sqrt{\frac{4.7\,\mathrm{mH}}{1\,\mathrm{\mu F}}}
+    = 137.11\,\mathrm{\Omega}
+\end{equation}
+\subsection{Underdamped response}
+For the transient-response plots, the resistance in the theoretical
+model is \(R_{\mathrm{model}}\), which is not always the same as the
+nominal resistance associated with the measurement. The nominal
+\(10\,\mathrm{\Omega}\) measurement uses \(R_{\mathrm{model}} =
+25\,\mathrm{\Omega}\), while the nominal \(100\,\mathrm{\Omega}\)
+measurement uses \(R_{\mathrm{model}} = 100\,\mathrm{\Omega}\). The
+model parameters below are calculated using these model resistances.
+\textbf{Nominal measurement values}
+\begin{itemize}
+    \item \(C = 1\,\mathrm{\mu F}\) 
+    \item \(L = 4,7\,\mathrm{mH}\)
+    \item \(R = 10\,\mathrm{\Omega}\)
+    \item \(R = 100\,\mathrm{\Omega}\)
+\end{itemize}
+
+\begin{equation}
+    \alpha_{25\Omega} = \frac{R_{\mathrm{model}}}{2L}
+    = \frac{25\,\mathrm{\Omega}}{2 \cdot 4.7\,\mathrm{mH}}
+    = 2659.57\,\mathrm{s^{-1}}
+\end{equation}
+
+\begin{equation}
+    \zeta_{25\Omega} = \frac{\alpha_{25\Omega}}{\omega_0}
+    = 0.182
+\end{equation}
+
+\begin{equation}
+    \alpha_{100\Omega} = \frac{R_{\mathrm{model}}}{2L}
+    = \frac{100\,\mathrm{\Omega}}{2 \cdot 4.7\,\mathrm{mH}}
+    = 10638.30\,\mathrm{s^{-1}}
+\end{equation}
+
+\begin{equation}
+    \zeta_{100\Omega} = \frac{\alpha_{100\Omega}}{\omega_0}
+    = 0.729
+\end{equation}
+
+\begin{equation}
+    Q_{25\Omega} = \frac{1}{2\zeta_{25\Omega}} = 2.742,
+    \qquad
+    Q_{100\Omega} = \frac{1}{2\zeta_{100\Omega}} = 0.686
+\end{equation}
+
+\begin{equation}
+    V_C(t) = e^{-\alpha t}
+    \left(A\cos(\omega_d t)+B\sin(\omega_d t)\right),
+    \qquad
+    \omega_d = \sqrt{\omega_0^2-\alpha^2}
+\end{equation}
+
+\begin{equation}
+    \omega_{d,25\Omega} = 14341.99\,\mathrm{rad\,s^{-1}},
+    \qquad
+    \omega_{d,100\Omega} = 9979.61\,\mathrm{rad\,s^{-1}}
+\end{equation}
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|c|c|l|}
+        \hline
+        Nominal \(R\) (model \(R\)) & \(\omega_d\;(\mathrm{rad\,s^{-1}})\) & \(V_C(t)\;(\mathrm{V})\) \\
+        \hline
+        \(10\,(25)\,\mathrm{\Omega}\) &
+        \(14341.99\) &
+        \(\mathrm{e}^{-2659.57t}\left(A\cos(14341.99t)+B\sin(14341.99t)\right)\) \\
+        \hline
+        \(100\,(100)\,\mathrm{\Omega}\) &
+        \(9979.61\) &
+        \(\mathrm{e}^{-10638.30t}\left(A\cos(9979.61t)+B\sin(9979.61t)\right)\) \\
+        \hline
+    \end{tabular}
+    \caption{Underdamped models using the nominal measurement resistance and the corresponding \(R_{\mathrm{model}}\) used in each plot.}
+    \label{tab:underdamped-transient}
+\end{table}
+
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}{0.48\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/22_transient_response_R10_model_R25.pdf"}
+        \caption{Measured transient response and theoretical model for nominal \(R = 10\,\mathrm{\Omega}\) (model resistance \(25\,\mathrm{\Omega}\)).}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/20_transient_response_R100.pdf"}
+        \caption{Measured transient response for nominal \(R = 100\,\mathrm{\Omega}\), with \(R_{\mathrm{model}} = 100\,\mathrm{\Omega}\).}
+    \end{minipage}
+\end{figure}
+
+\subsection{Critical damping}
+For the critical damping, we tried to get as close as possible in the resistance regime to the theoretically calculated critical resistance of \(R=137.11\,\mathrm{\Omega}\). To do this and with the components available in the component stock, we measured the free damped oscillation at \(130 \Omega\) and \(136,8 \Omega\). 
+To create the \(136,8 \Omega\) resistance, we solded a \(130 \Omega\) and a \(6,8 \Omega\) resistor together. 
+
+
+\begin{table}
+    \centering
+    \begin{tabular}{|c|c|l|}
+        \hline
+        \(R_{\mathrm{model}}\) & \(\omega_d\;(\mathrm{rad\,s^{-1}})\) & Theoretical \(V_C(t)\) \\
+        \hline
+        \(130\,\mathrm{\Omega}\) & \(4637.13\) &
+        \(\mathrm{e}^{-13829.79t}(A\cos(4637.13t)+B\sin(4637.13t))\) \\
+        \hline
+        \(136.8\,\mathrm{\Omega}\) & \(985.18\) &
+        \(\mathrm{e}^{-14553.19t}(A\cos(985.18t)+B\sin(985.18t))\) \\
+        \hline
+        \(R_{\mathrm{critical}}=137.11\,\mathrm{\Omega}\) & \(0\) &
+        \((A+Bt)\mathrm{e}^{-14586.50t}\) \\
+        \hline
+    \end{tabular}
+    \caption{Near-critical measured models and the exact critical solution.}
+    \label{tab:critical-transient}
+\end{table}
+
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}{0.48\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/21_transient_response_R130.pdf"}
+        \caption{Earlier measured transient response for nominal \(R = 130\,\mathrm{\Omega}\), with \(R_{\mathrm{model}} = 130\,\mathrm{\Omega}\).}
+    \end{minipage}\hfill
+    \begin{minipage}{0.48\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/23_transient_response_R136_8.pdf"}
+        \caption{Measured transient response using measured and model resistance \(R = 136.8\,\mathrm{\Omega}\), \(L = 4.7\,\mathrm{mH}\), and \(C = 1\,\mathrm{\mu F}\).}
+    \end{minipage}
+\end{figure}
+
+\subsection{Overdamped response}
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|c|c|c|c|}
+        \hline
+        \(R\)  & \(\alpha\;(\mathrm{s^{-1}})\) &
+        \(\zeta\) & Theoretical \(V_C(t)\) \\
+        \hline
+        \(150\,\mathrm{\Omega}\) & \(19893.62\) & \(1.364\) &
+        \(A\mathrm{e}^{-6366.24t}+B\mathrm{e}^{-33421.00t}\) \\
+        \hline
+        \(200\,\mathrm{\Omega}\) & \(19148.94\) & \(1.313\) &
+        \(A\mathrm{e}^{-6742.66t}+B\mathrm{e}^{-31555.22t}\) \\
+        \hline
+        \(1000\,\mathrm{\Omega}\) & \(109574.47\) & \(7.512\) &
+        \(A\mathrm{e}^{-975.21t}+B\mathrm{e}^{-218173.72t}\) \\
+        \hline
+    \end{tabular}
+    \caption{Overdamped models; each row uses the model resistance in parentheses.}
+    \label{tab:overdamped}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}{0.32\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/17_transient_response_R1000.pdf"}
+        \caption{Measured transient response for nominal \(R = 1000\,\mathrm{\Omega}\), with \(R_{\mathrm{model}} = 1030\,\mathrm{\Omega}\).}
+    \end{minipage}\hfill
+    \begin{minipage}{0.32\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/18_transient_response_R150.pdf"}
+        \caption{Measured transient response for nominal \(R = 150\,\mathrm{\Omega}\), with \(R_{\mathrm{model}} = 187\,\mathrm{\Omega}\).}
+    \end{minipage}\hfill
+    \begin{minipage}{0.32\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/19_transient_response_R200.pdf"}
+        \caption{Measured transient response for nominal \(R = 200\,\mathrm{\Omega}\), with \(R_{\mathrm{model}} = 180\,\mathrm{\Omega}\).}
+    \end{minipage}
+\end{figure}
+
+
+\subsection{Forced-response frequency measurement}
+
+For the value of the particular solution for the 
+driven oscillation as described in the theory section\ref{particulær}
+
+\begin{equation}
+	V_c(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
+\end{equation}
+
+\begin{equation}
+    Z = \sqrt{R^2+(\omega L-\frac{1}{\omega C})^2},
+\end{equation}
+
+\begin{equation}
+    \varphi = \arctan\left(\frac{\omega L-\frac{1}{\omega C}}{R}\right).
+\end{equation}
+
+\begin{table}
+    \centering
+    \begin{tabular}{|c|c|c|}
+        \hline
+        Z & \(\varphi\) & \(V_c(t)\) \\
+        \hline
+
+        \hline
+    \end{tabular}
+    \caption{Theoretical values for the forced response.}
+    \label{tab:forced-response-theoretical}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/10_bode_magnitude_R10_channel_comparison.pdf"}
+    \caption{Measured channel ratios and theoretical capacitor-voltage gain for \(R=10\,\mathrm{\Omega}\), \(L=4.7\,\mathrm{mH}\), \(C=1\,\mathrm{\mu F}\). The legend reports fit statistics for each ratio.}
+    \par\vspace{0.5em}
+    \includegraphics[width=0.9\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/11_phase_response_R10_with_theory.pdf"}
+    \caption{Measured and theoretical phase response for \(R=10\,\mathrm{\Omega}\), \(L=4.7\,\mathrm{mH}\), \(C=1\,\mathrm{\mu F}\), using the analyser's phase convention.}
+\end{figure}
+
