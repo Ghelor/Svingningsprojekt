@@ -76,9 +76,9 @@ resistance in the theoretical model. The model parameters below use
 \(R=10\,\mathrm{\Omega}\) and \(R=100\,\mathrm{\Omega}\), respectively.
 The plots use the decay rates and frequencies listed in the theoretical
 models, rather than recalculating them from the displayed model resistance.
-The coefficients \(A\) and \(B\) are fitted by least squares to the measured
-capacitor voltage after the input transition, with \(t=0\) at the start of the
-plotted transient; values are rounded to six significant figures.
+The tables below show the theoretical response for each resistance. The
+constants \(A\) and \(B\) are left unspecified and depend on the initial
+conditions.
 \textbf{Nominal measurement values}
 \begin{itemize}
     \item \(C = 1\,\mathrm{\mu F}\) 
@@ -87,48 +87,39 @@ plotted transient; values are rounded to six significant figures.
     \item \(R = 100\,\mathrm{\Omega}\)
 \end{itemize}
 
-\begin{equation}
-    \alpha_{10\Omega} = \frac{R}{2L}
-    = \frac{10\,\mathrm{\Omega}}{2 \cdot 4.7\,\mathrm{mH}}
-    = 1063.83\,\mathrm{s^{-1}},
-    \qquad
-    \zeta_{10\Omega} = \frac{\alpha_{10\Omega}}{\omega_0}
-    = 0.07293
-\end{equation}
-
-\begin{equation}
-    \alpha_{100\Omega} = \frac{R}{2L}
-    = \frac{100\,\mathrm{\Omega}}{2 \cdot 4.7\,\mathrm{mH}}
-    = 10638.30\,\mathrm{s^{-1}}
-\end{equation}
-
-\begin{equation}
-    \zeta_{100\Omega} = \frac{\alpha_{100\Omega}}{\omega_0}
-    = 0.729
-\end{equation}
-
-\begin{equation}
-    Q_{10\Omega} = \frac{1}{2\zeta_{10\Omega}} = 6.856,
-    \qquad
-    Q_{100\Omega} = \frac{1}{2\zeta_{100\Omega}} = 0.686
-\end{equation}
-
-\begin{equation}
-    V_C(t) = e^{-\alpha t}
-    \left(A\cos(\omega_d t)+B\sin(\omega_d t)\right),
-    \qquad
-    \omega_d = \sqrt{\omega_0^2-\alpha^2}
-\end{equation}
-
-\begin{equation}
-    \omega_{d,10\Omega} = 14547.65\,\mathrm{rad\,s^{-1}},
-    \qquad
-    \omega_{d,100\Omega} = 9979.61\,\mathrm{rad\,s^{-1}}
-\end{equation}
-The exponential envelope has decay time constant
-\(\tau_{\mathrm d}=1/\alpha=2L/R\). Thus the \(10\,\Omega\) and
-\(100\,\Omega\) plots have \(\tau_{\mathrm d}=0.940\,\mathrm{ms}\)
-and \(0.0940\,\mathrm{ms}\), respectively. Here \(t\) is in seconds.
+\begin{table}[H]
+    \centering
+    \small
+    \begin{tabular}{@{}p{2.5cm}p{4.3cm}p{3.3cm}p{3.3cm}@{}}
+        \toprule
+        Parameter & Relation & \(R=10\,\mathrm{\Omega}\) & \(R=100\,\mathrm{\Omega}\) \\
+        \midrule
+        Damping rate \(\alpha\) &
+        \(\displaystyle \alpha=\frac{R}{2L}\) &
+        \(\displaystyle 1063.83\,\mathrm{s^{-1}}\) &
+        \(\displaystyle 10638.30\,\mathrm{s^{-1}}\) \\
+        Damping ratio \(\zeta\) &
+        \(\displaystyle \zeta=\frac{\alpha}{\omega_0}\) &
+        \(0.07293\) &
+        \(0.729\) \\
+        Quality factor \(Q\) &
+        \(\displaystyle Q=\frac{1}{2\zeta}\) &
+        \(6.856\) &
+        \(0.686\) \\
+        Damped angular frequency \(\omega_d\) &
+        \(\displaystyle \omega_d=\sqrt{\omega_0^2-\alpha^2}\) &
+        \(\displaystyle 14547.65\,\mathrm{rad\,s^{-1}}\) &
+        \(\displaystyle 9979.61\,\mathrm{rad\,s^{-1}}\) \\
+       
+        \midrule
+        \multicolumn{2}{@{}l}{Capacitor voltage response} &
+        \multicolumn{2}{l@{}}{\(\displaystyle
+            V_C(t)=e^{-\alpha t}
+            \left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)\)} \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:underdamped-parameters}
+\end{table}
 
 \begin{table}[H]
     \centering
@@ -138,76 +129,70 @@ and \(0.0940\,\mathrm{ms}\), respectively. Here \(t\) is in seconds.
         \hline
         \(10\,\mathrm{\Omega}\) &
         \(14547.65\) &
-        \(\mathrm{e}^{-1063.83t}\left(0.922827\cos(14547.65t)-0.131786\sin(14547.65t)\right)\) \\
+        \(\mathrm{e}^{-1063.83t}\left(A\cos(14547.65t)+B\sin(14547.65t)\right)\) \\
         \hline
         \(100\,\mathrm{\Omega}\) &
         \(9979.61\) &
-        \(\mathrm{e}^{-10638.30t}\left(-1.78712\cos(9979.61t)+1.53865\sin(9979.61t)\right)\) \\
+        \(\mathrm{e}^{-10638.30t}\left(A\cos(9979.61t)+B\sin(9979.61t)\right)\) \\
         \hline
     \end{tabular}
-    \caption{Underdamped models using the measured resistance as the model resistance.}
+    \caption{Theoretical underdamped responses using the measured resistance as the model resistance.}
     \label{tab:underdamped-transient}
 \end{table}
 
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf"}
-    \caption{Measured transient response and theoretical model using the measured and model resistance \(R = 10\,\mathrm{\Omega}\).}
+    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf}
+    \caption{Measured transient response for \(10 \Omega\) underdamped free oscillation }
 \end{figure}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf"}
-    \caption{Measured transient response for nominal \(R = 100\,\mathrm{\Omega}\), with \(R_{\mathrm{model}} = 100\,\mathrm{\Omega}\).}
+    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf}
+    \caption{Measured transient response for  \(R = 100\,\mathrm{\Omega}\)}
 \end{figure}
 
 \subsection{Critical damping}
 For the critical damping, we tried to get as close as possible in the resistance regime to the theoretically calculated critical resistance of \(R=137.11\,\mathrm{\Omega}\). To do this and with the components available in the component stock, we measured the free damped oscillation at \(130 \Omega\) and \(136,8 \Omega\). 
 To create the \(136,8 \Omega\) resistance, we solded a \(130 \Omega\) and a \(6,8 \Omega\) resistor together. 
-For these near-critical but still underdamped measurements,
-\(\tau_{\mathrm d}=2L/R_{\mathrm{model}}\) is \(0.0723\,\mathrm{ms}\) at
-\(130\,\Omega\) and \(0.0687\,\mathrm{ms}\) at \(136.8\,\Omega\).
-The coefficients \(A\) and \(B\) in the measured rows are fitted by least
-squares to the measured capacitor voltage after the input transition; the
-decay rates and damped frequencies are taken directly from the table.
 
 
-\begin{table}
+
+\begin{table} [H]
     \centering
     \begin{tabular}{|c|c|l|}
         \hline
         \(R_{\mathrm{model}}\) & \(\omega_d\;(\mathrm{rad\,s^{-1}})\) & Theoretical \(V_C(t)\) \\
         \hline
         \(130\,\mathrm{\Omega}\) & \(4637.13\) &
-        \(\mathrm{e}^{-13829.79t}(1.75661\cos(4637.13t)-4.50695\sin(4637.13t))\) \\
+        \(\mathrm{e}^{-13829.79t}(A\cos(4637.13t)+B\sin(4637.13t))\) \\
         \hline
         \(136.8\,\mathrm{\Omega}\) & \(985.18\) &
-        \(\mathrm{e}^{-14553.19t}(-1.85916\cos(985.18t)+23.1251\sin(985.18t))\) \\
+        \(\mathrm{e}^{-14553.19t}(A\cos(985.18t)+B\sin(985.18t))\) \\
         \hline
         \(R_{\mathrm{critical}}=137.11\,\mathrm{\Omega}\) & \(0\) &
         \((A+Bt)\mathrm{e}^{-14586.50t}\) \\
         \hline
     \end{tabular}
-    \caption{Near-critical measured models and the exact critical solution.}
+    \caption{values for the parameters for critical damped oscillated RCL circuits}
     \label{tab:critical-transient}
 \end{table}
 
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf"}
+    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf}
     \caption{Earlier measured transient response for nominal \(R = 130\,\mathrm{\Omega}\), with \(R_{\mathrm{model}} = 130\,\mathrm{\Omega}\).}
 \end{figure}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf"}
+    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf}
     \caption{Measured transient response using measured and model resistance \(R = 136.8\,\mathrm{\Omega}\), \(L = 4.7\,\mathrm{mH}\), and \(C = 1\,\mathrm{\mu F}\).}
 \end{figure}
 
 \subsection{Overdamped response}
-For the measured overdamped transients, the two characteristic decay rates
-are taken directly from the table, while \(A\) and \(B\) are least-squares fits
-to the measured capacitor voltage after the input transition.
+For the theoretical overdamped responses, the characteristic decay rates are
+shown in the table: 
 
 \begin{table}[H]
     \centering
@@ -217,137 +202,103 @@ to the measured capacitor voltage after the input transition.
         \(\zeta\) & Theoretical \(V_C(t)\) \\
         \hline
         \(150\,\mathrm{\Omega}\) & \(19893.62\) & \(1.364\) &
-        \(0.316956\mathrm{e}^{-6366.24t}-2.38457\mathrm{e}^{-33421.00t}\) \\
+        \(A\mathrm{e}^{-6366.24t}+B\mathrm{e}^{-33421.00t}\) \\
         \hline
         \(200\,\mathrm{\Omega}\) & \(19148.94\) & \(1.313\) &
-        \(0.312903\mathrm{e}^{-6742.66t}-2.06320\mathrm{e}^{-31555.22t}\) \\
+        \(A\mathrm{e}^{-6742.66t}+B\mathrm{e}^{-31555.22t}\) \\
         \hline
         \(1000\,\mathrm{\Omega}\) & \(109574.47\) & \(7.512\) &
-        \(0.0132971\mathrm{e}^{-975.21t}+1.91782\mathrm{e}^{-218173.72t}\) \\
+        \(A\mathrm{e}^{-975.21t}+B\mathrm{e}^{-218173.72t}\) \\
         \hline
     \end{tabular}
-    \caption{Overdamped models; each row uses the model resistance in parentheses.}
+    \caption{Overdamped parameters for the transiet RCL circuits}
     \label{tab:overdamped}
 \end{table}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf"}
-    \caption{Measured transient response for nominal \(R = 1000\,\mathrm{\Omega}\), with \(R_{\mathrm{model}} = 1030\,\mathrm{\Omega}\).}
+    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf}
+    \caption{Measured transient Overdamped response for \(R = 1000\,\mathrm{\Omega}\).}
 \end{figure}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf"}
-    \caption{Measured transient response for nominal \(R = 150\,\mathrm{\Omega}\), with \(R_{\mathrm{model}} = 187\,\mathrm{\Omega}\).}
+    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf}
+    \caption{Measured overdamped response for \(R = 150\,\mathrm{\Omega}\).}
 \end{figure}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf"}
-    \caption{Measured transient response for nominal \(R = 200\,\mathrm{\Omega}\), with \(R_{\mathrm{model}} = 180\,\mathrm{\Omega}\).}
+    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf}
+    \caption{Measured Overdamped transient response for  \(R = 200\,\mathrm{\Omega}\).}
 \end{figure}
 
 
 \subsection{Forced-response frequency measurement}
 
-For the forced response, the theoretical capacitor-voltage magnitude is
-
+For the forced response, the steady-state capacitor voltage is
 \begin{equation}
-    \left|\frac{V_C}{V_{\mathrm{in}}}\right|
-    = \frac{1}{\omega C
-    \sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2}},
+    V_C(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
+\end{equation}
+where the impedance and phase are
+\begin{equation}
+    Z=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2},
+    \qquad
+    \varphi=\tan^{-1}\left(\frac{R}{\omega L-\frac{1}{\omega C}}\right)+n\pi.
 \end{equation}
 
-\begin{equation}
-    |Z| = \sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2},
-\end{equation}
-
-\begin{equation}
-    \arg\left(\frac{V_C}{V_{\mathrm{in}}}\right)
-    = -\frac{\pi}{2}
-    - \operatorname{atan2}\left(\omega L-\frac{1}{\omega C},R\right).
-\end{equation}
-At the undamped natural frequency \(\omega_0=1/\sqrt{LC}\), the
-reactances cancel, so \(|Z|=R\). For the \(R=10\,\Omega\) measurement,
-theoretical values at \(\omega_0\) are:
 \begin{table}
     \centering
     \begin{tabular}{|l|l|}
         \hline
         Calculated quantity & Value \\
         \hline
-        Resistance \(R\) & \(10\,\mathrm{\Omega}\) \\
-        Natural frequency \(f_0\) & \(2321.51\,\mathrm{Hz}\) \\
-        Angular frequency \(\omega_0\) & \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
-        Capacitor-voltage peak frequency \(f_{\mathrm{peak}}\) &
-        \(2309.13\,\mathrm{Hz}\) \\
-        Impedance magnitude \(|Z|\) & \(10.00\,\mathrm{\Omega}\) \\
-        Impedance phase \(\arg Z\) & \(0^\circ\) \\
-        Capacitor-voltage gain \(\left|V_C/V_{\mathrm{in}}\right|\) &
-        \(6.856\,\mathrm{V/V}\) \\
-        Capacitor-voltage phase \(\arg(V_C/V_{\mathrm{in}})\) &
-        \(-90^\circ\) \\
+            Resistance \(R\) & \(10\,\mathrm{\Omega}\) \\
+            Natural frequency \(f_0\) & \(2321.51\,\mathrm{Hz}\) \\
+            Angular frequency \(\omega_0\) & \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
+            Capacitor-voltage peak frequency \(f_{\mathrm{peak}}\) &
+            \(2309.13\,\mathrm{Hz}\) \\
+            Capacitor voltage at peak \(V_{C,\mathrm{peak}}\) &
+            \(6.874V_0\) \\
         \hline
     \end{tabular}
-    \caption{Theoretical forced-response values calculated for \(R=10\,\Omega\), \(L=4.7\,\mathrm{mH}\), and \(C=1\,\mathrm{\mu F}\). The impedance and capacitor-voltage gain and phase are evaluated at \(\omega_0\); \(f_{\mathrm{peak}}\) is the frequency of maximum capacitor-voltage gain. The analyzer uses the opposite phase sign, so its corresponding capacitor-voltage phase at \(\omega_0\) is \(+90^\circ\).}
+    \caption{Values for Forced response for the 10 \(\Omega\) RCL circuit}
     \label{tab:forced-response-theoretical}
 \end{table}
-The CSV records the network analyzer's channel magnitudes in volts; it does not
-label them as \(V_{\mathrm{peak}}\). The plotted gain is a ratio of channel
-magnitudes, so a peak-versus-RMS convention cancels provided both channels use
-the same convention. At \(\omega_0\), the predicted capacitor-voltage magnitude
-is \(6.856\) times the input-voltage magnitude.
 For the driven oscillation, a network analysis was made with the Digilent
-measuring tool to measure the magnitude and phase response of the RLC circuit:
-\begin{figure}[H]
+measuring tool to measure the magnitude and phase response of the RCL circuit:
+\begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.9\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf"}
-    \caption{Measured channel ratios and theoretical capacitor-voltage gain for \(R=10\,\mathrm{\Omega}\), \(L=4.7\,\mathrm{mH}\), \(C=1\,\mathrm{\mu F}\). The legend reports fit statistics for each ratio.}
-    \par\vspace{0.5em}
-    \includegraphics[width=0.9\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf"}
-    \caption{Measured and theoretical phase response for \(R=10\,\mathrm{\Omega}\), \(L=4.7\,\mathrm{mH}\), \(C=1\,\mathrm{\mu F}\), using the analyzer's phase convention.}
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf}
+    \caption{ Measured Voltage peak as a function of frequency with \(R=10\,\Omega\), \(L=4.7\,\mathrm{mH}\), and \(C=1\,\mathrm{\mu F}\)}
+\end{figure}
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf}
+    \caption{Phase change for the forced response with \(R=10\,\Omega\),RCL circuit under transiet Bode analysis}
 \end{figure}
 
-For comparison, the forced response was also measured with a nominal
-resistance of \(1000\,\mathrm{\Omega}\). This is strongly overdamped, with
-\(\zeta=7.293\). In this case \(f_0\) is a reference frequency rather than a
-resonant gain peak. The theoretical values at \(f_0\), using the nominal
-resistance in the model, are:
+We also measured the forced response for the \(R=1000\,\Omega\) RCL circuit, to see the difference between a underdamped and overdamped system, for this setup the different values for the change in voltage over frequency where equal to:
 
-\begin{table}[H]
+\begin{table}
     \centering
     \begin{tabular}{|l|l|}
         \hline
         Calculated quantity & Value \\
         \hline
-        Resistance \(R\) & \(1000\,\mathrm{\Omega}\) \\
-        Damping ratio \(\zeta\) & \(7.293\) \\
-        Natural frequency \(f_0\) & \(2321.51\,\mathrm{Hz}\) \\
-        Capacitor-voltage gain at \(f_0\) &
-        \(0.06856\,\mathrm{V/V}\;(-23.28\,\mathrm{dB})\) \\
+            Resistance \(R\) & \(1000\,\mathrm{\Omega}\) \\
+            Natural frequency \(f_0\) & \(2321.51\,\mathrm{Hz}\) \\
+            Angular frequency \(\omega_0\) & \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
+            Capacitor-voltage peak frequency \(f_{\mathrm{peak}}\) &
+            \(0\,\mathrm{Hz}\) (DC) \\
+            Capacitor voltage at peak \(V_{C,\mathrm{peak}}\) &
+            \(V_0\) \\
         \hline
     \end{tabular}
-    \caption{Theoretical forced-response values for \(R=1000\,\Omega\),
-    \(L=4.7\,\mathrm{mH}\), and \(C=1\,\mathrm{\mu F}\).}
-    \label{tab:forced-response-r1000}
+    \caption{Values for Forced response for the 1000 \(\Omega\) RCL circuit}
+    \label{tab:forced-response-theoretical-r1000}
 \end{table}
-
-Figure~\ref{fig:forced-response-r1000} compares the measured channel ratios
-with the theoretical capacitor-voltage gain. The plot marks \(f_0\), reports
-the theoretical and interpolated measured ratios there, and gives the fit
-statistics. \(R^2\) and NRMSE are calculated from the gain values in dB; the
-percentage differences at \(f_0\) are calculated from the linear gain values.
-Neither channel direction agrees well with the nominal-\(R\) model:
-\(V_1/V_2\) gives \(R^2=-9.072\) and NRMSE \(=88.88\%\), while \(V_2/V_1\)
-gives \(R^2=-10.383\) and NRMSE \(=94.50\%\). This comparison therefore does
-not validate the model; the channel mapping and effective circuit resistance
-should be checked before interpreting the measurement further.
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.9\linewidth]{"../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf"}
-    \caption{Measured channel magnitude ratios in both directions and theoretical
-    capacitor-voltage gain for nominal \(R=1000\,\mathrm{\Omega}\),
-    \(L=4.7\,\mathrm{mH}\), and \(C=1\,\mathrm{\mu F}\). The annotation shows
-    the theoretical gain at \(f_0\), its difference from the interpolated
-    measurement, and the fit statistics.}
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf}
+    \caption{Measured Voltage peak as a function of frequency with \(R=1000\,\Omega\), \(L=4.7\,\mathrm{mH} \), and \(C=1\,\mathrm{\mu F}\) under transient bode analysis of the measured RCL circuit}
     \label{fig:forced-response-r1000}
 \end{figure}

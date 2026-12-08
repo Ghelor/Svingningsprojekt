@@ -8,21 +8,21 @@
 \contentsline {figure}{\numberline {4.1}{\ignorespaces Overview of the Digilent measurement unit and RLC circuit board.}}{12}{figure.caption.4}%
 \contentsline {figure}{\numberline {4.2}{\ignorespaces Closer view of the RLC circuit board and measurement unit.}}{12}{figure.caption.5}%
 \contentsline {figure}{\numberline {4.3}{\ignorespaces Close-up of the circuit-board connections and attached component.}}{13}{figure.caption.6}%
-\contentsline {figure}{\numberline {4.4}{\ignorespaces Measured transient response and theoretical model using the measured and model resistance \(R = 10\,\mathrm {\Omega }\).}}{15}{figure.caption.8}%
-\contentsline {figure}{\numberline {4.5}{\ignorespaces Measured transient response for nominal \(R = 100\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 100\,\mathrm {\Omega }\).}}{15}{figure.caption.9}%
-\contentsline {figure}{\numberline {4.6}{\ignorespaces Earlier measured transient response for nominal \(R = 130\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 130\,\mathrm {\Omega }\).}}{16}{figure.caption.11}%
-\contentsline {figure}{\numberline {4.7}{\ignorespaces Measured transient response using measured and model resistance \(R = 136.8\,\mathrm {\Omega }\), \(L = 4.7\,\mathrm {mH}\), and \(C = 1\,\mathrm {\mu F}\).}}{17}{figure.caption.12}%
-\contentsline {figure}{\numberline {4.8}{\ignorespaces Measured transient response for nominal \(R = 1000\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 1030\,\mathrm {\Omega }\).}}{18}{figure.caption.14}%
-\contentsline {figure}{\numberline {4.9}{\ignorespaces Measured transient response for nominal \(R = 150\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 187\,\mathrm {\Omega }\).}}{18}{figure.caption.15}%
-\contentsline {figure}{\numberline {4.10}{\ignorespaces Measured transient response for nominal \(R = 200\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 180\,\mathrm {\Omega }\).}}{19}{figure.caption.16}%
-\contentsline {figure}{\numberline {4.11}{\ignorespaces Measured channel ratios and theoretical capacitor-voltage gain for \(R=10\,\mathrm {\Omega }\), \(L=4.7\,\mathrm {mH}\), \(C=1\,\mathrm {\mu F}\). The legend reports fit statistics for each ratio.}}{20}{figure.caption.18}%
-\contentsline {figure}{\numberline {4.12}{\ignorespaces Measured and theoretical phase response for \(R=10\,\mathrm {\Omega }\), \(L=4.7\,\mathrm {mH}\), \(C=1\,\mathrm {\mu F}\), using the analyzer's phase convention.}}{20}{figure.caption.18}%
-\contentsline {figure}{\numberline {4.13}{\ignorespaces Measured channel magnitude ratios in both directions and theoretical capacitor-voltage gain for nominal \(R=1000\,\mathrm {\Omega }\), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\). The annotation shows the theoretical gain at \(f_0\), its difference from the interpolated measurement, and the fit statistics.}}{21}{figure.caption.20}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Measured transient response for \(10 \Omega \) underdamped free oscillation }}{14}{figure.caption.9}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Measured transient response for \(R = 100\,\mathrm {\Omega }\)}}{15}{figure.caption.10}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Earlier measured transient response for nominal \(R = 130\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 130\,\mathrm {\Omega }\).}}{16}{figure.caption.12}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Measured transient response using measured and model resistance \(R = 136.8\,\mathrm {\Omega }\), \(L = 4.7\,\mathrm {mH}\), and \(C = 1\,\mathrm {\mu F}\).}}{16}{figure.caption.13}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Measured transient Overdamped response for \(R = 1000\,\mathrm {\Omega }\).}}{17}{figure.caption.15}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Measured overdamped response for \(R = 150\,\mathrm {\Omega }\).}}{18}{figure.caption.16}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Measured Overdamped transient response for \(R = 200\,\mathrm {\Omega }\).}}{18}{figure.caption.17}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Measured Voltage peak as a function of frequency with \(R=10\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\)}}{19}{figure.caption.19}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Phase change for the forced response with \(R=10\,\Omega \),RCL circuit under transiet Bode analysis}}{20}{figure.caption.20}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Measured Voltage peak as a function of frequency with \(R=1000\,\Omega \), \(L=4.7\,\mathrm {mH} \), and \(C=1\,\mathrm {\mu F}\) under transient bode analysis of the measured RCL circuit}}{21}{figure.caption.22}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
+\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{34}{figure.caption.27}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {C.1}{\ignorespaces Signatures for the group contract}}{65}{figure.caption.25}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }

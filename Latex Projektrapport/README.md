@@ -3,7 +3,7 @@
 This folder contains three separate document projects:
 
 - **LaTeX report:** `main.tex` is the canonical entry point. Its chapters, front matter, appendices, figures, and bibliography are in `kapitler/`, `frontmatter/`, `bilag/`, `Figurer/`, and `references.bib`.
-- **Typst report:** `Typst Projektrapport/main.typ` is a separate version with its own sources and bibliography.
+- **Typst report:** `Typst Projektrapport/main.typ` mirrors the current LaTeX report content, with split sources and its own bibliography.
 - **Presentation:** `Presentation_Mitvejsevaluering/presentation.tex` is a separate presentation project.
 
 Run `latexmk -pdf main.tex` from this folder to build the LaTeX report. Run `latexmk -pdf presentation.tex` from `Presentation_Mitvejsevaluering/` to build the presentation. LaTeX build files and PDFs are written to each project's `build/` folder. For Typst, run `typst compile --root ../.. main.typ build/main.pdf` from `Typst Projektrapport/`; the wider root is needed because the report shares figures and plots outside that subfolder.

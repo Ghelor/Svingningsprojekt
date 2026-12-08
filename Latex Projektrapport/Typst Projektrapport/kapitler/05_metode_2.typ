@@ -1,237 +1,262 @@
 = Experiment 2: Series RLC Oscillation
 
-== Theoretical explanation
-
-For an RLC circuit, oscillations can be created by connecting the components. The current is described by:
-
-#align(center)[$
-  (d^2 i)/(d t^2) + R/L (d i)/(d t) + 1/(L C) i = 0
-$]
-
 == Damping
 
-Oscillations from the RLC circuit can be divided into three main groups depending on the damping.
+Oscillations in the RLC circuit can be divided into three main groups depending on the damping.
 
 *Underdamping*
 
-For underdamping, characterised by $R^2 < 4 L/C$, the system experiences a slow but steadily increasing damping and decreasing amplitude.
+For underdamping, characterised by $R^2 << 4 L/C$, the system experiences a slowly increasing damping and a decreasing amplitude.
 
 *Critical damping*
 
-Critical damping, as shown in @fig-screenshot001, is when the damping is smoothed out in one decaying function. This happens when the relation between resistance and capacitance is:
-
-#figure(
-  image("../../Figurer/screenshot001.png", width: 70%),
-  caption: [Critical damping response.],
-) <fig-screenshot001>
+Under critical damping, as shown in @fig-dampingfigur, the response decays without oscillation. This occurs when the relationship between resistance and capacitance is:
 
 #align(center)[$ R^2 = 4 L/C $]
 
 *Overdamping*
 
-== Experimental description
+== Experimental Description
 
 The purpose of this experiment is to examine the oscillatory motion in a mechanical torsion pendulum. A torsion pendulum consists of a disc that can rotate around a fixed axis, where a wire creates a turning force that works against the rotation when the disc is turned. The experiment aims to investigate the oscillations of the pendulum and examine how they are affected by factors such as damping and external forces. By measuring the angle of the pendulum as a function of time, the motion of the oscillations can be analysed and compared with the theoretical model of harmonic and damped oscillations.
 
-== Experimental setup
+== Experimental Setup
 
-The experimental setup consists of a round metal disc mounted on a rotary motion sensor at the top of a stand. On each side of the disc, there is a spring connected to the disc with some strings. The strings are wrapped around the disc, so the springs hang vertically on each side. At the bottom of the setup, a motor is mounted. The motor pulls a string, which causes the disc to rotate. The motor is used to apply an external force to the system, allowing the oscillations of the disc to be investigated. The rotation sensor measures the angle of the disc as a function of time, and the measurements are transferred to a computer, where the motion can be analysed.
+The experimental setup consists of a round metal disc mounted on a rotary motion sensor at the top of a stand. On each side of the disc, there is a spring connected to the disc with strings. The strings are wrapped around the disc, so the springs hang vertically on each side. At the bottom of the setup, a motor is mounted. The motor pulls a string, which causes the disc to rotate. The motor is used to apply an external force to the system, allowing the oscillations of the disc to be investigated. The rotation sensor measures the angle of the disc as a function of time, and the measurements are transferred to a computer, where the motion can be analysed.
 
-== Experimental procedure
+== Experimental Procedure
 
-The experimental setup shown in figure x was used to investigate both free and driven oscillations. During the measurements, one channel of the measurement unit recorded the amplified input voltage supplied to the circuit, while a second channel measured the voltage across a specific component, such as the resistor or capacitor, to observe the system's response. To examine driven oscillations, Matlab was used to sweep through a range of driving frequencies, making it possible to measure how the amplitude and phase angle changed and to identify the resonant frequency. Additionally, by changing the values of the resistor, capacitor, and inductor in the circuit, different damping regimes could be realised and recorded for comparison with the theoretical model.
+The experimental setup shown in @fig-rlc-setup-overview–@fig-rlc-board-connections was used to investigate both free and driven oscillations. During the measurements, one channel of the measurement unit recorded the amplified input voltage supplied to the circuit, while a second channel measured the voltage across a specific component, such as the resistor or capacitor, to observe the system's response. To examine driven oscillations, Matlab was used to sweep through a range of driving frequencies, making it possible to measure how the amplitude and phase angle changed and to identify the resonant frequency. Additionally, by changing the values of the resistor, capacitor, and inductor in the circuit, different damping regimes could be realised and recorded for comparison with the theoretical model.
+
+#figure(
+  image("../../Figurer/rlc-measurement-setup-overview.jpeg", width: 76%),
+  caption: [Overview of the Digilent measurement unit and RLC circuit board.],
+) <fig-rlc-setup-overview>
+
+#figure(
+  image("../../Figurer/rlc-board-overview.jpeg", width: 76%),
+  caption: [Closer view of the RLC circuit board and measurement unit.],
+) <fig-rlc-board-overview>
+
+#figure(
+  image("../../Figurer/rlc-board-connections.jpeg", width: 70%),
+  caption: [Close-up of the circuit-board connections and attached component.],
+) <fig-rlc-board-connections>
 
 - Noget elektrisk noget
 
 == Result
 
-After measuring and collecting data for the RLC experiment, values were obtained for the different damping regimes. The capacitance and inductance were kept constant at $C = 1 mu"F"$ and $L = 4.7 "mH"$.
+After empirically measuring and collecting data for the RLC experiment, measured data points were obtained for the different damping regimes and transient responses of the circuit. For the first measurements, the capacitance and inductance were kept constant at $C = 1 mu "F"$ and $L = 4.7 "mH"$, and only the resistance was changed to create the different damping regimes.
 
-#align(center)[$ omega_0 = 1/sqrt(L C) = 14588 "rad s"^(-1) $]
+For these values, $omega_0$ is:
 
-The critical resistance is
+#align(center)[$
+  omega_0 = 1/sqrt(L C)
+  = 1/sqrt(1 mu "F" dot 4.7 "mH")
+  = 14586.50 "rad s"^(-1)
+$]
 
-#align(center)[$ R_"critical" = 2 sqrt(L/C) = 137.11 Omega $]
+From the formula for the damping factor $zeta$, the critical damping resistance for these components is:
 
-The transient curves use the decay rates, damped frequencies, and overdamped
-roots stated in the theoretical models, rather than recalculating them from
-the displayed model resistance. For measured transients, $A$ and $B$ are
-least-squares fits to the measured capacitor voltage after the input
-transition.
+#align(center)[$
+  R_"critical" = 2 sqrt(L/C)
+  = 2 sqrt((4.7 "mH")/(1 mu "F"))
+  = 137.11 Omega
+$]
 
-=== Underdamped response
+== Underdamped Response
 
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf", width: 90%),
-  caption: [Measured transient response and theoretical model using the measured and model resistance $R = 10 Omega$.],
-)
+For each transient-response plot, the measured resistance is used as the resistance in the theoretical model. The model parameters below use $R = 10 Omega$ and $R = 100 Omega$, respectively. The plots use the decay rates and frequencies listed in the theoretical models, rather than recalculating them from the displayed model resistance. The tables below show the theoretical response for each resistance. The constants $A$ and $B$ are left unspecified and depend on the initial conditions.
 
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf", width: 90%),
-  caption: [Measured transient response and theoretical model for $R = 100 Omega$.],
-)
+*Nominal measurement values*
 
-=== Critically damped response
+- $C = 1 mu "F"$
+- $L = 4.7 "mH"$
+- $R = 10 Omega$
+- $R = 100 Omega$
 
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf", width: 90%),
-  caption: [Measured transient response and theoretical model near critical damping for nominal $R = 130 Omega$.],
-)
-
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf", width: 90%),
-  caption: [Measured transient response and fitted RLC model using $R = 136.8 Omega$, $L = 4.7 "mH"$, and $C = 1 mu"F"$.],
-)
-
-The earlier measurement at nominal $R = 130 Omega$ is compared with the later measurement at $R = 136.8 Omega$. Both measured resistances are below $R_"critical" = 137.11 Omega$ and are therefore slightly underdamped.
-
-#align(center)[
-  #table(
-    columns: 3,
-    align: (center, center, left),
-    [*R*], [*$omega_d$*], [*Theoretical $V_C(t)$*],
-    [$130 Omega$], [$4637.13 "rad s"^(-1)$], [$e^(-13829.79t)(1.75661 cos(4637.13t)-4.50695 sin(4637.13t))$],
-    [$136.8 Omega$], [$985.18 "rad s"^(-1)$], [$e^(-14553.19t)(-1.85916 cos(985.18t)+23.1251 sin(985.18t))$],
-    [$137.11 Omega$], [$0$], [$(A+B t)e^(-14586.50t)$],
-  )
+#block[
+  #set text(size: 8pt)
+  #figure(
+    table(
+      columns: (1.1fr, 1.4fr, 1fr, 1fr),
+      align: (left, left, center, center),
+      stroke: none,
+      inset: 4pt,
+      [*Parameter*], [*Relation*], [*$R = 10 Omega$*], [*$R = 100 Omega$*],
+      [Damping rate $alpha$], [$alpha = R/(2L)$], [$1063.83 "s"^(-1)$], [$10638.30 "s"^(-1)$],
+      [Damping ratio $zeta$], [$zeta = alpha/omega_0$], [$0.07293$], [$0.729$],
+      [Quality factor $Q$], [$Q = 1/(2 zeta)$], [$6.856$], [$0.686$],
+      [Damped angular frequency $omega_d$], [$omega_d = sqrt(omega_0^2 - alpha^2)$], [$14547.65 "rad s"^(-1)$], [$9979.61 "rad s"^(-1)$],
+      table.hline(),
+      table.cell(colspan: 2)[Capacitor voltage response],
+      table.cell(colspan: 2)[$V_C(t) = e^(-alpha t) (A cos(omega_d t) + B sin(omega_d t))$],
+    ),
+    caption: [Underdamped parameters and theoretical capacitor-voltage response.],
+    kind: table,
+  ) <tab-underdamped-parameters>
 ]
 
-=== Overdamped response
+#block[
+  #set text(size: 8pt)
+  #figure(
+    table(
+      columns: (1fr, 1.5fr, 3fr),
+      align: (center, center, left),
+      inset: 4pt,
+      [*Measured/model $R$*], [*$omega_d ("rad s"^(-1))$*], [*$V_C(t) ("V")$*],
+      [$10 Omega$], [$14547.65$], [$e^(-1063.83t) (A cos(14547.65t) + B sin(14547.65t))$],
+      [$100 Omega$], [$9979.61$], [$e^(-10638.30t) (A cos(9979.61t) + B sin(9979.61t))$],
+    ),
+    caption: [Theoretical underdamped responses using the measured resistance as the model resistance.],
+    kind: table,
+  ) <tab-underdamped-transient>
+]
 
 #figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf", width: 90%),
-  caption: [Measured transient response and theoretical model for nominal $R = 1000 Omega$.],
+  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf", width: 92%),
+  caption: [Measured transient response for $10 Omega$ underdamped free oscillation.],
 )
 
 #figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf", width: 90%),
-  caption: [Measured transient response and theoretical model for nominal $R = 150 Omega$.],
+  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf", width: 92%),
+  caption: [Measured transient response for $R = 100 Omega$.],
+)
+
+== Critical Damping
+
+For critical damping, the resistance was brought as close as possible to the theoretically calculated critical resistance of $R = 137.11 Omega$. With the components available, free damped oscillations were measured at $130 Omega$ and $136.8 Omega$. To create the $136.8 Omega$ resistance, a $130 Omega$ and a $6.8 Omega$ resistor were soldered together.
+
+#block[
+  #set text(size: 8pt)
+  #figure(
+    table(
+      columns: (1.2fr, 1.3fr, 3.5fr),
+      align: (center, center, left),
+      inset: 4pt,
+      [*$R_"model"$*], [*$omega_d ("rad s"^(-1))$*], [*Theoretical $V_C(t)$*],
+      [$130 Omega$], [$4637.13$], [$e^(-13829.79t) (A cos(4637.13t) + B sin(4637.13t))$],
+      [$136.8 Omega$], [$985.18$], [$e^(-14553.19t) (A cos(985.18t) + B sin(985.18t))$],
+      [$R_"critical" = 137.11 Omega$], [$0$], [$(A + B t)e^(-14586.50t)$],
+    ),
+    caption: [Values for the parameters of critically damped RLC circuits.],
+    kind: table,
+  ) <tab-critical-transient>
+]
+
+#figure(
+  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf", width: 92%),
+  caption: [Earlier measured transient response for nominal $R = 130 Omega$, with $R_"model" = 130 Omega$.],
 )
 
 #figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf", width: 90%),
-  caption: [Measured transient response and theoretical model for nominal $R = 200 Omega$.],
+  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf", width: 92%),
+  caption: [Measured transient response using measured and model resistance $R = 136.8 Omega$, $L = 4.7 "mH"$, and $C = 1 mu "F"$.],
 )
 
-Other figures:
+== Overdamped Response
+
+For the theoretical overdamped responses, the characteristic decay rates are shown in the table:
+
+#block[
+  #set text(size: 8pt)
+  #figure(
+    table(
+      columns: (1fr, 1.2fr, 0.8fr, 3fr),
+      align: (center, center, center, left),
+      inset: 4pt,
+      [*$R$*], [*$alpha ("s"^(-1))$*], [*$zeta$*], [*Theoretical $V_C(t)$*],
+      [$150 Omega$], [$19893.62$], [$1.364$], [$A e^(-6366.24t) + B e^(-33421.00t)$],
+      [$200 Omega$], [$19148.94$], [$1.313$], [$A e^(-6742.66t) + B e^(-31555.22t)$],
+      [$1000 Omega$], [$109574.47$], [$7.512$], [$A e^(-975.21t) + B e^(-218173.72t)$],
+    ),
+    caption: [Overdamped parameters for the transient RLC circuits.],
+    kind: table,
+  ) <tab-overdamped>
+]
 
 #figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/12_capacitor_voltage_ratio_R0.pdf", width: 90%),
-  caption: [Measured and theoretical capacitor-to-input voltage ratio with no external resistance.],
-)
-
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/13_capacitor_voltage_R0.pdf", width: 90%),
-  caption: [Measured and theoretical capacitor voltage with no external resistance.],
-)
-
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/14_phase_response_R0.pdf", width: 90%),
-  caption: [Measured and theoretical phase response with no external resistance.],
-)
-
-=== Underdamped response
-
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/01_measured_sweep_signals_R10.pdf", width: 90%),
-  caption: [Measured input and capacitor voltages during the frequency sweep for $R = 10 Omega$.],
-)
-
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/02_theoretical_frequency_response_R10.pdf", width: 90%),
-  caption: [Theoretical frequency response for $R = 10 Omega$.],
+  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf", width: 92%),
+  caption: [Measured transient overdamped response for $R = 1000 Omega$.],
 )
 
 #figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/03_theoretical_bode_magnitude_R10.pdf", width: 90%),
-  caption: [Theoretical Bode magnitude for $R = 10 Omega$.],
+  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf", width: 92%),
+  caption: [Measured overdamped response for $R = 150 Omega$.],
 )
 
 #figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/04_theoretical_phase_response_R10.pdf", width: 90%),
-  caption: [Theoretical phase response for $R = 10 Omega$.],
+  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf", width: 92%),
+  caption: [Measured overdamped transient response for $R = 200 Omega$.],
 )
 
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/05_measured_sweep_fft_transfer_R10.pdf", width: 90%),
-  caption: [Measured transfer-function magnitude from the frequency-sweep data for $R = 10 Omega$.],
-)
+== Forced-Response Frequency Measurement
 
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/06_network_analyzer_channel1_vs_theory_R10.pdf", width: 90%),
-  caption: [Measured network-analyzer response compared with the theoretical response for $R = 10 Omega$.],
-)
+For the forced response, the steady-state capacitor voltage is
 
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/07_theoretical_bode_diagram_R10.pdf", width: 90%),
-  caption: [Theoretical Bode magnitude and phase for $R = 10 Omega$.],
-)
+#align(center)[$ V_C(t) = V_0/(omega C Z) cos(omega t + phi), $]
 
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/08_theoretical_step_response_R10.pdf", width: 90%),
-  caption: [Theoretical step response for $R = 10 Omega$.],
-)
-
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/09_sweep_signals_R10.pdf", width: 90%),
-  caption: [Measured channel voltages during the frequency sweep for $R = 10 Omega$.],
-)
-
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10.pdf", width: 90%),
-  caption: [Measured and theoretical Bode magnitude for $R = 10 Omega$.],
-)
-
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10.pdf", width: 90%),
-  caption: [Measured and theoretical phase response for $R = 10 Omega$.],
-)
-
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000.pdf", width: 90%),
-  caption: [Measured and theoretical Bode magnitude for $R = 1000 Omega$.],
-)
-
-#figure(
-  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000.pdf", width: 90%),
-  caption: [Measured phase response for $R = 1000 Omega$.],
-)
-
-=== Forced-response frequency measurement
-
-The forced response was measured with the Digilent WaveForms network analyser while sweeping the drive frequency. In the exported measurements, Channel 2 is the drive reference and Channel 1 is the measured response. The component values for the $R = 10 Omega$ measurement were $L = 4.7 "mH"$ and $C = 1 mu"F"$.
-
-The theoretical capacitor-to-input transfer function is
+where the impedance and phase are
 
 #align(center)[$
-  H_C(j omega) = 1/(1 - omega^2 L C + j omega R C),
-  quad omega = 2 pi f
+  Z = sqrt(R^2 + (omega L - 1/(omega C))^2),
+  quad phi = tan^(-1)(R/(omega L - 1/(omega C))) + n pi.
 $]
 
-The measurement CSV marks Channel 2 as a relative measurement. The channel ratio was therefore checked in both directions: Channel 1 / Channel 2 was compared with $|H_C|$, while the reciprocal was retained as a channel-convention check.
+#block[
+  #set text(size: 8pt)
+  #figure(
+    table(
+      columns: (1.7fr, 1fr),
+      align: (left, left),
+      inset: 4pt,
+      [*Calculated quantity*], [*Value*],
+      [Resistance $R$], [$10 Omega$],
+      [Natural frequency $f_0$], [$2321.51 "Hz"$],
+      [Angular frequency $omega_0$], [$14586.50 "rad s"^(-1)$],
+      [Capacitor-voltage peak frequency $f_"peak"$], [$2309.13 "Hz"$],
+      [Capacitor voltage at peak $V_(C,"peak")$], [$6.874 V_0$],
+    ),
+    caption: [Values for the forced response of the $10 Omega$ RLC circuit.],
+    kind: table,
+  ) <tab-forced-response-theoretical>
+]
 
-Agreement was quantified with the coefficient of determination,
-
-#align(center)[$
-  R^2 = 1 - (sum_i (y_i - hat(y)_i)^2)/(sum_i (y_i - bar(y))^2)
-$]
-
-and the normalized root-mean-square error,
-
-#align(center)[$
-  "NRMSE" = 100%
-  (sqrt((1/n) sum_i (y_i - hat(y)_i)^2))/(y_"max" - y_"min")
-$]
-
-The measured frequencies and voltages were read from the exported network-analyser CSV.
+For the driven oscillation, a network analysis was made with the Digilent measuring tool to measure the magnitude and phase response of the RLC circuit:
 
 #figure(
   image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf", width: 90%),
-  caption: [Measured channel ratios and theoretical capacitor-voltage gain for $R = 10 Omega$, $L = 4.7 "mH"$, and $C = 1 mu"F"$.],
+  caption: [Measured voltage peak as a function of frequency with $R = 10 Omega$, $L = 4.7 "mH"$, and $C = 1 mu "F"$.],
 )
 
 #figure(
   image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf", width: 90%),
-  caption: [Measured and theoretical phase response using the network analyser's phase convention.],
+  caption: [Phase change for the forced response with $R = 10 Omega$, RLC circuit under transient Bode analysis.],
 )
 
+The forced response was also measured for the $R = 1000 Omega$ RLC circuit to compare an underdamped and an overdamped system. The values for the change in voltage over frequency for this setup were:
+
+#block[
+  #set text(size: 8pt)
+  #figure(
+    table(
+      columns: (1.7fr, 1fr),
+      align: (left, left),
+      inset: 4pt,
+      [*Calculated quantity*], [*Value*],
+      [Resistance $R$], [$1000 Omega$],
+      [Natural frequency $f_0$], [$2321.51 "Hz"$],
+      [Angular frequency $omega_0$], [$14586.50 "rad s"^(-1)$],
+      [Capacitor-voltage peak frequency $f_"peak"$], [$0 "Hz" ("DC")$],
+      [Capacitor voltage at peak $V_(C,"peak")$], [$V_0$],
+    ),
+    caption: [Values for the forced response of the $1000 Omega$ RLC circuit.],
+    kind: table,
+  ) <tab-forced-response-theoretical-r1000>
+]
+
+#figure(
+  image("../../../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf", width: 90%),
+  caption: [Measured voltage peak as a function of frequency with $R = 1000 Omega$, $L = 4.7 "mH"$, and $C = 1 mu "F"$ under transient Bode analysis of the measured RLC circuit.],
+) <fig-forced-response-r1000>

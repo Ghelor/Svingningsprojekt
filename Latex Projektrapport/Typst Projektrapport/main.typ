@@ -1,42 +1,34 @@
-#set document(title: "Svingninger", author: "Holger, Sebastian, Liv, Casper, Nicole")
+#set document(
+  title: "Free and Driven Harmonic Oscillations",
+  author: "Holger, Sebastian, Liv, Casper, Nicole",
+)
+
+#let navy = rgb("#1c354e")
+#let blue = rgb("#00468c")
+#let report-header = align(left)[#text(size: 8pt, fill: navy)[*Svingningsprojekt*]]
+#let report-footer = context align(center)[#text(size: 9pt, fill: navy)[#counter(page).display()]]
+
 #set page(
   paper: "a4",
-  margin: 3cm,
-  footer: context align(center)[#counter(page).display()],
+  margin: (top: 2.7cm, bottom: 2.7cm, left: 3cm, right: 3cm),
+  header: report-header,
+  footer: report-footer,
 )
-#set text(font: "Libertinus Serif", size: 10pt, lang: "en")
-#set par(leading: 0.55em, justify: true)
+#set text(font: "Libertinus Serif", size: 10.5pt, lang: "en")
+#set par(leading: 0.6em, spacing: 0.45em, justify: true)
 #set heading(numbering: "1.1")
 #set math.equation(numbering: "(1)")
+#show link: set text(fill: blue)
+#show heading.where(level: 1): set text(fill: navy, weight: "bold", size: 20pt)
+#show heading.where(level: 2): set text(fill: navy, weight: "bold", size: 14pt)
+#show heading.where(level: 3): set text(fill: navy, weight: "bold", size: 11pt)
+#show raw: set text(size: 7pt)
 
 #include "frontmatter/forside.typ"
 #pagebreak()
 
-#set page(numbering: "i")
-#heading(level: 1, numbering: none)[Abstract]
-
-Vi skal huske alt det her
-
-Forside \
-Evt. forord \
-Indholdsfortegnelse \
-Ordliste over anvendte forkortelser \
-Abstract/resumé \
-Hypotese/projektets formål \
-Indledning \
-Metoder og materialer \
-Resultater \
-Diskussion \
-Konklusion \
-Perspektivering \
-Referencer/litteraturliste \
-Bilag
-
+#set page(numbering: "i", header: report-header, footer: report-footer)
 #outline(title: [Contents], depth: 3)
-#pagebreak()
-#outline(title: [List of figures], target: figure)
-#pagebreak()
-#outline(title: [List of tables], target: figure.where(kind: table))
 #pagebreak()
 
 #set page(numbering: "1")
@@ -50,10 +42,13 @@ Bilag
 #include "kapitler/07_konklusion.typ"
 
 #pagebreak()
-= References
-#bibliography("references.bib", style: "ieee")
+#set heading(numbering: none)
+#bibliography("references.bib", title: [References], style: "ieee")
 
 #pagebreak()
-#set heading(numbering: "A.1")
+#outline(title: [List of figures], target: figure.where(kind: image))
+#pagebreak()
+#outline(title: [List of tables], target: figure.where(kind: table))
+
+#pagebreak()
 #include "bilag/bilagA.typ"
-#include "bilag/bilagB.typ"

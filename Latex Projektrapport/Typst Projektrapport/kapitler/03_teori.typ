@@ -1,146 +1,200 @@
 = Theory
 
 == The General Harmonic Oscillation
-Damped harmonic oscillation in a system can in general be described from the relation between the different motions described by the second-order differential equation#footnote[#cite(<wikipedia_harmonic_oscillator>)]:
+
+Damped harmonic oscillation in a system can in general be described by the relation between the different motions in the second-order differential equation#footnote[#cite(<wikipedia_harmonic_oscillator>)]:
 
 $
-  (d^2 x)/(d t^2) + 2 zeta omega_0 (d x)/(d t) + omega_0^2 x = f
+  (d^2 x)/(d t^2)
+  + 2 zeta omega_0 (d x)/(d t)
+  + omega_0^2 x = f
 $ <eq-generalsecond>
 
 Here, $zeta$ is the damping ratio for our system, and $omega_0$ is the natural frequency of the oscillation#footnote[#cite(<teacher_lecture>)].
 
-When describing the harmonic oscillation, the value of the damping ratio varies from:
+The value of the damping ratio varies among:
+
 - Underdamped: $zeta < 1$
 - Critically damped: $zeta = 1$
 - Overdamped: $zeta > 1$
 
-Solving the second-order differential equation leads to different solutions depending on the damping of the system and also the forced response the input function $f$ drives equation @eq-generalsecond towards.
+Solving the second-order differential equation leads to different solutions depending on the damping of the system and on the forced response towards which the input function $f$ drives equation @eq-generalsecond.
 
-For the general solution you first determine the homogeneous solution given by setting equation @eq-generalsecond equal to zero, and determine the roots of the second-order polynomial that fulfils it:
+For the general solution, first determine the homogeneous solution by setting equation @eq-generalsecond equal to zero. Then determine the roots of the second-order polynomial that satisfies it:
 
 #align(center)[$
-  (d^2 x)/(d t^2) + 2 zeta omega_0 (d x)/(d t) + omega_0^2 x = 0
+  (d^2 x)/(d t^2)
+  + 2 zeta omega_0 (d x)/(d t)
+  + omega_0^2 x = 0
 $]
 
 #align(center)[$ r^2 + 2 zeta omega_0 r + omega_0^2 = 0 $]
 
-Thereafter you determine the particular solution, which also depends on the damping, amplitude ($A$) and phase ($phi$) of the driven oscillation.
+Thereafter, determine the particular solution, which also depends on the damping, amplitude ($A$), and phase ($phi$) of the driven oscillation.
 
-For both the torsion pendulum and the electrical RLC circuit, removing the component that creates the harmonic oscillation lets us observe that the harmonic oscillation formed over time oscillates less and less strongly in amplitude and slowly comes almost to rest. This decreasing harmonic oscillation can be described by damped harmonic oscillation. The oscillation can be expressed as:
+== Harmonic Oscillation in a Torsion Pendulum
 
-#align(center)[$ x(t) = A e^(-gamma t) cos(omega t + phi) $]
+From Newton's second law for rotation, the net torque acting on the disc is
 
-For the torsion pendulum with springs:
+#align(center)[$ sum tau = I theta'' $]
 
-#align(center)[$ theta(t) = theta_0 e^(-alpha t / (2 m)) cos(omega t + phi) $]
-
-For the electrical circuit:
-
-#align(center)[$ v(t) = v_0 e^(-R t / (2 L)) cos(omega t + phi) $]
-
-== Harmonic oscillation in a torsion pendulum
-
-From Newton's second law for rotation, the net torque acting on a system is
-
-#align(center)[$ sum tau = I (d^2 theta)/(d t^2) $]
-
-where $I$ is the moment of inertia and $(d^2 theta)/(d t^2)$ is the angular acceleration.
-For the torsion-pendulum system, the restoring torque from the springs, the damping torque,
-and the motor torque act on the disc:
+where $I$ is the moment of inertia and $theta''$ is the angular acceleration. The restoring torque from the springs follows Hooke's law for torsion:
 
 #align(center)[$ tau_k = -k theta $]
 
-#align(center)[$ tau_d = -b dot(theta) $]
+where $k$ is the torsional spring constant and $theta$ is the angular displacement from equilibrium. The damping torque is
 
-#align(center)[$ tau_("motor") = 0 $]
+#align(center)[$ tau_d = -b theta' $]
 
-for free oscillations. The equation of motion is therefore
-
-#align(center)[$ I (d^2 theta)/(d t^2) + b dot(theta) + k theta = 0 $]
-
-and, after division by $I$,
+where $b$ is the damping coefficient. An applied motor torque is denoted by $tau_"motor"(t)$. The sum of the torques is therefore
 
 #align(center)[$
-  (d^2 theta)/(d t^2)
-  + 2 zeta omega_0 dot(theta)
-  + omega_0^2 theta
-  = 0
+  I theta'' = -k theta - b theta' + tau_"motor"(t)
 $]
 
-where $2 zeta omega_0 = b/I$ and $omega_0^2 = k/I$. The characteristic equation is
+With the motor switched off, $tau_"motor" = 0$, so the equation of motion is
 
-#align(center)[$ r^2 + 2 zeta omega_0 r + omega_0^2 = 0 $]
+#align(center)[$ I theta'' + b theta' + k theta = 0 $]
 
-with roots
-
-#align(center)[$
-  r = -(b)/(2I) plus.minus
-  sqrt((b/(2I))^2 - k/I)
-$]
-
-For an underdamped system, $zeta < 1$, the general solution is
+Dividing by $I$ gives the standard second-order equation
 
 #align(center)[$
-  theta(t) = A e^(-zeta omega_0 t)
-  cos(omega_d t + phi)
+  theta'' + 2 zeta omega_0 theta' + omega_0^2 theta = 0
 $]
 
 where
 
 #align(center)[$
-  omega_d = sqrt(omega_0^2 - (b/(2I))^2)
-  = sqrt(k/I - (b/(2I))^2)
+  2 zeta omega_0 = b/I,
+  quad omega_0^2 = k/I,
+  quad zeta = b/(2 sqrt(I k)).
 $]
 
-=== Forced torsion-pendulum oscillations
+Here, $omega_0$ is the undamped natural angular frequency and $zeta$ is the damping ratio.
 
-When the motor is turned on, the differential equation becomes
+To find the free response, seek a solution of the form $theta(t) = C e^(r t)$. Substitution into the differential equation gives the characteristic equation
+
+#align(center)[$ r^2 + 2 zeta omega_0 r + omega_0^2 = 0 $]
+
+whose roots are
 
 #align(center)[$
-  I (d^2 theta)/(d t^2)
-  + b dot(theta)
-  + k theta
-  = tau_("motor")(t)
+  r = -zeta omega_0 plus.minus omega_0 sqrt(zeta^2 - 1)
+  = -b/(2I) plus.minus sqrt((b/(2I))^2 - k/I).
 $]
 
-For a sinusoidal driving torque $tau_("motor")(t) = T_0 cos(omega t)$,
+The form of the free response depends on the damping:
+
+- For an underdamped system, $zeta < 1$, define the damped angular frequency
+
+  #align(center)[$
+    omega_d = omega_0 sqrt(1 - zeta^2)
+    = sqrt(k/I - (b/(2I))^2).
+  $]
+
+  The solution can then be written as
+
+  #align(center)[$
+    theta(t) = e^(-zeta omega_0 t)
+    (C_1 cos(omega_d t) + C_2 sin(omega_d t))
+    = A e^(-zeta omega_0 t) cos(omega_d t + phi).
+  $]
+
+  For initial conditions $theta(0) = theta_0$ and $theta'(0) = theta'_0$, the constants are
+
+  #align(center)[$
+    C_1 = theta_0,
+    quad C_2 = (theta'_0 + zeta omega_0 theta_0)/omega_d.
+  $]
+
+  Thus, $A = sqrt(C_1^2 + C_2^2)$ and $phi = "atan2"(-C_2, C_1)$.
+
+- For critical damping, $zeta = 1$, the repeated root is $r = -omega_0$, giving
+
+  #align(center)[$ theta(t) = (C_1 + C_2 t)e^(-omega_0 t). $]
+
+- For an overdamped system, $zeta > 1$, both roots are real and distinct, giving
+
+  #align(center)[$
+    theta(t) = C_1 e^(r_1 t) + C_2 e^(r_2 t),
+    quad r_(1,2) = -zeta omega_0 plus.minus omega_0 sqrt(zeta^2 - 1).
+  $]
+
+In the underdamped case, the amplitude and phase are set by the initial conditions, and the exponential factor describes the decay of the motion.
+
+=== Forced Oscillations
+
+When the motor is on, the pendulum is driven by an external torque and its equation of motion becomes
 
 #align(center)[$
-  (d^2 theta)/(d t^2)
-  + 2 zeta omega_0 dot(theta)
-  + omega_0^2 theta
-  = T_0/I cos(omega t)
+  I theta'' + b theta' + k theta = tau_"motor"(t).
 $]
 
-The steady-state amplitude is
+For a sinusoidal driving torque $tau_"motor"(t) = T_0 cos(omega t)$, use the complex representation $T_0 e^(i omega t)$ and seek a particular solution $theta_p(t) = C e^(i omega t)$. Substituting this trial solution into the equation gives
+
+#align(center)[$ C = T_0/(k - I omega^2 + i b omega). $]
+
+The denominator has magnitude
+
+#align(center)[$ Z = sqrt((k - I omega^2)^2 + (b omega)^2) $]
+
+and phase
+
+#align(center)[$ phi = "atan2"(b omega, k - I omega^2). $]
+
+Taking the real part of the complex solution gives the steady-state angular displacement
+
+#align(center)[$ theta_p(t) = T_0/Z cos(omega t - phi). $]
+
+The complete response is the sum of this particular solution and the free response. For a damped system, the free response decays, leaving the steady-state oscillation.
+
+=== Resonance Frequency
+
+The steady-state amplitude is largest when $Z$ is smallest. Writing $x = omega^2$, we have
+
+#align(center)[$ Z^2 = (k - I x)^2 + b^2 x. $]
+
+Differentiating with respect to $x$ and setting the derivative to zero gives
 
 #align(center)[$
-  theta_0(omega) =
-  T_0 / sqrt((k - I omega^2)^2 + (b omega)^2)
+  -2 I (k - I x) + b^2 = 0,
+  quad x_r = k/I - b^2/(2 I^2),
+  quad omega_r^2 = x_r = k/I - b^2/(2 I^2)
+  = omega_0^2 - (b/(2 I))^2.
 $]
 
-and the resonance frequency is
+Therefore, when this quantity is positive, the resonance angular frequency is
 
-#align(center)[$
-  omega_r = sqrt(k/I - (b/(2I))^2)
-$]
+#align(center)[$ omega_r = sqrt(omega_0^2 - (b/(2 I))^2). $]
+
+=== Torsion-Pendulum Setup
+
+The two springs act on the disc at a radius $R$, with tensions $T_1$ and $T_2$. Their combined torque, including damping, is
+
+#align(center)[$ (T_1 - T_2)R - b theta' = I theta''. $]
 
 == Electrical Harmonic Oscillation in an RLC Circuit
 
-When speaking about an RLC circuit, we primarily see that this circuit is built up of three components, as seen in @fig-rlc-circuit.
+An RLC circuit is built from three components, as shown in @fig-rlc-circuit.
 
 #figure(
   image("../../Figurer/screenshot002.png", width: 70%),
   caption: [Series RLC circuit. Source: https://www.electronics-tutorials.ws/accircuits/series-circuit.html],
 ) <fig-rlc-circuit>
 
-Along the circuit the voltage drop over each of the three components#footnote[#cite(<trench_rlc_circuit>)] can be calculated separately. For the resistor, the voltage drop is#footnote[#cite(<electrical_engineering_transient>)]:
+The components are:
 
-#align(center)[$ V_r = I R $]
+- A resistor
+- An inductor
+- A capacitor
+
+The voltage drop over each component#footnote[#cite(<trench_rlc_circuit>)] can be calculated separately. For the resistor, the voltage drop is#footnote[#cite(<electrical_engineering_transient>)]:
+
+#align(center)[$ V_R = I R $]
 
 where $I$ is the current through the system and $R$ is the resistance of the resistor.
 
-For the inductor, the voltage drop can be found using the general definition of voltage drop over the conductor#footnote[#cite(<halliday_damped_rlc>)]:
+For the inductor, the voltage drop follows the general definition of voltage drop over the conductor#footnote[#cite(<halliday_damped_rlc>)]:
 
 #align(center)[$ V_L = L (d i)/(d t) $]
 
@@ -148,7 +202,7 @@ where $L$ is the inductance of the coil and $(d i)/(d t)$ is the change in curre
 
 For the capacitor, the voltage is the stored electrical charge divided by the capacitance:
 
-#align(center)[$ V_C = Q / C $]
+#align(center)[$ V_C = Q/C $]
 
 The change in charge over the time interval that the capacitor charges is:
 
@@ -166,64 +220,64 @@ Rearranging the terms gives:
 
 #align(center)[$ V_s = L (d i)/(d t) + R I + Q/C $]
 
-For the whole system we can substitute $I = d Q / d t$, giving:
+For the whole system, substitute $I = (d Q)/(d t)$ to obtain:
 
 $
   V_s = L (d^2 Q)/(d t^2) + R (d Q)/(d t) + Q/C
 $ <eq-andenordens>
 
-Since we are measuring the voltage over the capacitor, we want to calculate the differential equation for voltage by substituting $V_C = Q/C$. By this substitution and dividing by $L C$, we get:
+Since we measure the voltage over the capacitor, substitute $V_C = Q/C$. Dividing by $L C$ gives:
 
 $
-  V_s/(L C) = (d^2 V_C)/(d t^2) + R/L (d V_C)/(d t) + V_C/(L C)
+  V_s/(L C) = (d^2 V_C)/(d t^2)
+  + R/L (d V_C)/(d t) + V_C/(L C)
 $ <eq-rigtigandenordens>
 
-We now see that we have created an inhomogeneous second-order differential equation. The general homogeneous characteristic equation for this type of equation is:
+This is an inhomogeneous second-order differential equation. Its homogeneous characteristic equation is:
 
-$
-  r^2 + R/L r + 1/(L C) = 0
-$ <eq-andengrads>
+$ r^2 + R/L r + 1/(L C) = 0 $ <eq-andengrads>
 
-Here we can use the general formula for finding roots:
+The general formula for finding the roots gives:
 
 #align(center)[$
-  r = (-(R/L) plus.minus sqrt((R/L)^2 - 4/(L C))) / 2
+  r = (-(R/L) plus.minus sqrt((R/L)^2 - 4/(L C)))/2.
 $]
 
-= Damping Oscillation
+== Damped Oscillation
 
 #figure(
   image("../../Figurer/Dampingfigur.png", width: 70%),
-  caption: [Damping response for the RLC circuit.#footnote[#cite(<physicsbootcamp_damping_resistance>)]],
-) <fig-damping>
+  caption: [This figure needs revision; it is confusing whether voltage or charge should be used, depending on the source.],
+) <fig-dampingfigur>
 
-When characterising the motion of the RLC circuit there are typically three types of oscillation depending on the damping of the system. These are characterised from the roots, with the different damping regimes leading to different relationships for#footnote[#cite(<physicsbootcamp_damping_resistance>)]:
+The motion of the RLC circuit typically has three types of oscillation, depending on the damping of the system. These are characterised by the roots, with the different damping regimes leading to different relationships for#footnote[#cite(<physicsbootcamp_damping_resistance>)]:
 
-#align(center)[$ alpha = R / (2 L) $]
+#align(center)[$ alpha = R/(2 L) $]
 
 and
 
-#align(center)[$ omega_0 = 1 / sqrt(L C) $]#footnote[#cite(<electrical_engineering_transient>)]
+#align(center)[$ omega_0 = 1/sqrt(L C) $]#footnote[#cite(<electrical_engineering_transient>)]
 
-=== Underdamping
+=== Underdamped Oscillation
 
-From the roots of the general solution of the second-order equation, we can first experience an underdamped motion, described as when the discriminant gives $alpha < omega_0$ and the damping ratio:
+From the roots of the general solution of the second-order equation, an underdamped motion occurs when $alpha < omega_0$, with damping ratio:
 
-#align(center)[$ zeta = alpha / omega_0 < 1 $]
+#align(center)[$ zeta = alpha/omega_0 < 1 $]
 
-Under these circumstances the general solution for the homogeneous part of the equation is given by the complex solution characterised by the complex conjugate of the roots of @eq-andengrads:
+Under these circumstances, the general solution for the homogeneous part of the equation is given by the complex solution characterised by the complex conjugate roots of @eq-andengrads:
 
 #align(center)[$
-  V_C(t) = e^(-alpha t) (A cos(omega_d t) + B sin(omega_d t))
+  V_C(t) = e^(-alpha t)
+  (A cos(omega_d t) + B sin(omega_d t))
 $]
 
-where $omega_d = sqrt(omega_0^2 - alpha^2)$#footnote[#cite(<halliday_damped_rlc>)].
+where $omega_d = sqrt(omega_0^2 - alpha^2)$#footnote[#cite(<halliday_damped_rlc>)]. The oscillation envelope decays with time constant $tau_d = 1/alpha = 2L/R$, since $e^(-alpha t) = e^(-t/tau_d)$. Here, $t$ is elapsed time, whereas $tau_d$ is the time for the envelope to fall to $1/e$ of its initial value.
 
-=== Critical damping
+=== Critical Damping
 
-Under critical damping the motion of the RLC circuit decays exponentially, as seen in @fig-damping.
+At critical damping, the motion of the RLC circuit decays exponentially, as shown in @fig-dampingfigur.
 
-At the critical damping point the discriminant of equation @eq-andengrads is zero, so $alpha = omega_0$ and $zeta = 1$. In this case we have a double root:
+At the critical damping point, the discriminant of equation @eq-andengrads is zero, so $alpha = omega_0$ and $zeta = 1$. This gives a double root:
 
 #align(center)[$ r_1 = r_2 = -alpha $]
 
@@ -233,48 +287,45 @@ The general solution for equation @eq-andengrads is:
 
 === Overdamping
 
-When a system experiences overdamping, the harmonic oscillation stops and the system takes more time to come to rest than at critical damping. At overdamping the damping ratio is $zeta > 1$, which leads to the real general homogeneous solution to the second-order differential equation @eq-andenordens:
+When a system experiences overdamping, it no longer oscillates as it comes to rest. The damping is so large that it takes the system longer to come to rest than under critical damping. At overdamping, $zeta > 1$, giving the real homogeneous solution to the second-order differential equation @eq-andenordens:
 
 #align(center)[$ r_(1,2) = -alpha plus.minus sqrt(alpha^2 - omega_0^2) $]
 
 #align(center)[$ V_C(t) = A e^(r_1 t) + B e^(r_2 t) $]
 
-== Forced response
+== Forced Response
 
-Depending on the forced oscillation created by the voltage source, the particular solution depends on the generated wave function. For a direct DC signal, $V_s$ is a constant value, not dependent on time, and the particular general solution is a constant value: $V_p = A$.
+The particular solution for a forced oscillation depends on the wave function generated by the voltage source. For a direct DC signal, $V_s$ is constant and does not depend on time. Since the inhomogeneous part is a polynomial of degree zero, the particular solution is a constant value: $V_p = A$.
 
-Since the whole RLC circuit setup depends on the driven oscillation from the voltage supply, we have equation @eq-rigtigandenordens:
+For the RLC circuit, equation @eq-rigtigandenordens describes the driven oscillation from the voltage supply:
 
 #align(center)[$
-  V_s/(L C) = (d^2 V_C)/(d t^2) + R/L (d V_C)/(d t) + V_C/(L C)
+  V_s/(L C) = (d^2 V_C)/(d t^2)
+  + R/L (d V_C)/(d t) + V_C/(L C)
 $]
 
-For a sinusoidal input $V_s(t) = V_0 cos(omega t)$, Kirchhoff's voltage law and
-$i = C dot(V)_C$ give
+If the voltage source produces a sinusoidal function,
+
+#align(center)[$ V_s(t) = V_0/(L C) cos(omega(t) t), $]
+
+the second-order differential equation is
 
 #align(center)[$
-  L C (d^2 V_C)/(d t^2)
-  + R C (d V_C)/(d t)
-  + V_C
-  = V_s(t)
+  (d^2 V_C)/(d t^2)
+  + 2 zeta omega_0 (d V_C)/(d t)
+  + omega_0^2 V_C = V_0/(L^2 C^2) cos(omega t).
 $]
 
-After division by $L C$, the capacitor-to-input transfer function is
+The particular solution for the steady-state inhomogeneous wave is
+
+#align(center)[$ V_C(t) = V_0/(omega C Z) cos(omega t + phi). $]
+
+Here, $Z$ is the impedance of the system:
+
+#align(center)[$ Z = sqrt(R^2 + (omega L - 1/(omega C))^2) $]
+
+and $phi$ is the phase shift of the sinusoidal function:
 
 #align(center)[$
-  H_C(j omega)
-  = (tilde(V)_C)/(tilde(V)_s)
-  = 1/(1 - omega^2 L C + j omega R C)
-$]
-
-The amplitude ratio and phase are therefore
-
-#align(center)[$
-  |H_C(j omega)| =
-  1/sqrt((1 - omega^2 L C)^2 + (omega R C)^2)
-$]
-
-#align(center)[$
-  arg H_C(j omega)
-  = -"atan2"(omega R C, 1 - omega^2 L C)
+  phi = tan^(-1)(R/(omega L - 1/(omega C))) + n pi.
 $]

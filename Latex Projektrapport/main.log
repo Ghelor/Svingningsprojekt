@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.5)  7 DEC 2026 17:37
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.5)  8 DEC 2026 10:44
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1425,7 +1425,7 @@ Package biblatex Info: Reference segment=0 on input line 251.
 Package babel Info: Main language set to 'english'.
 Package hyperref Info: Option `pageanchor' set `false' on input line 252.
  (./frontmatter/forside.tex
-<Figurer/SDU_logo.png, id=203, 301.125pt x 126.4725pt>
+<Figurer/SDU_logo.png, id=207, 301.125pt x 126.4725pt>
 File: Figurer/SDU_logo.png Graphic file (type png)
 <use Figurer/SDU_logo.png>
 Package pdftex.def Info: Figurer/SDU_logo.png  used on input line 5.
@@ -1611,7 +1611,7 @@ LaTeX Font Info:    Font shape `TS1/ntxtlf/m/n' will be
 
 
 {c:/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc}] [3] [4]
-<Figurer/screenshot002.png, id=300, 345.54094pt x 172.39406pt>
+<Figurer/screenshot002.png, id=305, 345.54094pt x 172.39406pt>
 File: Figurer/screenshot002.png Graphic file (type png)
 <use Figurer/screenshot002.png>
 Package pdftex.def Info: Figurer/screenshot002.png  used on input line 214.
@@ -1634,7 +1634,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
  [5 <./Figurer/screenshot002.png>] [6]
-<Figurer/Dampingfigur.png, id=333, 445.665pt x 325.215pt>
+<Figurer/Dampingfigur.png, id=338, 445.665pt x 325.215pt>
 File: Figurer/Dampingfigur.png Graphic file (type png)
 <use Figurer/Dampingfigur.png>
 Package pdftex.def Info: Figurer/Dampingfigur.png  used on input line 301.
@@ -1694,81 +1694,76 @@ Chapter 4.
 
 
 ]
-<Figurer/rlc-measurement-setup-overview.jpeg, id=385, 971.3088pt x 728.4816pt>
+<Figurer/rlc-measurement-setup-overview.jpeg, id=390, 971.3088pt x 728.4816pt>
 File: Figurer/rlc-measurement-setup-overview.jpeg Graphic file (type jpg)
 <use Figurer/rlc-measurement-setup-overview.jpeg>
 Package pdftex.def Info: Figurer/rlc-measurement-setup-overview.jpeg  used on input line 34.
 (pdftex.def)             Requested size: 324.35907pt x 243.26753pt.
-<Figurer/rlc-board-overview.jpeg, id=386, 971.3088pt x 728.4816pt>
+<Figurer/rlc-board-overview.jpeg, id=391, 971.3088pt x 728.4816pt>
 File: Figurer/rlc-board-overview.jpeg Graphic file (type jpg)
 <use Figurer/rlc-board-overview.jpeg>
 Package pdftex.def Info: Figurer/rlc-board-overview.jpeg  used on input line 40.
 (pdftex.def)             Requested size: 324.35907pt x 243.26753pt.
-<Figurer/rlc-board-connections.jpeg, id=387, 971.3088pt x 728.4816pt>
+<Figurer/rlc-board-connections.jpeg, id=392, 971.3088pt x 728.4816pt>
 File: Figurer/rlc-board-connections.jpeg Graphic file (type jpg)
 <use Figurer/rlc-board-connections.jpeg>
 Package pdftex.def Info: Figurer/rlc-board-connections.jpeg  used on input line 46.
 (pdftex.def)             Requested size: 298.75264pt x 224.05956pt.
  [12 <./Figurer/rlc-measurement-setup-overview.jpeg> <./Figurer/rlc-board-overview.jpeg>] [13 <./Figurer/rlc-board-connections.jpeg>]
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf, id=399, 724.7075pt x 460.72125pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf, id=404, 724.7075pt x 460.72125pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf  used on input line 155.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf  used on input line 146.
 (pdftex.def)             Requested size: 392.64725pt x 249.62234pt.
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf, id=400, 724.7075pt x 460.72125pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf, id=405, 724.7075pt x 460.72125pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf  used on input line 160.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf  used on input line 151.
 (pdftex.def)             Requested size: 392.64725pt x 249.62234pt.
- [14] [15 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf> <../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf>]
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf, id=515, 724.7075pt x 523.9575pt>
+ [14 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf>]
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf, id=462, 724.7075pt x 523.9575pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf  used on input line 198.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf  used on input line 184.
 (pdftex.def)             Requested size: 392.64725pt x 283.88423pt.
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf, id=516, 724.7075pt x 551.05875pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf, id=463, 724.7075pt x 551.05875pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf  used on input line 203.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf  used on input line 189.
 (pdftex.def)             Requested size: 392.64725pt x 298.56789pt.
- [16 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf>]
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf, id=572, 724.7075pt x 523.9575pt>
+ [15 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf>] [16 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf> <../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf>]
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf, id=629, 724.7075pt x 523.9575pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf  used on input line 235.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf  used on input line 220.
 (pdftex.def)             Requested size: 392.64725pt x 283.88423pt.
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf, id=573, 724.7075pt x 523.9575pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf, id=630, 724.7075pt x 523.9575pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf  used on input line 240.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf  used on input line 225.
 (pdftex.def)             Requested size: 392.64725pt x 283.88423pt.
- [17 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf>]
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf, id=636, 724.7075pt x 523.9575pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf, id=631, 724.7075pt x 523.9575pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf  used on input line 245.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf  used on input line 230.
 (pdftex.def)             Requested size: 392.64725pt x 283.88423pt.
- [18 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf> <../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf>]
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf, id=725, 620.3175pt x 445.665pt>
+ [17 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf>] [18 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf> <../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf>]
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf, id=768, 446.66875pt x 311.1625pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf  used on input line 303.
-(pdftex.def)             Requested size: 384.1096pt x 275.96263pt.
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf, id=726, 623.32875pt x 446.66875pt>
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf  used on input line 270.
+(pdftex.def)             Requested size: 384.1096pt x 267.58504pt.
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf, id=769, 623.32875pt x 445.665pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf  used on input line 306.
-(pdftex.def)             Requested size: 384.1096pt x 275.24829pt.
- [19 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf>]
-Overfull \vbox (124.68011pt too high) has occurred while \output is active []
-
- [20 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf> <../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf>]
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf, id=826, 620.3175pt x 445.665pt>
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf  used on input line 275.
+(pdftex.def)             Requested size: 384.1096pt x 274.62978pt.
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf, id=770, 454.69875pt x 311.1625pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf  used on input line 346.
-(pdftex.def)             Requested size: 384.1096pt x 275.96263pt.
-) [21 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf>]
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf  used on input line 301.
+(pdftex.def)             Requested size: 384.1096pt x 262.86082pt.
+) [19 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf>] [20 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf>] [21 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf>]
 \openout2 = `kapitler/06_analogier.aux'.
 
  (./kapitler/06_analogier.tex
@@ -1778,12 +1773,12 @@ Chapter 5.
 
 
 
-] [23] [24]) [25]
+] [23] [24] [25]) [26]
 \openout2 = `kapitler/07_konklusion.aux'.
 
  (./kapitler/07_konklusion.tex
 Chapter 6.
-) [26
+) [27
 
 
 
@@ -1798,7 +1793,7 @@ Package microtype Info: Character `029' is missing
 (microtype)             Ignoring protrusion settings for this character.
 LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
 (Font)              scaled to size 10.0pt on input line 309.
- [27
+ [28
 
 
 
@@ -1812,13 +1807,13 @@ l.5 ..._damping_resistance}}}{7}{figure.caption.3}
 \tf@lof=\write7
 \openout7 = `main.lof'.
 
- [28
+ [29
 
 ] (./main.lot)
 \tf@lot=\write8
 \openout8 = `main.lot'.
 
- [29
+ [30
 
 
 ]
@@ -1826,23 +1821,40 @@ l.5 ..._damping_resistance}}}{7}{figure.caption.3}
 
  (./bilag/bilagA.tex
 Appendix A.
-
-Underfull \hbox (badness 1817) in paragraph at lines 54--54
-[]|\T1/ntxtlf/m/n/10 (+20) Frequency at max-i-mum capacitor-
- []
-
-[30
+[31
 
 
 
-] [31]
+] [32]
 Appendix B.
+[33
+
+]
+<../Gruppekontrakt underskrifter.png, id=954, 614.295pt x 855.195pt>
+File: ../Gruppekontrakt underskrifter.png Graphic file (type png)
+<use ../Gruppekontrakt underskrifter.png>
+Package pdftex.def Info: ../Gruppekontrakt underskrifter.png  used on input line 109.
+(pdftex.def)             Requested size: 184.06496pt x 256.2473pt.
+ [34 <../Gruppekontrakt underskrifter.png>]
+Appendix C.
+[35
+
+
+]
+Appendix D.
+[36
+
+
+] [37
+
+]
+Appendix E.
 (c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
-Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 71.
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 182.
 LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
-(Font)              scaled to size 7.0pt on input line 71.
+(Font)              scaled to size 7.0pt on input line 182.
  (./bilag/scripts/ProjektFrieSvingninger.m
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
 (Font)              scaled to size 7.0pt on input line 2.
@@ -1860,94 +1872,33 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `T1/ntxtt/m/it' in size <7> not available
 (Font)              Font shape `T1/txtt/m/sl' tried instead on input line 6.
- [32
+ [38
 
 
-] [33] [34] [35]) (./bilag/scripts/Matlabscript.m [36] [37] [38] [39] [40] [41] [42] [43] [44]) (./bilag/scripts/Plot_RCL_Forced_Response.m [45] [46] [47]) (./bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m [48] [49]) (./bilag/scripts/Plot_RCL_Transient_Theory.m [50] [51] [52]) (./bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m [53] [54] [55]) (./bilag/scripts/Plot_all_RCL_CSV.m [56] [57] [58]) (./bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m [59] [60]) (./bilag/scripts/Plot_critical_damping_136_8Ohm.m [61] [62]) [63]
-Appendix C.
-[64
-
-
-]
-<../Gruppekontrakt underskrifter.png, id=3195, 614.295pt x 855.195pt>
-File: ../Gruppekontrakt underskrifter.png Graphic file (type png)
-<use ../Gruppekontrakt underskrifter.png>
-Package pdftex.def Info: ../Gruppekontrakt underskrifter.png  used on input line 168.
-(pdftex.def)             Requested size: 184.06496pt x 256.2473pt.
- [65 <../Gruppekontrakt underskrifter.png>]
-Appendix D.
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\T1/ntxtlf/m/n/10 (+20) Planned
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\T1/ntxtlf/m/n/10 (+20) Planned
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\T1/ntxtlf/m/n/10 (+20) Actual
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\T1/ntxtlf/m/n/10 (+20) Actual
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 186--186
-[]|\T1/ntxtlf/m/n/10 (+20) Planned
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 186--186
-[]|\T1/ntxtlf/m/n/10 (+20) Planned
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 186--186
-[]|\T1/ntxtlf/m/n/10 (+20) Actual
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 186--186
-[]|\T1/ntxtlf/m/n/10 (+20) Actual
- []
-
-[66
-
-
-]
-Appendix E.
-) [67
-
-
-] (./main.aux (./kapitler/01_indledning.aux) (./kapitler/03_teori.aux) (./kapitler/04_metode_1.aux) (./kapitler/05_metode_2.aux) (./kapitler/06_analogier.aux) (./kapitler/07_konklusion.aux) (./bilag/bilagA.aux))
+] [39] [40] [41]) (./bilag/scripts/Matlabscript.m [42] [43] [44] [45] [46] [47] [48] [49] [50]) (./bilag/scripts/Plot_RCL_Forced_Response.m [51] [52] [53]) (./bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m [54] [55]) (./bilag/scripts/Plot_RCL_Transient_Theory.m [56] [57] [58]) (./bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m [59] [60] [61]) (./bilag/scripts/Plot_all_RCL_CSV.m [62] [63] [64]) (./bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m [65] [66]) (./bilag/scripts/Plot_critical_damping_136_8Ohm.m [67] [68])) [69] (./main.aux (./kapitler/01_indledning.aux) (./kapitler/03_teori.aux) (./kapitler/04_metode_1.aux) (./kapitler/05_metode_2.aux) (./kapitler/06_analogier.aux) (./kapitler/07_konklusion.aux) (./bilag/bilagA.aux))
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 4B3A083B4540396AB6769E1AE7DE750C;6132.
+(rerunfilecheck)             Checksum: F33EBD2DAF7834F1FFBC67E168C5DFE0;6310.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 65338 strings out of 467050
- 1466514 string characters out of 5410550
- 3199115 words of memory out of 5000000
- 91307 multiletter control sequences out of 15000+600000
- 745924 words of font info for 266 fonts, out of 8000000 for 9000
+ 65279 strings out of 467050
+ 1464229 string characters out of 5410550
+ 3197836 words of memory out of 5000000
+ 91258 multiletter control sequences out of 15000+600000
+ 746429 words of font info for 263 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  107i,13n,131p,1108b,4922s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xbtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txexs.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txsys.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on main.pdf (70 pages, 12042628 bytes).
+Output written on main.pdf (72 pages, 12010144 bytes).
 PDF statistics:
  3734 PDF objects out of 4296 (max. 8388607)
- 3418 compressed objects within 35 object streams
- 2273 named destinations out of 2487 (max. 500000)
- 53810 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 3416 compressed objects within 35 object streams
+ 2271 named destinations out of 2487 (max. 500000)
+ 53818 words of extra memory for PDF output out of 61914 (max. 10000000)
 

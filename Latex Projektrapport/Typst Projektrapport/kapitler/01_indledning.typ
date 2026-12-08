@@ -1,9 +1,29 @@
 = Introduction
 
-Vi oplever svingninger over alt omkring os i vores hverdag, fra den lyd som vi udsender og opfanger til de bølger vi oplever på havet og det lys vi ser. Nærmest alt i fysikken kan beskrives ud fra de teoretiske udledninger for svingninger, da alt i verden altid vil opleve en form for oscillation og bevægelse uanset størrelse og til en hver tid.
+The physics of harmonic waves is rooted in the observation of waves created by objects in motion.
 
-Når vi kører bil og vi oplever hjulet kører over en sten, vil fjedre i bilens hjul og støddæmpere sikre at den svingning som der bliver dannet i fjedren langsomt bliver dæmpet i bilen. Ligeledes kan man for et torsionspendul og et elektrisk kredsløb opleve svingninger både i bevægelse, spænding og strømstyrke, over tid. Disse mere eksperimentielle svingninger følger ofte karakteriserbare formler for harmoniske svingninger som følger en karakteristisk sinuskurve.
+The field of science spans more than 400 years, from mathematicians and physicists such as Galileo Galilei, Christiaan Huygens, Robert Hooke, and Sir Isaac Newton.
 
-For torsionspendullet, kan der for den karakteristiske harmonisk svingning opstilles udtryk og formler, som kombinere både Newtons love for rotation, og inertimomenter for skiverne til at opstille den harmoniske svingning og bestemme amplitude, vinkelfrekvens og fase. Man kan ligeledes ud fra torsionspendullet, opsætte et modmoment som kan skabe den dæmpede harmoniske svingning i systemet. Herefter kan man også danne en dæmpet harmonisk svingning for torsionspendullet når denne ikke er udsat for en kraft som danner den harmoniske svingning.
+The resemblance of a harmonic wave can be described by a second-order differential equation containing an acceleration or inertia term:
 
-Ligeledes dannes der for det oscillerende elektriske kredsløb en form for harmonisk svingning, når vi forbinder en modstand, kondensator og induktor, som ved kontinuerlig tilførelse af en spænding fra en spændingskilde vil forblive ved med at oscillere ud fra den intuitive harmoniske svingning. Når spændingskilden fjernes, vil systemet opleve en dæmpning, som langsomt fører til at vores harmoniske svingning dør ud og amplituden bliver lavere og lavere.
+#align(center)[$ (d^2 x)/(d t^2) $]
+
+a type of damping in its motion:
+
+#align(center)[$ 2 zeta (d x)/(d t) $]
+
+and a type of restoring term:
+
+#align(center)[$ omega_0^2 x $]
+
+Combined, these terms give the second-order differential equation:
+
+#align(center)[$
+  (d^2 x)/(d t^2) + 2 zeta (d x)/(d t) + omega_0^2 x = 0
+$]
+
+For our project, we want to test the hypothesis that a homogeneous wave forms when a torsion pendulum is in motion and an RLC circuit is under transient motion.
+
+We also want to identify the different components corresponding to the values in an analogous formula for the general differential equation of harmonic waves.
+
+Furthermore, we want to test the values of the harmonic-wave function when a changing harmonic sinusoidal driving force is applied to the experimental setup.

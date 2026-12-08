@@ -823,8 +823,6 @@ INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_re
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
-INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmia.vf
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaSTbb.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
@@ -833,50 +831,55 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaSTbb.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntx-Regular-tlf-ot1.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1r.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntx-Regular-tlf-ot1.vf
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1r.tfm
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
-INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxsy.vf
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txsys.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxsy7.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txsys.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntx-Regular-tlf-ot1.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1r.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi7.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxexx.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txexs.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxsy.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txsys.tfm
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
@@ -911,6 +914,11 @@ OUTPUT build/bilag/bilagA.aux
 INPUT ./bilag/bilagA.tex
 INPUT ./bilag/bilagA.tex
 INPUT bilag/bilagA.tex
+INPUT ../Gruppekontrakt underskrifter.png
+INPUT ../Gruppekontrakt underskrifter.png
+INPUT ../Gruppekontrakt underskrifter.png
+INPUT ../Gruppekontrakt underskrifter.png
+INPUT ../Gruppekontrakt underskrifter.png
 INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
@@ -949,11 +957,6 @@ INPUT bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m
 INPUT ./bilag/scripts/Plot_critical_damping_136_8Ohm.m
 INPUT ./bilag/scripts/Plot_critical_damping_136_8Ohm.m
 INPUT bilag/scripts/Plot_critical_damping_136_8Ohm.m
-INPUT ../Gruppekontrakt underskrifter.png
-INPUT ../Gruppekontrakt underskrifter.png
-INPUT ../Gruppekontrakt underskrifter.png
-INPUT ../Gruppekontrakt underskrifter.png
-INPUT ../Gruppekontrakt underskrifter.png
 INPUT build/main.aux
 INPUT build/kapitler/01_indledning.aux
 INPUT build/kapitler/01_indledning.aux

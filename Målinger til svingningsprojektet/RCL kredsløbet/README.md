@@ -23,9 +23,13 @@ The script generates transient plots 17–23, the network-analyzer comparison
 plots 06 and 12–14, and the forced-response plots 10, 11, and 15. Transient
 plots show the measured input, measured capacitor voltage, and theoretical
 model together, with fit details below the graph. The forced-response plots
-compare measurements with theory and report fit statistics (R-squared and
-normalized RMSE). The PDF names and `plots/` paths match the references in the
-LaTeX and Typst reports.
+plot the channel marked `Relative: yes` in each CSV as exported, rather than
+dividing the two channel magnitudes again. They compare that relative magnitude
+with the theoretical capacitor-voltage transfer magnitude and report
+comparison statistics. The CSVs do not identify whether magnitudes are peak
+or RMS or which probe was across the capacitor, so no peak/RMS conversion is
+applied and the overlays are diagnostic. The PDF names and `plots/` paths
+match the references in the LaTeX and Typst reports.
 
 The component scripts can still be run on their own for inspection or
 one-off analyses:
