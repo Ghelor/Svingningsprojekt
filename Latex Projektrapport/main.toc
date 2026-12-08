@@ -1,11 +1,12 @@
 \babel@toc {english}{}\relax 
 \contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
 \contentsline {chapter}{\numberline {2}Theory}{2}{chapter.2}%
-\contentsline {section}{\numberline {2.1}The General harmoinic Oscillasion}{2}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Harmonic oscillation in a torsion pendulum}{2}{section.2.2}%
+\contentsline {section}{\numberline {2.1}The General harmonic Oscillation}{2}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Particular solution}{2}{subsection.2.1.1}%
+\contentsline {section}{\numberline {2.2}Harmonic oscillation in a torsion pendulum}{3}{section.2.2}%
 \contentsline {section}{\numberline {2.3}Electrical harmonic Oscillation in RCL Curcuit}{5}{section.2.3}%
 \contentsline {section}{\numberline {2.4}Damped Oscillation}{7}{section.2.4}%
-\contentsline {subsection}{\numberline {2.4.1}Underdamped Oscillation}{7}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.1}Underdamped Oscillation}{8}{subsection.2.4.1}%
 \contentsline {subsection}{\numberline {2.4.2}Critical damping}{8}{subsection.2.4.2}%
 \contentsline {subsection}{\numberline {2.4.3}Overdamping}{8}{subsection.2.4.3}%
 \contentsline {section}{\numberline {2.5}Forced response}{8}{section.2.5}%

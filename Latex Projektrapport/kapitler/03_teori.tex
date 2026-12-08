@@ -1,5 +1,5 @@
 \chapter{Theory} 
-\section{The General harmoinic Oscillasion} 
+\section{The General harmonic Oscillation} 
  
 Damped Harmonic Oscillation in a system can in general be descriped  from the relation between the different motions descriped from the second order differental equation\footcite{wikipedia_harmonic_oscillator}:
 
@@ -31,10 +31,23 @@ And determening the roots of the second order polynominom that fulfills \eqref{e
 \end{equation}
 
 
-Therafter you determine the particular solution wich also depend on the damping, amplitude (\(A\)) and phase (\(\varphi\)) of the driven oscillation. 
 
+\subsection{Particular solution}
 
+When having a system under transiet forced responce oscillation, the system driven by the recovering of the harmonic wave from the second order differential equation, dont damped down to zero but gets carried why the driving factor for the oscillation. The oscillation of the system will therefor always to transiently to get back to equlibrium following the force of the driving factor of the system. This creates spikes and decays in the oscillation depending on the frequency and phase of the forced responce. 
+For a sinusoidal homogoeunus wave as the driving factor we can describe our new second order differential equation:
 
+\begin{equation}
+    \frac{d^2x}{dt^2}+2\zeta \omega_0 \frac{dx}{dt} + \omega_0^2 x = A*sin(\omega t +\varphi )
+\end{equation}
+
+Thereafter you determine the particular solution, which like the harmonic second order differential equation also depends on the damping factor but also amplitude (\(A\)) and phase (\(\varphi\)) of the driven oscillation. 
+
+with the formular for the particular differental equation, the partikular solution to the general solution for the differental equation are equal to:
+
+\begin{equation}
+    A(t)=A_0 \frac{1}{\Omega}
+\end{equation}
 \section{Harmonic oscillation in a torsion pendulum}
 
 From Newton's second law for rotation, the net torque acting on the disc is
