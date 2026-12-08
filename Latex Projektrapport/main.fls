@@ -678,3 +678,320 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm5.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Bold-tlf-t1.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Bold-tlf-t1.tfm
 INPUT c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
+INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf-pc.enc
+INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc
+INPUT ./main.toc
+INPUT ./main.toc
+INPUT main.toc
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
+OUTPUT main.toc
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Italic-tlf-t1.tfm
+INPUT ./kapitler/01_indledning.tex
+INPUT ./kapitler/01_indledning.tex
+OUTPUT kapitler/01_indledning.aux
+INPUT ./kapitler/01_indledning.tex
+INPUT ./kapitler/01_indledning.tex
+INPUT kapitler/01_indledning.tex
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Bold-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntx-Regular-tlf-ot1.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1r.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntx-Regular-tlf-ot1.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1r.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxsy.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txsys.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmia.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaSTbb.tfm
+INPUT ./kapitler/03_teori.tex
+INPUT ./kapitler/03_teori.tex
+OUTPUT kapitler/03_teori.aux
+INPUT ./kapitler/03_teori.tex
+INPUT ./kapitler/03_teori.tex
+INPUT kapitler/03_teori.tex
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxmi7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxmi5.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsy7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsy5.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxexx.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxexx.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxmia.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxmia.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsym.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsym.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsyc.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsyc.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxexa.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxexa.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Italic-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/tex-gyre/ts1-qtmr.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi7.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxexx.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txexs.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxsy7.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txsys.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntx-Regular-tlf-ot1.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1r.tfm
+INPUT ./Figurer/screenshot002.png
+INPUT ./Figurer/screenshot002.png
+INPUT ./Figurer/screenshot002.png
+INPUT ./Figurer/screenshot002.png
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Bold-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-sc-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/t1ntxtt.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/t1ntxtt.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/t1ntxtt.fd
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xtt.tfm
+INPUT ./Figurer/Dampingfigur.png
+INPUT ./Figurer/Dampingfigur.png
+INPUT ./Figurer/Dampingfigur.png
+INPUT ./Figurer/Dampingfigur.png
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxmi.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxmi7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsy.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsy7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxexx.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxexx.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxmia.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxmia.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsym.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsym.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsyc.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxsyc.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxexa.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntxexa.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
+INPUT ./kapitler/04_metode_1.tex
+INPUT ./kapitler/04_metode_1.tex
+OUTPUT kapitler/04_metode_1.aux
+INPUT ./kapitler/04_metode_1.tex
+INPUT ./kapitler/04_metode_1.tex
+INPUT kapitler/04_metode_1.tex
+INPUT ./kapitler/05_metode_2.tex
+INPUT ./kapitler/05_metode_2.tex
+OUTPUT kapitler/05_metode_2.aux
+INPUT ./kapitler/05_metode_2.tex
+INPUT ./kapitler/05_metode_2.tex
+INPUT kapitler/05_metode_2.tex
+INPUT ./Figurer/rlc-measurement-setup-overview.jpeg
+INPUT ./Figurer/rlc-measurement-setup-overview.jpeg
+INPUT ./Figurer/rlc-measurement-setup-overview.jpeg
+INPUT ./Figurer/rlc-measurement-setup-overview.jpeg
+INPUT ./Figurer/rlc-board-overview.jpeg
+INPUT ./Figurer/rlc-board-overview.jpeg
+INPUT ./Figurer/rlc-board-overview.jpeg
+INPUT ./Figurer/rlc-board-overview.jpeg
+INPUT ./Figurer/rlc-board-connections.jpeg
+INPUT ./Figurer/rlc-board-connections.jpeg
+INPUT ./Figurer/rlc-board-connections.jpeg
+INPUT ./Figurer/rlc-board-connections.jpeg
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmia.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaSTbb.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntx-Regular-tlf-ot1.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1r.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxsy7.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txsys.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntx-Regular-tlf-ot1.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1r.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi7.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI7.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxexx.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txexs.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxsy.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txsys.tfm
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
+INPUT ./kapitler/06_analogier.tex
+INPUT ./kapitler/06_analogier.tex
+OUTPUT kapitler/06_analogier.aux
+INPUT ./kapitler/06_analogier.tex
+INPUT ./kapitler/06_analogier.tex
+INPUT kapitler/06_analogier.tex
+INPUT ./kapitler/07_konklusion.tex
+INPUT ./kapitler/07_konklusion.tex
+OUTPUT kapitler/07_konklusion.aux
+INPUT ./kapitler/07_konklusion.tex
+INPUT ./kapitler/07_konklusion.tex
+INPUT kapitler/07_konklusion.tex
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Italic-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-sc-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xtt.tfm
+INPUT ./main.lof
+INPUT ./main.lof
+INPUT main.lof
+OUTPUT main.lof
+INPUT ./main.lot
+INPUT ./main.lot
+INPUT main.lot
+OUTPUT main.lot
+INPUT ./bilag/bilagA.tex
+INPUT ./bilag/bilagA.tex
+OUTPUT bilag/bilagA.aux
+INPUT ./bilag/bilagA.tex
+INPUT ./bilag/bilagA.tex
+INPUT bilag/bilagA.tex
+INPUT ../Gruppekontrakt underskrifter.png
+INPUT ../Gruppekontrakt underskrifter.png
+INPUT ../Gruppekontrakt underskrifter.png
+INPUT ../Gruppekontrakt underskrifter.png
+INPUT ../Gruppekontrakt underskrifter.png
+INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+INPUT ./bilag/scripts/ProjektFrieSvingninger.m
+INPUT ./bilag/scripts/ProjektFrieSvingninger.m
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xtt.tfm
+INPUT bilag/scripts/ProjektFrieSvingninger.m
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/tex/latex/txfonts/t1txtt.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/txfonts/t1txtt.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/txfonts/t1txtt.fd
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xbtt.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xttsl.tfm
+INPUT ./bilag/scripts/Matlabscript.m
+INPUT ./bilag/scripts/Matlabscript.m
+INPUT bilag/scripts/Matlabscript.m
+INPUT ./bilag/scripts/Plot_RCL_Forced_Response.m
+INPUT ./bilag/scripts/Plot_RCL_Forced_Response.m
+INPUT bilag/scripts/Plot_RCL_Forced_Response.m
+INPUT ./bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m
+INPUT ./bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m
+INPUT bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m
+INPUT ./bilag/scripts/Plot_RCL_Transient_Theory.m
+INPUT ./bilag/scripts/Plot_RCL_Transient_Theory.m
+INPUT bilag/scripts/Plot_RCL_Transient_Theory.m
+INPUT ./bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m
+INPUT ./bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m
+INPUT bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m
+INPUT ./bilag/scripts/Plot_all_RCL_CSV.m
+INPUT ./bilag/scripts/Plot_all_RCL_CSV.m
+INPUT bilag/scripts/Plot_all_RCL_CSV.m
+INPUT ./bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m
+INPUT ./bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m
+INPUT bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m
+INPUT ./bilag/scripts/Plot_critical_damping_136_8Ohm.m
+INPUT ./bilag/scripts/Plot_critical_damping_136_8Ohm.m
+INPUT bilag/scripts/Plot_critical_damping_136_8Ohm.m
+INPUT main.aux
+INPUT ./kapitler/01_indledning.aux
+INPUT ./kapitler/01_indledning.aux
+INPUT kapitler/01_indledning.aux
+INPUT ./kapitler/03_teori.aux
+INPUT ./kapitler/03_teori.aux
+INPUT kapitler/03_teori.aux
+INPUT ./kapitler/04_metode_1.aux
+INPUT ./kapitler/04_metode_1.aux
+INPUT kapitler/04_metode_1.aux
+INPUT ./kapitler/05_metode_2.aux
+INPUT ./kapitler/05_metode_2.aux
+INPUT kapitler/05_metode_2.aux
+INPUT ./kapitler/06_analogier.aux
+INPUT ./kapitler/06_analogier.aux
+INPUT kapitler/06_analogier.aux
+INPUT ./kapitler/07_konklusion.aux
+INPUT ./kapitler/07_konklusion.aux
+INPUT kapitler/07_konklusion.aux
+INPUT ./bilag/bilagA.aux
+INPUT ./bilag/bilagA.aux
+INPUT bilag/bilagA.aux
+INPUT ./main.out
+INPUT ./main.out
+INPUT main.run.xml
+OUTPUT main.run.xml
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xbtt.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txexs.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txsys.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb

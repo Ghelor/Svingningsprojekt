@@ -1,0 +1,259 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{electrical_engineering_transient}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{hash=9ce1c053925458765d0cf738c5bee9a5}{%
+           family={{Author(s)}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{9ce1c053925458765d0cf738c5bee9a5}
+      \strng{fullhash}{9ce1c053925458765d0cf738c5bee9a5}
+      \strng{fullhashraw}{9ce1c053925458765d0cf738c5bee9a5}
+      \strng{bibnamehash}{9ce1c053925458765d0cf738c5bee9a5}
+      \strng{authorbibnamehash}{9ce1c053925458765d0cf738c5bee9a5}
+      \strng{authornamehash}{9ce1c053925458765d0cf738c5bee9a5}
+      \strng{authorfullhash}{9ce1c053925458765d0cf738c5bee9a5}
+      \strng{authorfullhashraw}{9ce1c053925458765d0cf738c5bee9a5}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Electrical Engineering}
+      \field{chapter}{4}
+      \field{note}{Chapter 4}
+      \field{title}{Transient Analysis}
+    \endentry
+    \entry{halliday_damped_rlc}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{hash=9d9a6552821ea504ab1a5c767dddff92}{%
+           family={Halliday},
+           familyi={H\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=8967f5a0664f741b0ef2530a47e698fa}{%
+           family={Resnick},
+           familyi={R\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod}}}%
+        {{hash=aa8304879d8f7d99c7c4570759b948e2}{%
+           family={Walker},
+           familyi={W\bibinitperiod},
+           given={Jearl},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
+      \strng{namehash}{3978689396696961b0bd612b55ccf075}
+      \strng{fullhash}{3978689396696961b0bd612b55ccf075}
+      \strng{fullhashraw}{3978689396696961b0bd612b55ccf075}
+      \strng{bibnamehash}{3978689396696961b0bd612b55ccf075}
+      \strng{authorbibnamehash}{3978689396696961b0bd612b55ccf075}
+      \strng{authornamehash}{3978689396696961b0bd612b55ccf075}
+      \strng{authorfullhash}{3978689396696961b0bd612b55ccf075}
+      \strng{authorfullhashraw}{3978689396696961b0bd612b55ccf075}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Principles of Physics}
+      \field{chapter}{31.2}
+      \field{note}{Chapter 31, Section 2}
+      \field{title}{Damped Oscillations in an RLC Circuit}
+    \endentry
+    \entry{physicsbootcamp_damping_resistance}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b6bdaf09bd1a6cdc02e3983f38647a03}{%
+           family={{Physics Bootcamp}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{fullhash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{fullhashraw}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{bibnamehash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{authorbibnamehash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{authornamehash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{authorfullhash}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \strng{authorfullhashraw}{b6bdaf09bd1a6cdc02e3983f38647a03}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Damping by Resistance}
+      \field{urlday}{13}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.physicsbootcamp.org/Damping-by-Resistance
+      \endverb
+      \verb{url}
+      \verb https://www.physicsbootcamp.org/Damping-by-Resistance
+      \endverb
+    \endentry
+    \entry{storr_series_rlc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=fd429e0791c3ccbecaebc8595b389f12}{%
+           family={Storr},
+           familyi={S\bibinitperiod},
+           given={Wayne},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Electronics Tutorials}%
+      }
+      \strng{namehash}{fd429e0791c3ccbecaebc8595b389f12}
+      \strng{fullhash}{fd429e0791c3ccbecaebc8595b389f12}
+      \strng{fullhashraw}{fd429e0791c3ccbecaebc8595b389f12}
+      \strng{bibnamehash}{fd429e0791c3ccbecaebc8595b389f12}
+      \strng{authorbibnamehash}{fd429e0791c3ccbecaebc8595b389f12}
+      \strng{authornamehash}{fd429e0791c3ccbecaebc8595b389f12}
+      \strng{authorfullhash}{fd429e0791c3ccbecaebc8595b389f12}
+      \strng{authorfullhashraw}{fd429e0791c3ccbecaebc8595b389f12}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Series RLC Circuit Analysis}
+      \field{urlday}{4}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.electronics-tutorials.ws/accircuits/series-circuit.html
+      \endverb
+      \verb{url}
+      \verb https://www.electronics-tutorials.ws/accircuits/series-circuit.html
+      \endverb
+    \endentry
+    \entry{trench_rlc_circuit}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=e71cf10a0b8c09a3d5fe19390cdf6a31}{%
+           family={Trench},
+           familyi={T\bibinitperiod},
+           given={William\bibnamedelima F.},
+           giveni={W\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Mathematics LibreTexts}%
+      }
+      \strng{namehash}{e71cf10a0b8c09a3d5fe19390cdf6a31}
+      \strng{fullhash}{e71cf10a0b8c09a3d5fe19390cdf6a31}
+      \strng{fullhashraw}{e71cf10a0b8c09a3d5fe19390cdf6a31}
+      \strng{bibnamehash}{e71cf10a0b8c09a3d5fe19390cdf6a31}
+      \strng{authorbibnamehash}{e71cf10a0b8c09a3d5fe19390cdf6a31}
+      \strng{authornamehash}{e71cf10a0b8c09a3d5fe19390cdf6a31}
+      \strng{authorfullhash}{e71cf10a0b8c09a3d5fe19390cdf6a31}
+      \strng{authorfullhashraw}{e71cf10a0b8c09a3d5fe19390cdf6a31}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Elementary Differential Equations with Boundary Value Problems}
+      \field{title}{6.3: The RLC Circuit}
+      \field{urlday}{4}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://math.libretexts.org/Bookshelves/Differential_Equations/Elementary_Differential_Equations_with_Boundary_Value_Problems_(Trench)/06:_Applications_of_Linear_Second_Order_Equations/6.03:_The_RLC_Circuit
+      \endverb
+      \verb{url}
+      \verb https://math.libretexts.org/Bookshelves/Differential_Equations/Elementary_Differential_Equations_with_Boundary_Value_Problems_(Trench)/06:_Applications_of_Linear_Second_Order_Equations/6.03:_The_RLC_Circuit
+      \endverb
+    \endentry
+    \entry{wikipedia_harmonic_oscillator}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{1}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://en.wikipedia.org/wiki/Harmonic_oscillator}}
+      \field{note}{Accessed: 13 November 2026}
+      \field{title}{Harmonic Oscillator}
+      \field{year}{2026}
+    \endentry
+    \entry{wikipedia_resonance}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{2}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://en.wikipedia.org/wiki/Resonance}}
+      \field{note}{Accessed: 8 December 2026}
+      \field{title}{Resonance}
+      \field{year}{2026}
+    \endentry
+    \entry{teacher_lecture}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=7ed8efad97aaf8dac24fddc60d5ad3ce}{%
+           family={Zenin},
+           familyi={Z\bibinitperiod},
+           given={Vladimir},
+           giveni={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{7ed8efad97aaf8dac24fddc60d5ad3ce}
+      \strng{fullhash}{7ed8efad97aaf8dac24fddc60d5ad3ce}
+      \strng{fullhashraw}{7ed8efad97aaf8dac24fddc60d5ad3ce}
+      \strng{bibnamehash}{7ed8efad97aaf8dac24fddc60d5ad3ce}
+      \strng{authorbibnamehash}{7ed8efad97aaf8dac24fddc60d5ad3ce}
+      \strng{authornamehash}{7ed8efad97aaf8dac24fddc60d5ad3ce}
+      \strng{authorfullhash}{7ed8efad97aaf8dac24fddc60d5ad3ce}
+      \strng{authorfullhashraw}{7ed8efad97aaf8dac24fddc60d5ad3ce}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{In group Theoretical Lecture}
+      \field{title}{supervisor}
+      \field{year}{2026}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
