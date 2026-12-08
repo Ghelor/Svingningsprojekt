@@ -30,7 +30,15 @@ And determening the roots of the second order polynominom that fulfills \eqref{e
 	\end{gathered}
 \end{equation}
 
-
+\begin{equation}
+    V_C(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
+\end{equation}
+where the impedance and phase are
+\begin{equation}
+    Z=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2},
+    \qquad
+    \varphi=\tan^{-1}\left(\frac{R}{\omega L-\frac{1}{\omega C}}\right)+n\pi.
+\end{equation}
 
 \subsection{Particular solution}
 
@@ -45,15 +53,18 @@ where the particular part of the second order differential equation can be expre
 \begin{equation}
     f(t)=f_0 e^{i(\omega t}
 \end{equation}
-When rearranging terms and making a substition we get that the differental equation can be expressed as:
+When rearranging terms and making a substition we get that the differental equation can be expressed as: or the particular solution to the second order differential equation are equal:
 
 \begin{equation}
     Z_0 = \frac{f_0}{\omega_0^2-\omega^2 + 2i\zeta\omega_0\omega_d}
     \end{equation}
-    Here \(Z_0\) are equal to \(|>_0| e^{i\varphi}\) where \(\varphi\) are the phase shift of the driven oscillation. 
+    Here \(Z_0\) are equal to \(|Z_0| e^{i\varphi}\) where \(\varphi\) are the phase shift of the driven oscillation. 
 
-    we can find \(\varphi\) by taking the argument: \(\varphi=\arg(Z_0)\) 
 
+    we can find \(\varphi\) by taking the argument: \(\varphi=\arg(Z_0)\)  
+
+ For the different values of both the phase \(\varphi\) and the frequency \(\Omega\), we can find from the particular solution, here 
+ \(\Omega\) are equal to 
 
 Thereafter you determine the particular solution, which like the harmonic second order differential equation also depends on the damping factor but also amplitude (\(A\)) and phase (\(\varphi\)) of the driven oscillation. 
 
