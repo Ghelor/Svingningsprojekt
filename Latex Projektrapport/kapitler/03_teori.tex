@@ -38,8 +38,22 @@ When having a system under transiet forced responce oscillation, the system driv
 For a sinusoidal homogoeunus wave as the driving factor we can describe our new second order differential equation:
 
 \begin{equation}
-    \frac{d^2x}{dt^2}+2\zeta \omega_0 \frac{dx}{dt} + \omega_0^2 x = A*sin(\omega t +\varphi )
+    \frac{d^2x}{dt^2}+2\zeta \omega_0 \frac{dx}{dt} + \omega_0^2 x = f_0*cos(\omega t )
 \end{equation}
+where the particular part of the second order differential equation can be expressed as:
+
+\begin{equation}
+    f(t)=f_0 e^{i(\omega t}
+\end{equation}
+When rearranging terms and making a substition we get that the differental equation can be expressed as:
+
+\begin{equation}
+    Z_0 = \frac{f_0}{\omega_0^2-\omega^2 + 2i\zeta\omega_0\omega_d}
+    \end{equation}
+    Here \(Z_0\) are equal to \(|>_0| e^{i\varphi}\) where \(\varphi\) are the phase shift of the driven oscillation. 
+
+    we can find \(\varphi\) by taking the argument: \(\varphi=\arg(Z_0)\) 
+
 
 Thereafter you determine the particular solution, which like the harmonic second order differential equation also depends on the damping factor but also amplitude (\(A\)) and phase (\(\varphi\)) of the driven oscillation. 
 
@@ -48,6 +62,8 @@ with the formular for the particular differental equation, the partikular soluti
 \begin{equation}
     A(t)=A_0 \frac{1}{\Omega}
 \end{equation}
+
+
 \section{Harmonic oscillation in a torsion pendulum}
 
 From Newton's second law for rotation, the net torque acting on the disc is
