@@ -1,5 +1,5 @@
 \chapter{Theory} 
-\section{The General harmonic Oscillation} 
+\section{The General harmonic Oscillation in linear systems} 
  
 Damped Harmonic Oscillation in a system can in general be descriped  from the relation between the different motions descriped from the second order differental equation\footcite{wikipedia_harmonic_oscillator}:
 
@@ -19,31 +19,36 @@ When descriping the harmonic oscillation the value of damping ratio varies from:
 
 Solving the second order differential equation leads to different solutions depending on the damping of the system and also the forced responce the input function \(f\) drives the equation \eqref{eq:generalsecond} towards.
 
-For the general solution you first determine the homogeunus solution given by setting equation \eqref{eq:generalsecond} equal to zero. 
-And determening the roots of the second order polynominom that fulfills \eqref{eq:generalsecond}
+For the general solution you first determine the homogenous solution given by setting equation \eqref{eq:generalsecond} equal to zero. 
+And determining the roots of the second order polynomial that fulfills \eqref{eq:generalsecond}
 
 \begin{equation}
 	\begin{gathered}
 		\frac{d^2x}{dt^2} + 2\zeta\omega_0\frac{dx}{dt} + \omega_0^2 x = 0 \\
 		\Downarrow \\
-		r^2 + 2\zeta\omega_0 r + \omega_0^2 = 0
+		x^2 + 2\zeta\omega_0 x + \omega_0^2 = 0
 	\end{gathered}
 \end{equation}
 
-\begin{equation}
-    V_C(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
-\end{equation}
-where the impedance and phase are
-\begin{equation}
-    Z=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2},
-    \qquad
-    \varphi=\tan^{-1}\left(\frac{R}{\omega L-\frac{1}{\omega C}}\right)+n\pi.
-\end{equation}
+\begin{table} [h]
+    
+    \centering
+    \begin{tabular}{|c|c|c|c|} 
+        \hline
+        Damping & \(\zeta\) value & Roots & General solution \\
+        \hline
+        Underdamped & \(\zeta < 1\) & \(r_{1,2}=-\zeta\omega_0 \pm i\omega_0\sqrt{1-\zeta^2}\) & \(x(t)=e^{-\zeta\omega_0 t}(A\cos(\omega_d t)+B\sin(\omega_d t))\) \\
+        Critical damped & \(\zeta = 1\) & \(r_{1,2}=-\zeta\omega_0\) & \(x(t)=(A+Bt)e^{-\zeta\omega_0 t}\) \\
+        Overdamped & \(\zeta > 1\) & \(r_{1,2}=-\zeta\omega_0 \pm \omega_0\sqrt{\zeta^2-1}\) & \(x(t)=Ae^{r_1 t}+Be^{r_2 t}\) \\
+        \hline
+    \end{tabular}
+    \caption{General solution for the second order differential equation depending on the damping ratio \(\zeta\).}
+\end{table}
 
 \subsection{Particular solution}
 
-When having a system under transiet forced responce oscillation, the system driven by the recovering of the harmonic wave from the second order differential equation, dont damped down to zero but gets carried why the driving factor for the oscillation. The oscillation of the system will therefor always to transiently to get back to equlibrium following the force of the driving factor of the system. This creates spikes and decays in the oscillation depending on the frequency and phase of the forced responce. 
-For a sinusoidal homogoeunus wave as the driving factor we can describe our new second order differential equation:
+When having a system under transient forced response oscillation, the system driven by the recovering of the harmonic wave from the second order differential equation, don't damped down to zero but gets carried by the driving factor for the oscillation controlling what equilibrium the damping effect try to reach. The oscillation of the system will therefor always to transiently to get back to equlibrium following the force of the driving factor of the system. This creates spikes and decays in the oscillation depending on the frequency and phase of the forced responce. 
+For a sinusoidal homogenous wave as the driving factor we can describe our new second order differential equation:
 
 \begin{equation}
     \frac{d^2x}{dt^2}+2\zeta \omega_0 \frac{dx}{dt} + \omega_0^2 x = f_0*cos(\omega t )
@@ -51,12 +56,12 @@ For a sinusoidal homogoeunus wave as the driving factor we can describe our new 
 where the particular part of the second order differential equation can be expressed as:
 
 \begin{equation}
-    f(t)=f_0 e^{i(\omega t}
+    f(t)=f_0 e^{i(\omega t)}
 \end{equation}
-When rearranging terms and making a substition we get that the differental equation can be expressed as: or the particular solution to the second order differential equation are equal:
+When rearranging terms and making a substition we get that the particular solution to the second order differential equation can be expressed as:
 
 \begin{equation}
-    Z_0 = \frac{f_0}{\omega_0^2-\omega^2 + 2i\zeta\omega_0\omega_d}
+    Z_0 = \frac{f_0}{\omega_0^2-\omega^2 + 2i\zeta\omega_0\omega}
     \end{equation}
     Here \(Z_0\) are equal to \(|Z_0| e^{i\varphi}\) where \(\varphi\) are the phase shift of the driven oscillation and the term \(|Z_0\) can be characterized as the amplitude of the oscillating wave. 
 
@@ -64,7 +69,7 @@ When rearranging terms and making a substition we get that the differental equat
     we can find \(\varphi\) by taking the argument: \(\varphi=\arg(Z_0)\):
 
     \begin{equation}
-        \varphi = tan^-1(\frac{2\omega \omega_0 \zeta}{\omega^2 - \omega^2})
+        \varphi = \tan^{-1}\left(\frac{2\omega \omega_0 \zeta}{\omega^2 - \omega^2}\right)
     \end{equation}
 
 
@@ -75,13 +80,6 @@ When rearranging terms and making a substition we get that the differental equat
     \omega_r = \omega_0 \sqrt{1-2\zeta^2}
  \end{equation}
 
-Thereafter you determine the particular solution, which like the harmonic second order differential equation also depends on the damping factor but also amplitude (\(A\)) and phase (\(\varphi\)) of the driven oscillation. 
-
-with the formular for the particular differental equation, the partikular solution to the general solution for the differental equation are equal to:
-
-\begin{equation}
-    A(t)=A_0 \frac{1}{\Omega}
-\end{equation}
 
 
 \section{Harmonic oscillation in a torsion pendulum}
@@ -452,6 +450,17 @@ And \(\varphi\) are the phase shift of our sinus wave function, given by:
 Maybe not correct
 
 
+
+
+\begin{equation}
+    V_C(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
+\end{equation}
+where the impedance and phase are
+\begin{equation}
+    Z=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2},
+    \qquad
+    \varphi=\tan^{-1}\left(\frac{R}{\omega L-\frac{1}{\omega C}}\right)+n\pi.
+\end{equation}
 
 
 
