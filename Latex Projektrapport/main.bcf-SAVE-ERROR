@@ -2372,3 +2372,16 @@
     <bcf:datasource type="file" datatype="bibtex" glob="false">references.bib</bcf:datasource>
   </bcf:bibdata>
   <bcf:section number="0">
+    <bcf:citekey order="1" intorder="1">britannica_simple_harmonic_motion</bcf:citekey>
+    <bcf:citekey order="2" intorder="1">wikipedia_harmonic_oscillator</bcf:citekey>
+    <bcf:citekey order="3" intorder="1">teacher_lecture</bcf:citekey>
+    <bcf:citekey order="4" intorder="1">encyclopedia_harmonic_response</bcf:citekey>
+    <bcf:citekey order="5" intorder="1">wikipedia_resonance</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">storr_series_rlc</bcf:citekey>
+    <bcf:citekey order="7" intorder="1">trench_rlc_circuit</bcf:citekey>
+    <bcf:citekey order="8" intorder="1">electrical_engineering_transient</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">halliday_damped_rlc</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">storr_series_rlc</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">physicsbootcamp_damping_resistance</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">electrical_engineering_transient</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">halliday_damped_rlc</bcf:citekey>

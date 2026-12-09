@@ -22,6 +22,14 @@ The damping ratio determines whether the oscillation is:
 	\item overdamped, \(\zeta > 1\).
 \end{itemize}
 
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{Figurer/damping-ratio.png}
+	\caption{Graph showing the behavior of the damped harmonic oscillator
+	for each damping ratio\protect\footcite{encyclopedia_harmonic_response}}
+	\label{fig:dampingfigur}
+\end{figure}
+
 Solving the second-order differential equation gives different solutions,
 depending on the system's damping and on the forcing function \(f\) in
 Equation~\eqref{eq:generalsecond}.
@@ -84,6 +92,19 @@ frequency \(\Omega\).
 
 The particular solution depends on the damping factor, as well as the
 amplitude (\(A\)) and phase (\(\varphi\)) of the driven oscillation.
+
+The phase can be found from
+\[
+	\varphi=\tan^{-1}\left(
+	\frac{2\omega\omega_0\zeta}{\omega_0^2-\omega^2}
+	\right).
+\]
+
+One important frequency for a driven oscillating system is the resonance
+frequency\footcite{wikipedia_resonance}. In this model it is
+\begin{equation}
+	\omega_r=\omega_0\sqrt{1-2\zeta^2}.
+\end{equation}
 
 Using the formula for the particular solution, the general solution to the
 differential equation is:
