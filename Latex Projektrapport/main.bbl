@@ -145,6 +145,36 @@
       \verb https://www.electronics-tutorials.ws/accircuits/series-circuit.html
       \endverb
     \endentry
+    \entry{britannica_simple_harmonic_motion}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=e32d4b56f672cd6736099a214e4fd3aa}{%
+           family={{The Editors of Encyclopaedia Britannica}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{fullhash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{fullhashraw}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{bibnamehash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{authorbibnamehash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{authornamehash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{authorfullhash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{authorfullhashraw}{e32d4b56f672cd6736099a214e4fd3aa}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Simple harmonic motion}
+      \field{urlday}{9}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.britannica.com/science/simple-harmonic-motion
+      \endverb
+      \verb{url}
+      \verb https://www.britannica.com/science/simple-harmonic-motion
+      \endverb
+    \endentry
     \entry{trench_rlc_circuit}{online}{}{}
       \name{author}{1}{}{%
         {{hash=e71cf10a0b8c09a3d5fe19390cdf6a31}{%
@@ -200,10 +230,18 @@
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{howpublished}{\url{https://en.wikipedia.org/wiki/Harmonic_oscillator}}
-      \field{note}{Accessed: 13 November 2026}
-      \field{title}{Harmonic Oscillator}
+      \field{title}{Harmonic oscillator}
+      \field{urlday}{9}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
       \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Harmonic_oscillator
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Harmonic_oscillator
+      \endverb
     \endentry
     \entry{wikipedia_resonance}{online}{}{}
       \name{author}{1}{}{%

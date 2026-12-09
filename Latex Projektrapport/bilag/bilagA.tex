@@ -1,63 +1,74 @@
 \chapter{List of signs}
 \section*{Mechanical system}
-\begin{longtable}{@{}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.36\textwidth}>{\centering\arraybackslash}p{0.38\textwidth}@{}}
+\begin{longtable}{@{}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.38\textwidth}>{\centering\arraybackslash}p{0.20\textwidth}>{\centering\arraybackslash}p{0.16\textwidth}@{}}
 \toprule
-Sign & Meaning & Unit \\ 
+Sign & Definition & Dimensions & SI unit \\
 \midrule
 \endfirsthead
 \toprule
-Sign & Meaning & Unit \\ 
+Sign & Definition & Dimensions & SI unit \\
 \midrule
 \endhead
-\(\theta\) & Angular displacement & rad \\
-\(\dot{\theta}\) & Angular velocity & rad/s \\
-\(\ddot{\theta}\) & Angular acceleration & rad/s\(^{2}\) \\
-\(\tau\) & Torque & N\,m \\
-\(\tau_{\mathrm{k}}\) & Restoring torsion torque & N\,m \\
-\(\tau_{\mathrm{d}}\) & Damping torque & N\,m \\
-\(\tau_{\mathrm{motor}}\) & Applied motor torque & N\,m \\
-\(I\) & Moment of inertia & kg\,m\(^{2}\) \\
-\(k\) & Torsional spring constant & N\,m/rad \\
-\(b\) & Mechanical damping coefficient & N\,m\,s/rad \\
-\(\zeta\) & Damping ratio & -- \\
-\(\omega_0\) & Undamped natural angular frequency & rad/s \\
-\(\omega_{\mathrm d}\) & Damped angular frequency & rad/s \\
-\(\omega_{\mathrm r}\) & Resonance angular frequency & rad/s \\
-\(\varphi\) & Phase angle & rad or degrees \\
-\(A,B,C_1,C_2\) & Constants determined by initial conditions & varies \\
-\(T_0\) & Amplitude of the applied motor torque & N\,m \\
-\(f_0\) & Natural frequency & Hz \\
+\(\theta\) & Angular displacement & --- & rad \\
+\(\dot{\theta}\) & Angular velocity & \(\mathrm{T}^{-1}\) & rad/s \\
+\(\ddot{\theta}\) & Angular acceleration & \(\mathrm{T}^{-2}\) & rad/s\(^{2}\) \\
+\(\tau\) & Net torque & \(\mathrm{ML}^{2}\mathrm{T}^{-2}\) & N\,m \\
+\(\tau_{\mathrm{k}}\) & Restoring torsion torque & \(\mathrm{ML}^{2}\mathrm{T}^{-2}\) & N\,m \\
+\(\tau_{\mathrm{d}}\) & Damping torque & \(\mathrm{ML}^{2}\mathrm{T}^{-2}\) & N\,m \\
+\(\tau_{\mathrm{motor}}\) & Applied motor torque & \(\mathrm{ML}^{2}\mathrm{T}^{-2}\) & N\,m \\
+\(T_0\) & Amplitude of the applied motor torque & \(\mathrm{ML}^{2}\mathrm{T}^{-2}\) & N\,m \\
+\(I\) & Moment of inertia & \(\mathrm{ML}^{2}\) & kg\,m\(^{2}\) \\
+\(k\) & Torsional spring constant & \(\mathrm{ML}^{2}\mathrm{T}^{-2}\) & N\,m/rad \\
+\(b\) & Mechanical damping coefficient & \(\mathrm{ML}^{2}\mathrm{T}^{-1}\) & N\,m\,s/rad \\
+\(R\) & Radius or resistance, depending on the section & varies & m or \(\Omega\) \\
+\(T_1,T_2\) & Spring tensions & \(\mathrm{MLT}^{-2}\) & N \\
+\(x\) & General displacement & \(\mathrm{L}\) & m \\
+\(t\) & Elapsed time & \(\mathrm{T}\) & s \\
+\(f\) & General forcing function & varies & varies \\
+\(f_0\) & Amplitude of the forcing function & varies & varies \\
+\(Z_0\) & Complex response amplitude & varies & varies \\
+\(\zeta\) & Damping ratio & --- & --- \\
+\(\omega_0\) & Undamped natural angular frequency & \(\mathrm{T}^{-1}\) & rad/s \\
+\(\omega_{\mathrm d}\) & Damped angular frequency & \(\mathrm{T}^{-1}\) & rad/s \\
+\(\omega_{\mathrm r}\) & Resonance angular frequency & \(\mathrm{T}^{-1}\) & rad/s \\
+\(\omega\) & Angular driving frequency & \(\mathrm{T}^{-1}\) & rad/s \\
+\(\varphi\) & Phase shift & --- & rad \\
+\(\alpha\) & Damping factor & \(\mathrm{T}^{-1}\) & s\(^{-1}\) \\
+\(\tau_{\mathrm d}\) & Damping time constant & \(\mathrm{T}\) & s \\
+\(r,r_1,r_2\) & Characteristic roots & \(\mathrm{T}^{-1}\) & s\(^{-1}\) \\
+\(A,B,C_1,C_2\) & Constants determined by initial conditions & varies & varies \\
+\(\mathrm{i}\) & Imaginary unit & --- & --- \\
 \bottomrule
 \end{longtable}
 
 \section*{Electrical system}
-\begin{longtable}{@{}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.36\textwidth}>{\centering\arraybackslash}p{0.38\textwidth}@{}}
+\begin{longtable}{@{}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.38\textwidth}>{\centering\arraybackslash}p{0.20\textwidth}>{\centering\arraybackslash}p{0.16\textwidth}@{}}
 \toprule
-Sign & Meaning & Unit \\
+Sign & Definition & Dimensions & SI unit \\
 \midrule
-\(V_s\) & Supply voltage & V \\
-\(V_R,V_L,V_C\) & Voltage across resistor, inductor, and capacitor & V \\
-\(V_{\mathrm{in}}\) & Input voltage & V \\
-\(V_C(t)\) & Capacitor voltage as a function of time & V \\
-\(I\) & Electric current & A \\
-\(Q\) & Electric charge & C \\
-\(R\) & Resistance & \(\Omega\) \\
-\(R_{\mathrm{model}}\) & Resistance used in the theoretical model & \(\Omega\) \\
-\(R_{\mathrm{critical}}\) & Critical resistance & \(\Omega\) \\
-\(L\) & Inductance & H \\
-\(C\) & Capacitance & F \\
-\(\alpha\) & Damping factor \(R/(2L)\) & s\(^{-1}\) \\
-\(\omega\) & Angular driving frequency & rad/s \\
-\(\omega_{\mathrm d}\) & Damped angular frequency & rad/s \\
-\(Z\) & Complex impedance magnitude & \(\Omega\) \\
-\(f\) & Frequency & Hz \\
-\(f_{\mathrm{peak}}\) & Frequency at maximum capacitor-voltage gain & Hz \\
-\(Q\) & Quality factor & -- \\
-\(\tau_{\mathrm d}\) & Damping time constant & s \\
-\(r,r_1,r_2\) & Characteristic roots & s\(^{-1}\) \\
-\(\mathrm{e}\) & Euler's number & -- \\
-\(\mathrm{i}\) & Imaginary unit & -- \\
-\(\pi\) & Circle constant & -- \\
+\endfirsthead
+\toprule
+Sign & Definition & Dimensions & SI unit \\
+\midrule
+\endhead
+\(V_s,v_s\) & Supply voltage & \(\mathrm{ML}^{2}\mathrm{T}^{-3}\mathrm{I}^{-1}\) & V \\
+\(V_r,V_I,V_c\) & Voltage across resistor, inductor, and capacitor & \(\mathrm{ML}^{2}\mathrm{T}^{-3}\mathrm{I}^{-1}\) & V \\
+\(V_0\) & Amplitude of the supply voltage & \(\mathrm{ML}^{2}\mathrm{T}^{-3}\mathrm{I}^{-1}\) & V \\
+\(I\) & Electric current & \(\mathrm{I}\) & A \\
+\(Q\) & Electric charge & \(\mathrm{IT}\) & C \\
+\(Q_0\) & Initial electric charge & \(\mathrm{IT}\) & C \\
+\(R\) & Resistance & \(\mathrm{ML}^{2}\mathrm{T}^{-3}\mathrm{I}^{-2}\) & \(\Omega\) \\
+\(L\) & Inductance & \(\mathrm{ML}^{2}\mathrm{T}^{-2}\mathrm{I}^{-2}\) & H \\
+\(C\) & Capacitance & \(\mathrm{M}^{-1}\mathrm{L}^{-2}\mathrm{T}^{4}\mathrm{I}^{2}\) & F \\
+\(\alpha\) & Damping factor \(R/(2L)\) & \(\mathrm{T}^{-1}\) & s\(^{-1}\) \\
+\(\omega_0\) & Natural angular frequency & \(\mathrm{T}^{-1}\) & rad/s \\
+\(\omega_{\mathrm d}\) & Damped angular frequency & \(\mathrm{T}^{-1}\) & rad/s \\
+\(\omega\) & Angular driving frequency & \(\mathrm{T}^{-1}\) & rad/s \\
+\(\zeta\) & Damping ratio & --- & --- \\
+\(Z\) & Impedance magnitude & \(\mathrm{ML}^{2}\mathrm{T}^{-3}\mathrm{I}^{-2}\) & \(\Omega\) \\
+\(\varphi\) & Phase shift & --- & rad \\
+\(\tau_{\mathrm d}\) & Damping time constant & \(\mathrm{T}\) & s \\
+\(r,r_1,r_2\) & Characteristic roots & \(\mathrm{T}^{-1}\) & s\(^{-1}\) \\
 \bottomrule
 \end{longtable}
 

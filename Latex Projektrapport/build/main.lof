@@ -1,28 +1,28 @@
 \babel@toc {english}{}\relax 
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {2.1}{\ignorespaces https://www.electronics-tutorials.ws/accircuits/series-circuit.html}}{5}{figure.caption.2}%
-\contentsline {figure}{\numberline {2.2}{\ignorespaces Det skal lige rettes til det er godt nok forvirrende med det om man skal bruge spænding eller ladning alt efter kilde \blx@tocontentsinit {0}\footcite {physicsbootcamp_damping_resistance}}}{7}{figure.caption.3}%
+\contentsline {figure}{\numberline {2.1}{\ignorespaces https://www.electronics-tutorials.ws/accircuits/series-circuit.html}}{6}{figure.caption.3}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Det skal lige rettes til det er godt nok forvirrende med det om man skal bruge spænding eller ladning alt efter kilde \blx@tocontentsinit {0}\footcite {physicsbootcamp_damping_resistance}}}{8}{figure.caption.4}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Overview of the Digilent measurement unit and RLC circuit board.}}{12}{figure.caption.4}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces Closer view of the RLC circuit board and measurement unit.}}{12}{figure.caption.5}%
-\contentsline {figure}{\numberline {4.3}{\ignorespaces Close-up of the circuit-board connections and attached component.}}{13}{figure.caption.6}%
-\contentsline {figure}{\numberline {4.4}{\ignorespaces Measured transient response and theoretical model using the measured and model resistance \(R = 10\,\mathrm {\Omega }\).}}{14}{figure.caption.9}%
-\contentsline {figure}{\numberline {4.5}{\ignorespaces Measured transient response for nominal \(R = 100\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 100\,\mathrm {\Omega }\).}}{15}{figure.caption.10}%
-\contentsline {figure}{\numberline {4.6}{\ignorespaces Earlier measured transient response for nominal \(R = 130\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 130\,\mathrm {\Omega }\).}}{16}{figure.caption.12}%
-\contentsline {figure}{\numberline {4.7}{\ignorespaces Measured transient response using measured and model resistance \(R = 136.8\,\mathrm {\Omega }\), \(L = 4.7\,\mathrm {mH}\), and \(C = 1\,\mathrm {\mu F}\).}}{16}{figure.caption.13}%
-\contentsline {figure}{\numberline {4.8}{\ignorespaces Measured transient response for nominal \(R = 1000\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 1030\,\mathrm {\Omega }\).}}{17}{figure.caption.15}%
-\contentsline {figure}{\numberline {4.9}{\ignorespaces Measured transient response for nominal \(R = 150\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 187\,\mathrm {\Omega }\).}}{18}{figure.caption.16}%
-\contentsline {figure}{\numberline {4.10}{\ignorespaces Measured transient response for nominal \(R = 200\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 180\,\mathrm {\Omega }\).}}{18}{figure.caption.17}%
-\contentsline {figure}{\numberline {4.11}{\ignorespaces Measured Voltage peak as a function of frequency with \(R=10\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\)}}{19}{figure.caption.19}%
-\contentsline {figure}{\numberline {4.12}{\ignorespaces Phase change for the forced response with \(R=10\,\Omega \),RCL circuit under transiet Bode analysis}}{20}{figure.caption.20}%
-\contentsline {figure}{\numberline {4.13}{\ignorespaces Measured Voltage peak as a function of frequency with \(R=1000\,\Omega \), \(L=4.7\,\mathrm {mH} \), and \(C=1\,\mathrm {\mu F}\) under transient bode analysis of the measured RCL circuit}}{21}{figure.caption.22}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Overview of the Digilent measurement unit and RLC circuit board.}}{13}{figure.caption.5}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Closer view of the RLC circuit board and measurement unit.}}{13}{figure.caption.6}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Close-up of the circuit-board connections and attached component.}}{14}{figure.caption.7}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Measured transient response for \(10 \Omega \) underdamped free oscillation }}{15}{figure.caption.10}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Measured transient response for \(R = 100\,\mathrm {\Omega }\)}}{16}{figure.caption.11}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Earlier measured transient response for nominal \(R = 130\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 130\,\mathrm {\Omega }\).}}{17}{figure.caption.13}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Measured transient response using measured and model resistance \(R = 136.8\,\mathrm {\Omega }\), \(L = 4.7\,\mathrm {mH}\), and \(C = 1\,\mathrm {\mu F}\).}}{17}{figure.caption.14}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Measured transient Overdamped response for \(R = 1000\,\mathrm {\Omega }\).}}{18}{figure.caption.16}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Measured overdamped response for \(R = 150\,\mathrm {\Omega }\).}}{19}{figure.caption.17}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Measured Overdamped transient response for \(R = 200\,\mathrm {\Omega }\).}}{19}{figure.caption.18}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Measured Voltage peak as a function of frequency with \(R=10\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\)}}{20}{figure.caption.20}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Phase change for the forced response with \(R=10\,\Omega \),RCL circuit under transiet Bode analysis}}{21}{figure.caption.21}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Measured Voltage peak as a function of frequency with \(R=1000\,\Omega \), \(L=4.7\,\mathrm {mH} \), and \(C=1\,\mathrm {\mu F}\) under transient bode analysis of the measured RCL circuit}}{22}{figure.caption.23}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{34}{figure.caption.27}%
+\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{35}{figure.caption.28}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
