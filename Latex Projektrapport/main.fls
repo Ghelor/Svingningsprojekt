@@ -1,8 +1,8 @@
-PWD c:/Users/holge/Syddansk Universitet/Svingninger projekt - General/Latex Projektrapport
+PWD c:/Users/holge/OneDrive - Syddansk Universitet/Svingninger lokal/Svingningsprojekt/Latex Projektrapport
 INPUT c:/texlive/2026/texmf.cnf
 INPUT c:/texlive/2026/texmf-dist/web2c/texmf.cnf
 INPUT c:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT c:/Users/holge/Syddansk Universitet/Svingninger projekt - General/Latex Projektrapport/main.tex
+INPUT c:/Users/holge/OneDrive - Syddansk Universitet/Svingninger lokal/Svingningsprojekt/Latex Projektrapport/main.tex
 OUTPUT main.log
 INPUT c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
 INPUT c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
@@ -468,8 +468,8 @@ INPUT c:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
 INPUT c:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty
-INPUT c:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
-INPUT c:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/nameref/nameref.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/nameref/nameref.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty
 INPUT c:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
@@ -499,6 +499,9 @@ INPUT c:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
 INPUT c:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/firstaid/latex-firstaid-pkg-cleveref.ltx
+INPUT c:/texlive/2026/texmf-dist/tex/latex/firstaid/latex-firstaid-pkg-cleveref.ltx
+INPUT c:/texlive/2026/texmf-dist/tex/latex/firstaid/latex-firstaid-pkg-cleveref.ltx
 INPUT c:/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/biblatex/biblatex.sty
@@ -786,13 +789,14 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntx-Regular-tlf-ot1.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1r.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi.vf
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
 INPUT ./Figurer/screenshot002.png
 INPUT ./Figurer/screenshot002.png
 INPUT ./Figurer/screenshot002.png
 INPUT ./Figurer/screenshot002.png
+INPUT ./Figurer/Dampingfigur.png
+INPUT ./Figurer/Dampingfigur.png
+INPUT ./Figurer/Dampingfigur.png
+INPUT ./Figurer/Dampingfigur.png
 INPUT ./kapitler/04_metode_1.tex
 INPUT ./kapitler/04_metode_1.tex
 OUTPUT kapitler/04_metode_1.aux
@@ -827,6 +831,9 @@ INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_re
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf
+INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi.vf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmia.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaSTbb.tfm
@@ -920,3 +927,79 @@ INPUT ../Gruppekontrakt underskrifter.png
 INPUT ../Gruppekontrakt underskrifter.png
 INPUT ../Gruppekontrakt underskrifter.png
 INPUT ../Gruppekontrakt underskrifter.png
+INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+INPUT ./bilag/scripts/ProjektFrieSvingninger.m
+INPUT ./bilag/scripts/ProjektFrieSvingninger.m
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xtt.tfm
+INPUT bilag/scripts/ProjektFrieSvingninger.m
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/tex/latex/txfonts/t1txtt.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/txfonts/t1txtt.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/txfonts/t1txtt.fd
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xbtt.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xttsl.tfm
+INPUT ./bilag/scripts/Matlabscript.m
+INPUT ./bilag/scripts/Matlabscript.m
+INPUT bilag/scripts/Matlabscript.m
+INPUT ./bilag/scripts/Plot_RCL_Forced_Response.m
+INPUT ./bilag/scripts/Plot_RCL_Forced_Response.m
+INPUT bilag/scripts/Plot_RCL_Forced_Response.m
+INPUT ./bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m
+INPUT ./bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m
+INPUT bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m
+INPUT ./bilag/scripts/Plot_RCL_Transient_Theory.m
+INPUT ./bilag/scripts/Plot_RCL_Transient_Theory.m
+INPUT bilag/scripts/Plot_RCL_Transient_Theory.m
+INPUT ./bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m
+INPUT ./bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m
+INPUT bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m
+INPUT ./bilag/scripts/Plot_all_RCL_CSV.m
+INPUT ./bilag/scripts/Plot_all_RCL_CSV.m
+INPUT bilag/scripts/Plot_all_RCL_CSV.m
+INPUT ./bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m
+INPUT ./bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m
+INPUT bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m
+INPUT ./bilag/scripts/Plot_critical_damping_136_8Ohm.m
+INPUT ./bilag/scripts/Plot_critical_damping_136_8Ohm.m
+INPUT bilag/scripts/Plot_critical_damping_136_8Ohm.m
+INPUT main.aux
+INPUT ./kapitler/01_indledning.aux
+INPUT ./kapitler/01_indledning.aux
+INPUT kapitler/01_indledning.aux
+INPUT ./kapitler/03_teori.aux
+INPUT ./kapitler/03_teori.aux
+INPUT kapitler/03_teori.aux
+INPUT ./kapitler/04_metode_1.aux
+INPUT ./kapitler/04_metode_1.aux
+INPUT kapitler/04_metode_1.aux
+INPUT ./kapitler/05_metode_2.aux
+INPUT ./kapitler/05_metode_2.aux
+INPUT kapitler/05_metode_2.aux
+INPUT ./kapitler/06_analogier.aux
+INPUT ./kapitler/06_analogier.aux
+INPUT kapitler/06_analogier.aux
+INPUT ./kapitler/07_konklusion.aux
+INPUT ./kapitler/07_konklusion.aux
+INPUT kapitler/07_konklusion.aux
+INPUT ./bilag/bilagA.aux
+INPUT ./bilag/bilagA.aux
+INPUT bilag/bilagA.aux
+INPUT ./main.out
+INPUT ./main.out
+INPUT main.run.xml
+OUTPUT main.run.xml
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xbtt.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txexs.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txsys.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb

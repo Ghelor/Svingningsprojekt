@@ -1,16 +1,16 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.5)  9 DEC 2026 11:00
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.9)  9 DEC 2026 16:57
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/holge/Syddansk Universitet/Svingninger projekt - General/Latex Projektrapport/main.tex"
-(c:/Users/holge/Syddansk Universitet/Svingninger projekt - General/Latex Projektrapport/main.tex
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-09-09>
+**"c:/Users/holge/OneDrive - Syddansk Universitet/Svingninger lokal/Svingningsprojekt/Latex Projektrapport/main.tex"
+(c:/Users/holge/OneDrive - Syddansk Universitet/Svingninger lokal/Svingningsprojekt/Latex Projektrapport/main.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-12-02>
 (c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
-Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
+Document Class: report 2026-06-04 v1.4n Standard LaTeX document class
 (c:/texlive/2026/texmf-dist/tex/latex/base/size10.clo
-File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+File: size10.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
 )
 \c@part=\count276
 \c@chapter=\count277
@@ -21,25 +21,25 @@ File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 \c@subparagraph=\count282
 \c@figure=\count283
 \c@table=\count284
-\abovecaptionskip=\skip49
-\belowcaptionskip=\skip50
+\abovecaptionskip=\skip50
+\belowcaptionskip=\skip51
 \bibindent=\dimen150
 ) (c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
-Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
 ) (c:/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks17
 \inpenc@posthook=\toks18
 ) (c:/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2026/09/27 v26.13 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count285
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2110.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2112.
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2114.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2115.
-LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2116.
-LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2118.
-LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2143.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2100.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2102.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2104.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2105.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2106.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2108.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2133.
 \U@D=\dimen151
 \l@unhyphenated=\language91
  (c:/texlive/2026/texmf-dist/tex/generic/babel/txtbabel.def)
@@ -47,7 +47,7 @@ LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) o
 \bbl@dirlevel=\count286
  (c:/texlive/2026/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
 Package babel Info: Importing font and identification data for 'english'
-(babel)             from babel-en.ini. Reported on input line 4478.
+(babel)             from babel-en.ini. Reported on input line 4485.
  (c:/texlive/2026/texmf-dist/tex/generic/babel-english/english.ldf
 Language: english 2017/06/06 v3.3r English support from the babel system
 Package babel Info: Hyphen rules for 'canadian' set to \l@english
@@ -62,7 +62,7 @@ Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count287
 ) (c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
-Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
 \KV@toks@=\toks19
 )
 \csq@reset=\count288
@@ -82,9 +82,9 @@ File: csquotes.cfg
 )) (c:/texlive/2026/texmf-dist/tex/latex/newtx/newtxtext.sty
 Package: newtxtext 2024/04/01 v1.744(Michael Sharpe) latex and unicode latex support for TeXGyreTermesX
  `newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes and its extensions (msharpe) (c:/texlive/2026/texmf-dist/tex/latex/xpatch/xpatch.sty (c:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
-Package: expl3 2026-09-09 L3 programming layer (loader) 
+Package: expl3 2026-12-02 L3 programming layer (loader) 
  (c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
-File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
+File: l3backend-pdftex.def 2026-12-02 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count294
 ))
 Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
@@ -109,7 +109,7 @@ Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 ) (c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
-Package: iftex 2024/12/12 v1.0g TeX engine tests
+Package: iftex 2026/11/17 v1.0h TeX engine tests
 ) (c:/texlive/2026/texmf-dist/tex/latex/xkeyval/xkeyval.sty
 Package: xkeyval 2025/11/04 v2.10 package option processing (HA)
  (c:/texlive/2026/texmf-dist/tex/generic/xkeyval/xkeyval.tex (c:/texlive/2026/texmf-dist/tex/generic/xkeyval/xkvutils.tex
@@ -127,7 +127,7 @@ Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
 )
 Package: xstring 2023/08/22 v1.86 String manipulations (CT)
 ) (c:/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty
-Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+Package: ifthen 2026-06-01 v1.1e Standard LaTeX ifthen package (DPC)
 ) (c:/texlive/2026/texmf-dist/tex/latex/carlisle/scalefnt.sty)
 LaTeX Font Info:    Setting ntxLF sub-encoding to TS1/0 on input line 24.
 LaTeX Font Info:    Setting ntxTLF sub-encoding to TS1/0 on input line 24.
@@ -162,12 +162,12 @@ LaTeX Info: Redefining \oldstylenums on input line 902.
 ) (c:/texlive/2026/texmf-dist/tex/latex/newtx/newtxmath.sty
 Package: newtxmath 2024/09/22 v1.754
  `newtxmath' v1.754, 2024/09/22 Math macros based originally on txfonts (msharpe) (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
-Package: amsmath 2026/05/19 v2.18d AMS math features
-\@mathmargin=\skip51
+Package: amsmath 2026-08-26 v2.18e AMS math features
+\@mathmargin=\skip52
 
 For additional information on amsmath, use the `?' option.
 (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
-Package: amstext 2024/11/17 v2.01 AMS text
+Package: amstext 2026/06/26 v2.01 AMS text
  (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks24
@@ -182,28 +182,28 @@ Package: amsopn 2022/04/08 v2.04 operator names
 LaTeX Info: Redefining \frac on input line 233.
 \uproot@=\count301
 \leftroot@=\count302
-LaTeX Info: Redefining \overline on input line 398.
-LaTeX Info: Redefining \colon on input line 409.
+LaTeX Info: Redefining \overline on input line 370.
+LaTeX Info: Redefining \colon on input line 381.
 \classnum@=\count303
 \DOTSCASE@=\count304
-LaTeX Info: Redefining \ldots on input line 495.
-LaTeX Info: Redefining \dots on input line 498.
-LaTeX Info: Redefining \cdots on input line 619.
+LaTeX Info: Redefining \ldots on input line 467.
+LaTeX Info: Redefining \dots on input line 470.
+LaTeX Info: Redefining \cdots on input line 591.
 \Mathstrutbox@=\box53
 \strutbox@=\box54
-LaTeX Info: Redefining \big on input line 721.
-LaTeX Info: Redefining \Big on input line 722.
-LaTeX Info: Redefining \bigg on input line 723.
-LaTeX Info: Redefining \Bigg on input line 724.
+LaTeX Info: Redefining \big on input line 693.
+LaTeX Info: Redefining \Big on input line 694.
+LaTeX Info: Redefining \bigg on input line 695.
+LaTeX Info: Redefining \Bigg on input line 696.
 \big@size=\dimen168
-LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
-LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OML on input line 714.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 715.
 \macc@depth=\count305
-LaTeX Info: Redefining \bmod on input line 904.
-LaTeX Info: Redefining \pmod on input line 909.
-LaTeX Info: Redefining \smash on input line 939.
-LaTeX Info: Redefining \relbar on input line 969.
-LaTeX Info: Redefining \Relbar on input line 970.
+LaTeX Info: Redefining \bmod on input line 876.
+LaTeX Info: Redefining \pmod on input line 881.
+LaTeX Info: Redefining \smash on input line 911.
+LaTeX Info: Redefining \relbar on input line 941.
+LaTeX Info: Redefining \Relbar on input line 942.
 \c@MaxMatrixCols=\count306
 \dotsspace@=\muskip17
 \c@parentequation=\count307
@@ -220,11 +220,11 @@ LaTeX Info: Redefining \Relbar on input line 970.
 \totwidth@=\dimen173
 \lineht@=\dimen174
 \@envbody=\toks27
-\multlinegap=\skip52
-\multlinetaggap=\skip53
+\multlinegap=\skip53
+\multlinetaggap=\skip54
 \mathdisplay@stack=\toks28
-LaTeX Info: Redefining \[ on input line 2965.
-LaTeX Info: Redefining \] on input line 2966.
+LaTeX Info: Redefining \[ on input line 2937.
+LaTeX Info: Redefining \] on input line 2938.
 ) (c:/texlive/2026/texmf-dist/tex/latex/oberdiek/centernot.sty
 Package: centernot 2016/05/16 v1.4 Centers the not symbol horizontally (HO)
 )
@@ -350,7 +350,7 @@ LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
 File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
 LaTeX Info: Redefining \lsstyle on input line 944.
 LaTeX Info: Redefining \lslig on input line 944.
-\MT@outer@space=\skip54
+\MT@outer@space=\skip55
 )
 Package microtype Info: Loading configuration file microtype.cfg.
  (c:/texlive/2026/texmf-dist/tex/latex/microtype/microtype.cfg
@@ -358,9 +358,9 @@ File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
 )
 LaTeX Info: Redefining \microtypesetup on input line 3065.
 ) (c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
-Package: geometry 2026/03/07 v6.0 Page Geometry
+Package: geometry 2026/11/24 v6.3a Page Geometry
  (c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
-Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
 )
 \Gm@cnth=\count317
 \Gm@cntv=\count318
@@ -387,25 +387,25 @@ LaTeX Font Info:    Redeclaring math delimiter \lrcorner on input line 77.
 LaTeX Font Info:    Redeclaring math symbol \square on input line 141.
 LaTeX Font Info:    Redeclaring math symbol \lozenge on input line 142.
 ) (c:/texlive/2026/texmf-dist/tex/latex/mathtools/mathtools.sty
-Package: mathtools 2024/10/04 v1.31 mathematical typesetting tools
+Package: mathtools 2026/11/12 v1.32 mathematical typesetting tools
  (c:/texlive/2026/texmf-dist/tex/latex/tools/calc.sty
 Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
 \calc@Acount=\count320
 \calc@Bcount=\count321
 \calc@Adimen=\dimen184
 \calc@Bdimen=\dimen185
-\calc@Askip=\skip55
-\calc@Bskip=\skip56
+\calc@Askip=\skip56
+\calc@Bskip=\skip57
 LaTeX Info: Redefining \setlength on input line 86.
 LaTeX Info: Redefining \addtolength on input line 87.
 \calc@Ccount=\count322
-\calc@Cskip=\skip57
+\calc@Cskip=\skip58
 ) (c:/texlive/2026/texmf-dist/tex/latex/mathtools/mhsetup.sty
 Package: mhsetup 2021/03/18 v1.4 programming setup (MH)
 )
 \g_MT_multlinerow_int=\count323
 \l_MT_multwidth_dim=\dimen186
-\origjot=\skip58
+\origjot=\skip59
 \l_MT_shortvdotswithinadjustabove_dim=\dimen187
 \l_MT_shortvdotswithinadjustbelow_dim=\dimen188
 \l_MT_above_intertext_sep=\dimen189
@@ -415,7 +415,7 @@ Package: mhsetup 2021/03/18 v1.4 programming setup (MH)
 \xmathstrut@box=\box56
 \xmathstrut@dim=\dimen193
 ) (c:/texlive/2026/texmf-dist/tex/latex/siunitx/siunitx.sty
-Package: siunitx 2026-09-28 v3.6.3 A comprehensive (SI) units package
+Package: siunitx 2026-12-02 v3.6.8 A comprehensive (SI) units package
 \l__siunitx_number_uncert_offset_int=\count324
 \l__siunitx_number_exponent_fixed_int=\count325
 \l__siunitx_number_min_decimal_int=\count326
@@ -431,7 +431,7 @@ Package: siunitx 2026-09-28 v3.6.3 A comprehensive (SI) units package
  (c:/texlive/2026/texmf-dist/tex/latex/translations/translations.sty
 Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages (CN)
  (c:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO)
  (c:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 ) (c:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
@@ -459,13 +459,13 @@ Include code introduced on 2026-09-12
 \l__siunitx_sexagesimal_marker_box=\box63
 \l__siunitx_sexagesimal_unit_box=\box64
 (c:/texlive/2026/texmf-dist/tex/latex/tools/array.sty
-Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
 \col@sep=\dimen199
 \ar@mcellbox=\box65
 \extrarowheight=\dimen256
 \NC@list=\toks35
-\extratabsurround=\skip59
-\backup@length=\skip60
+\extratabsurround=\skip60
+\backup@length=\skip61
 \ar@cellbox=\box66
 ))
 
@@ -483,7 +483,7 @@ Package siunitx Info: Option "separate-uncertainty" has been deprecated in
 (siunitx)             Use "uncertainty-mode = separate" as a replacement.
 
  (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
-Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
  (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
 Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
  (c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
@@ -734,7 +734,9 @@ Package caption Info: New subtype `subfigure' on input line 238.
 \c@subfigure=\count369
 Package caption Info: New subtype `subtable' on input line 238.
 \c@subtable=\count370
-) (c:/texlive/2026/texmf-dist/tex/latex/float/float.sty
+)
+==> First Aid for subcaption.sty applied!
+(c:/texlive/2026/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \c@float@type=\count371
 \float@exts=\toks52
@@ -761,11 +763,11 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@lastruleclass=\count375
 \@thisrulewidth=\dimen343
 ) (c:/texlive/2026/texmf-dist/tex/latex/tools/longtable.sty
-Package: longtable 2026-01-28 v4.27 Multi-page Table package (DPC)
-\LTleft=\skip61
-\LTright=\skip62
-\LTpre=\skip63
-\LTpost=\skip64
+Package: longtable 2026-10-05 v4.28 Multi-page Table package (DPC)
+\LTleft=\skip62
+\LTright=\skip63
+\LTpre=\skip64
+\LTpost=\skip65
 \LTchunksize=\count376
 \LTcapwidth=\dimen344
 \LT@head=\box81
@@ -780,13 +782,13 @@ Package: longtable 2026-01-28 v4.27 Multi-page Table package (DPC)
 \LT@p@ftn=\toks54
 ) (c:/texlive/2026/texmf-dist/tex/latex/multirow/multirow.sty
 Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
-\multirow@colwidth=\skip65
+\multirow@colwidth=\skip66
 \multirow@cntb=\count381
-\multirow@dima=\skip66
+\multirow@dima=\skip67
 \bigstrutjot=\dimen345
 ) (c:/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty
 Package: enumitem 2025/02/06 v3.11 Customized lists
-\labelindent=\skip67
+\labelindent=\skip68
 \enit@outerparindent=\dimen346
 \enit@toks=\toks55
 \enit@inbox=\box86
@@ -817,9 +819,9 @@ File: listings.cfg 2025/11/14 1.11b listings configuration
 ))
 Package: listings 2025/11/14 1.11b (Carsten Heinz)
  (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
-Package: tcolorbox 2026/05/28 version 6.10.0 text color boxes
+Package: tcolorbox 2026/12/04 version 6.11.0 text color boxes
  (c:/texlive/2026/texmf-dist/tex/latex/tools/verbatim.sty
-Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+Package: verbatim 2026-08-17 v1.5z LaTeX2e package for verbatim enhancements
 \every@verbatim=\toks57
 \verbatim@line=\toks58
 \verbatim@in@stream=\read5
@@ -842,13 +844,13 @@ Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
 \tcb@temp=\box96
 \tcb@temp=\box97
  (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbraster.code.tex
-Library (tcolorbox): 'tcbraster.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbraster.code.tex' version '6.11.0'
 \c@tcbrastercolumn=\count395
 \c@tcbrasterrow=\count396
 \c@tcbrasternum=\count397
 \c@tcbraster=\count398
 ) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskins.code.tex
-Library (tcolorbox): 'tcbskins.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbskins.code.tex' version '6.11.0'
 (c:/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzfill.image.sty
 Package: tikzfill.image 2026/04/23 v1.2.0 Image filling library for TikZ
  (c:/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.code.tex
@@ -857,9 +859,9 @@ File: tikzlibraryfill.image.code.tex 2026/04/23 v1.2.0 Image filling library
 \l__tikzfill_tmpb_dim=\dimen353
 \l__tikzfill_img_box=\box98
 )) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskinsjigsaw.code.tex
-Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.11.0'
 )) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbbreakable.code.tex
-Library (tcolorbox): 'tcbbreakable.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.11.0'
 (c:/texlive/2026/texmf-dist/tex/latex/pdfcol/pdfcol.sty
 Package: pdfcol 2026-06-20 v1.8 Handle new color stacks for pdfTeX (HO)
 )
@@ -868,23 +870,23 @@ Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
 \tcb@totalupperbox=\box100
 \tcb@totallowerbox=\box101
 ) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbhooks.code.tex
-Library (tcolorbox): 'tcbhooks.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbhooks.code.tex' version '6.11.0'
 ) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbtheorems.code.tex
-Library (tcolorbox): 'tcbtheorems.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.11.0'
 ) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbfitting.code.tex
-Library (tcolorbox): 'tcbfitting.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbfitting.code.tex' version '6.11.0'
 \tcbfitdim=\dimen354
 \tcb@lowerfitdim=\dimen355
 \tcb@upperfitdim=\dimen356
 \tcb@cur@hbadness=\count399
 ) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcblistingsutf8.code.tex
-Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.11.0'
 (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcblistings.code.tex
-Library (tcolorbox): 'tcblistings.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcblistings.code.tex' version '6.11.0'
 (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcblistingscore.code.tex
-Library (tcolorbox): 'tcblistingscore.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcblistingscore.code.tex' version '6.11.0'
 (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbprocessing.code.tex
-Library (tcolorbox): 'tcbprocessing.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.11.0'
 )
 \c@tcblisting=\count400
 )) (c:/texlive/2026/texmf-dist/tex/latex/listingsutf8/listingsutf8.sty
@@ -894,22 +896,22 @@ Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
  (c:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 )))) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbexternal.code.tex
-Library (tcolorbox): 'tcbexternal.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbexternal.code.tex' version '6.11.0'
 ) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbmagazine.code.tex
-Library (tcolorbox): 'tcbmagazine.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbmagazine.code.tex' version '6.11.0'
 ) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbvignette.code.tex
-Library (tcolorbox): 'tcbvignette.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbvignette.code.tex' version '6.11.0'
 (c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryfadings.code.tex
 File: tikzlibraryfadings.code.tex 2026-08-01 v3.1.12 (3.1.12)
  (c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryfadings.code.tex
 File: pgflibraryfadings.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ))) (c:/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbposter.code.tex
-Library (tcolorbox): 'tcbposter.code.tex' version '6.10.0'
+Library (tcolorbox): 'tcbposter.code.tex' version '6.11.0'
 )) (c:/texlive/2026/texmf-dist/tex/latex/titlesec/titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \ttl@box=\box102
-\beforetitleunit=\skip68
-\aftertitleunit=\skip69
+\beforetitleunit=\skip69
+\aftertitleunit=\skip70
 \ttl@plus=\dimen357
 \ttl@minus=\dimen358
 \ttl@toksa=\toks59
@@ -917,21 +919,21 @@ Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \titlewidthlast=\dimen360
 \titlewidthfirst=\dimen361
 ) (c:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
-Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
+Package: hyperref 2026-12-01 v7.01u Hypertext links for LaTeX
  (c:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 ) (c:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
 ) (c:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
-) (c:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
-Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+) (c:/texlive/2026/texmf-dist/tex/latex/nameref/nameref.sty
+Package: nameref 2026-11-03 v2.60 Cross-referencing by name of section
  (c:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 ) (c:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
-Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+Package: gettitlestring 2026/10/27 v1.6a Cleanup title references (HO)
  (c:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
-Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+Package: kvoptions 2026-10-27 v3.17 Key value format for package options (HO)
 ))
 \c@section@level=\count401
 )
@@ -939,7 +941,7 @@ Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 \Hy@linkcounter=\count402
 \Hy@pagecounter=\count403
  (c:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def
-File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
+File: pd1enc.def 2026-12-01 v7.01u Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
 ) (c:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty
@@ -947,24 +949,24 @@ Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
 \Hy@SavedSpaceFactor=\count404
  (c:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def
-File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
+File: puenc.def 2026-12-01 v7.01u Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
 )
-Package hyperref Info: Option `hyperfootnotes' set `false' on input line 4070.
-Package hyperref Info: Hyper figures OFF on input line 4199.
-Package hyperref Info: Link nesting OFF on input line 4204.
-Package hyperref Info: Hyper index ON on input line 4207.
-Package hyperref Info: Plain pages OFF on input line 4214.
-Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Option `hyperfootnotes' set `false' on input line 4069.
+Package hyperref Info: Hyper figures OFF on input line 4198.
+Package hyperref Info: Link nesting OFF on input line 4203.
+Package hyperref Info: Hyper index ON on input line 4206.
+Package hyperref Info: Plain pages OFF on input line 4213.
+Package hyperref Info: Backreferencing OFF on input line 4218.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
-Package hyperref Info: Bookmarks ON on input line 4466.
+Package hyperref Info: Bookmarks ON on input line 4465.
 \c@Hy@tempcnt=\count405
  (c:/texlive/2026/texmf-dist/tex/latex/url/url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
-LaTeX Info: Redefining \url on input line 4805.
+LaTeX Info: Redefining \url on input line 4807.
 \XeTeXLinkMargin=\dimen363
  (c:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
@@ -974,19 +976,19 @@ Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 \Fld@menulength=\count406
 \Field@Width=\dimen364
 \Fld@charsize=\dimen365
-Package hyperref Info: Hyper figures OFF on input line 6091.
-Package hyperref Info: Link nesting OFF on input line 6096.
-Package hyperref Info: Hyper index ON on input line 6099.
-Package hyperref Info: backreferencing OFF on input line 6106.
-Package hyperref Info: Link coloring OFF on input line 6111.
-Package hyperref Info: Link coloring with OCG OFF on input line 6116.
-Package hyperref Info: PDF/A mode OFF on input line 6121.
+Package hyperref Info: Hyper figures OFF on input line 6093.
+Package hyperref Info: Link nesting OFF on input line 6098.
+Package hyperref Info: Hyper index ON on input line 6101.
+Package hyperref Info: backreferencing OFF on input line 6108.
+Package hyperref Info: Link coloring OFF on input line 6113.
+Package hyperref Info: Link coloring with OCG OFF on input line 6118.
+Package hyperref Info: PDF/A mode OFF on input line 6123.
 \Hy@abspage=\count407
 \c@Item=\count408
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
  (c:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
-File: hpdftex.def 2026-06-17 v7.01r Hyperref driver for pdfTeX
+File: hpdftex.def 2026-12-01 v7.01u Hyperref driver for pdfTeX
 \Fld@listcount=\count409
 \c@bookmark@seq@number=\count410
  (c:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
@@ -996,7 +998,7 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
 )
-\Hy@SectionHShift=\skip70
+\Hy@SectionHShift=\skip71
 )
 Package hyperref Info: Option `colorlinks' set `true' on input line 175.
  (c:/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty
@@ -1016,27 +1018,27 @@ Package cleveref Info: `listings' support loaded on input line 3131.
 Package cleveref Info: include cross-reference names in hyperlinks on input line 7836.
 Package cleveref Info: include cross-reference names in hyperlinks on input line 7852.
 Package cleveref Info: no abbreviation of names on input line 7852.
-)
+) (c:/texlive/2026/texmf-dist/tex/latex/firstaid/latex-firstaid-pkg-cleveref.ltx
 ==> First Aid for cleveref.sty applied!
-(c:/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+) (c:/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
 Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
-\f@nch@headwidth=\skip71
-\f@nch@offset@elh=\skip72
-\f@nch@offset@erh=\skip73
-\f@nch@offset@olh=\skip74
-\f@nch@offset@orh=\skip75
-\f@nch@offset@elf=\skip76
-\f@nch@offset@erf=\skip77
-\f@nch@offset@olf=\skip78
-\f@nch@offset@orf=\skip79
-\f@nch@height=\skip80
-\f@nch@footalignment=\skip81
-\f@nch@widthL=\skip82
-\f@nch@widthC=\skip83
-\f@nch@widthR=\skip84
+\f@nch@headwidth=\skip72
+\f@nch@offset@elh=\skip73
+\f@nch@offset@erh=\skip74
+\f@nch@offset@olh=\skip75
+\f@nch@offset@orh=\skip76
+\f@nch@offset@elf=\skip77
+\f@nch@offset@erf=\skip78
+\f@nch@offset@olf=\skip79
+\f@nch@offset@orf=\skip80
+\f@nch@height=\skip81
+\f@nch@footalignment=\skip82
+\f@nch@widthL=\skip83
+\f@nch@widthC=\skip84
+\f@nch@widthR=\skip85
 \@temptokenb=\toks60
 ) (c:/texlive/2026/texmf-dist/tex/latex/biblatex/biblatex.sty
-Package: biblatex 2026/09/24 v3.22a programmable bibliographies (PK/MW)
+Package: biblatex 2026/11/29 v3.23 programmable bibliographies (PK/MW)
  (c:/texlive/2026/texmf-dist/tex/latex/logreq/logreq.sty
 Package: logreq 2010/08/04 v1.0 xml request logger
 \lrq@indent=\count411
@@ -1086,14 +1088,14 @@ File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
 \blx@sectionciteorderinternal@0=\count452
 \blx@entrysetcounter=\count453
 \blx@biblioinstance=\count454
-\labelnumberwidth=\skip85
-\labelalphawidth=\skip86
-\biblabelsep=\skip87
-\bibitemsep=\skip88
-\bibnamesep=\skip89
-\bibinitsep=\skip90
-\bibparsep=\skip91
-\bibhang=\skip92
+\labelnumberwidth=\skip86
+\labelalphawidth=\skip87
+\biblabelsep=\skip88
+\bibitemsep=\skip89
+\bibnamesep=\skip90
+\bibinitsep=\skip91
+\bibparsep=\skip92
+\bibhang=\skip93
 \blx@bcfin=\read6
 \blx@bcfout=\write4
 \blx@langwohyphens=\language92
@@ -1103,7 +1105,7 @@ File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
 Package biblatex Info: Trying to load biblatex default data model...
 Package biblatex Info: ... file 'blx-dm.def' found.
  (c:/texlive/2026/texmf-dist/tex/latex/biblatex/blx-dm.def
-File: blx-dm.def 2026/09/24 v3.22a biblatex datamodel (PK/MW)
+File: blx-dm.def 2026/11/29 v3.23 biblatex datamodel (PK/MW)
 )
 Package biblatex Info: Trying to load biblatex style data model...
 Package biblatex Info: ... file 'verbose.dbx' not found.
@@ -1177,29 +1179,29 @@ Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
 \c@savedoriglanguage=\count523
 \c@pageref=\count524
 \c@savedpageref=\count525
-\shorthandwidth=\skip93
-\shortjournalwidth=\skip94
-\shortserieswidth=\skip95
-\shorttitlewidth=\skip96
-\shortauthorwidth=\skip97
-\shorteditorwidth=\skip98
-\locallabelnumberwidth=\skip99
-\locallabelalphawidth=\skip100
-\localshorthandwidth=\skip101
-\localshortjournalwidth=\skip102
-\localshortserieswidth=\skip103
-\localshorttitlewidth=\skip104
-\localshortauthorwidth=\skip105
-\localshorteditorwidth=\skip106
+\shorthandwidth=\skip94
+\shortjournalwidth=\skip95
+\shortserieswidth=\skip96
+\shorttitlewidth=\skip97
+\shortauthorwidth=\skip98
+\shorteditorwidth=\skip99
+\locallabelnumberwidth=\skip100
+\locallabelalphawidth=\skip101
+\localshorthandwidth=\skip102
+\localshortjournalwidth=\skip103
+\localshortserieswidth=\skip104
+\localshorttitlewidth=\skip105
+\localshortauthorwidth=\skip106
+\localshorteditorwidth=\skip107
 Package biblatex Info: Trying to load compatibility code...
 Package biblatex Info: ... file 'blx-compat.def' found.
  (c:/texlive/2026/texmf-dist/tex/latex/biblatex/blx-compat.def
-File: blx-compat.def 2026/09/24 v3.22a biblatex compatibility (PK/MW)
+File: blx-compat.def 2026/11/29 v3.23 biblatex compatibility (PK/MW)
 )
 Package biblatex Info: Trying to load generic definitions...
 Package biblatex Info: ... file 'biblatex.def' found.
  (c:/texlive/2026/texmf-dist/tex/latex/biblatex/biblatex.def
-File: biblatex.def 2026/09/24 v3.22a biblatex compatibility (PK/MW)
+File: biblatex.def 2026/11/29 v3.23 biblatex compatibility (PK/MW)
 \c@textcitecount=\count526
 \c@textcitetotal=\count527
 \c@textcitemaxnames=\count528
@@ -1217,22 +1219,22 @@ File: biblatex.def 2026/09/24 v3.22a biblatex compatibility (PK/MW)
 Package biblatex Info: Trying to load bibliography style 'verbose'...
 Package biblatex Info: ... file 'verbose.bbx' found.
  (c:/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/verbose.bbx
-File: verbose.bbx 2026/09/24 v3.22a biblatex bibliography style (PK/MW)
+File: verbose.bbx 2026/11/29 v3.23 biblatex bibliography style (PK/MW)
 Package biblatex Info: Trying to load bibliography style 'authortitle'...
 Package biblatex Info: ... file 'authortitle.bbx' found.
  (c:/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/authortitle.bbx
-File: authortitle.bbx 2026/09/24 v3.22a biblatex bibliography style (PK/MW)
+File: authortitle.bbx 2026/11/29 v3.23 biblatex bibliography style (PK/MW)
 Package biblatex Info: Trying to load bibliography style 'standard'...
 Package biblatex Info: ... file 'standard.bbx' found.
  (c:/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/standard.bbx
-File: standard.bbx 2026/09/24 v3.22a biblatex bibliography style (PK/MW)
+File: standard.bbx 2026/11/29 v3.23 biblatex bibliography style (PK/MW)
 \c@bbx:relatedcount=\count535
 \c@bbx:relatedtotal=\count536
 )))
 Package biblatex Info: Trying to load citation style 'verbose'...
 Package biblatex Info: ... file 'verbose.cbx' found.
  (c:/texlive/2026/texmf-dist/tex/latex/biblatex/cbx/verbose.cbx
-File: verbose.cbx 2026/09/24 v3.22a biblatex citation style (PK/MW)
+File: verbose.cbx 2026/11/29 v3.23 biblatex citation style (PK/MW)
 Package biblatex Info: Redefining '\cite'.
 Package biblatex Info: Redefining '\parencite'.
 Package biblatex Info: Redefining '\footcite'.
@@ -1249,11 +1251,11 @@ File: biblatex.cfg
 Package biblatex Info: Input encoding 'utf8' detected.
 Package biblatex Info: Document encoding is UTF8 ....
 Package biblatex Info: ... and expl3
-(biblatex)             2026-09-09 L3 programming layer (loader) 
+(biblatex)             2026-12-02 L3 programming layer (loader) 
 (biblatex)             is new enough (at least 2020/04/06),
 (biblatex)             setting 'casechanger=expl3'.
  (c:/texlive/2026/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty
-Package: blx-case-expl3 2026/09/24 v3.22a expl3 case changing code for biblatex
+Package: blx-case-expl3 2026/11/29 v3.23 expl3 case changing code for biblatex
 ))
 \c@definition=\count537
 \c@law=\count538
@@ -1267,7 +1269,14 @@ File: t1ntxtlf.fd 2021/05/24 v1.1 font definition file for T1/ntx/tlf
 )
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
 (Font)              scaled to size 10.0pt on input line 251.
- (./main.aux (./kapitler/01_indledning.aux) (./kapitler/03_teori.aux) (./kapitler/04_metode_1.aux) (./kapitler/05_metode_2.aux) (./kapitler/06_analogier.aux) (./kapitler/07_konklusion.aux) (./bilag/bilagA.aux))
+ (./main.aux (./kapitler/01_indledning.aux) (./kapitler/03_teori.aux
+
+LaTeX Warning: Label `fig:dampingfigur' multiply defined.
+
+
+LaTeX Warning: Label `fig:dampingfigur@cref' multiply defined.
+
+) (./kapitler/04_metode_1.aux) (./kapitler/05_metode_2.aux) (./kapitler/06_analogier.aux) (./kapitler/07_konklusion.aux) (./bilag/bilagA.aux))
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/ntxmi/m/it on input line 251.
@@ -1410,7 +1419,7 @@ Package hyperref Info: Link coloring ON on input line 251.
 Package biblatex Info: Trying to load language 'english'...
 Package biblatex Info: ... file 'english.lbx' found.
  (c:/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/english.lbx
-File: english.lbx 2026/09/24 v3.22a biblatex localization (PK/MW)
+File: english.lbx 2026/11/29 v3.23 biblatex localization (PK/MW)
 )
 Package biblatex Info: Input encoding 'utf8' detected.
 Package biblatex Info: Automatic encoding selection.
@@ -1551,56 +1560,56 @@ Chapter 1.
 LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
 (Font)              scaled to size 12.0pt on input line 1.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 7.3pt on input line 5.
+(Font)              scaled to size 7.3pt on input line 9.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 6.0pt on input line 5.
+(Font)              scaled to size 6.0pt on input line 9.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 6.0pt on input line 5.
+(Font)              scaled to size 6.0pt on input line 9.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 6.0pt on input line 5.
+(Font)              scaled to size 6.0pt on input line 9.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 6.0pt on input line 5.
+(Font)              scaled to size 6.0pt on input line 9.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 6.0pt on input line 5.
+(Font)              scaled to size 6.0pt on input line 9.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 6.0pt on input line 5.
+(Font)              scaled to size 6.0pt on input line 9.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 6.0pt on input line 5.
+(Font)              scaled to size 6.0pt on input line 9.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 6.0pt on input line 5.
+(Font)              scaled to size 6.0pt on input line 9.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 6.0pt on input line 5.
+(Font)              scaled to size 6.0pt on input line 9.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/sc' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 Package microtype Info: Character `029' is missing
 (microtype)             in font `T1/ntxtlf/m/sc/8'.
 (microtype)             Ignoring protrusion settings for this character.
-LaTeX Font Info:    Trying to load font information for T1+ntxtt on input line 5.
+LaTeX Font Info:    Trying to load font information for T1+ntxtt on input line 9.
 (c:/texlive/2026/texmf-dist/tex/latex/newtx/t1ntxtt.fd
 File: t1ntxtt.fd 2012/04/20 v3.1
 )
 LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
-(Font)              scaled to size 8.0pt on input line 5.
+(Font)              scaled to size 8.0pt on input line 9.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `ntxtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
@@ -1614,65 +1623,74 @@ Package microtype Info: Loading generic protrusion settings for font family
 
  (./kapitler/03_teori.tex
 Chapter 2.
-LaTeX Font Info:    Trying to load font information for TS1+ntxtlf on input line 15.
+LaTeX Font Info:    Trying to load font information for TS1+ntxtlf on input line 20.
 (c:/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
 File: ts1ntxtlf.fd 2015/01/18 v1.0 fd file for TS1/ntxtlf
 )
 LaTeX Font Info:    Font shape `TS1/ntxtlf/m/n' will be
-(Font)              scaled to size 10.0pt on input line 15.
+(Font)              scaled to size 10.0pt on input line 20.
 <Figurer/damping-ratio.png, id=291, 722.7pt x 462.72874pt>
 File: Figurer/damping-ratio.png Graphic file (type png)
 <use Figurer/damping-ratio.png>
-Package pdftex.def Info: Figurer/damping-ratio.png  used on input line 22.
+Package pdftex.def Info: Figurer/damping-ratio.png  used on input line 27.
 (pdftex.def)             Requested size: 298.75264pt x 191.28748pt.
 LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 9.0pt on input line 23.
+(Font)              scaled to size 9.0pt on input line 29.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 9.0pt on input line 23.
+(Font)              scaled to size 9.0pt on input line 29.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 6.6pt on input line 23.
+(Font)              scaled to size 6.6pt on input line 29.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 9.0pt on input line 23.
+(Font)              scaled to size 9.0pt on input line 29.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 6.6pt on input line 23.
+(Font)              scaled to size 6.6pt on input line 29.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 9.0pt on input line 23.
+(Font)              scaled to size 9.0pt on input line 29.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 6.6pt on input line 23.
+(Font)              scaled to size 6.6pt on input line 29.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 9.0pt on input line 23.
+(Font)              scaled to size 9.0pt on input line 29.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 6.6pt on input line 23.
+(Font)              scaled to size 6.6pt on input line 29.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 9.0pt on input line 23.
+(Font)              scaled to size 9.0pt on input line 29.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 6.6pt on input line 23.
+(Font)              scaled to size 6.6pt on input line 29.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 9.0pt on input line 23.
+(Font)              scaled to size 9.0pt on input line 29.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 6.6pt on input line 23.
+(Font)              scaled to size 6.6pt on input line 29.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 9.0pt on input line 23.
+(Font)              scaled to size 9.0pt on input line 29.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 6.6pt on input line 23.
+(Font)              scaled to size 6.6pt on input line 29.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 9.0pt on input line 23.
+(Font)              scaled to size 9.0pt on input line 29.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 6.6pt on input line 23.
+(Font)              scaled to size 6.6pt on input line 29.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 6.6pt on input line 23.
+(Font)              scaled to size 6.6pt on input line 29.
  [2
 
 
 
 
 {c:/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc} <./Figurer/damping-ratio.png (PNG copy)>] [3] [4] [5]
-<Figurer/screenshot002.png, id=329, 345.54094pt x 172.39406pt>
+<Figurer/screenshot002.png, id=330, 345.54094pt x 172.39406pt>
 File: Figurer/screenshot002.png Graphic file (type png)
 <use Figurer/screenshot002.png>
-Package pdftex.def Info: Figurer/screenshot002.png  used on input line 268.
+Package pdftex.def Info: Figurer/screenshot002.png  used on input line 294.
 (pdftex.def)             Requested size: 298.75264pt x 149.05304pt.
- [6 <./Figurer/screenshot002.png>] [7] [8] [9]) [10]
+ [6 <./Figurer/screenshot002.png>] [7]
+<Figurer/Dampingfigur.png, id=390, 445.665pt x 325.215pt>
+File: Figurer/Dampingfigur.png Graphic file (type png)
+<use Figurer/Dampingfigur.png>
+Package pdftex.def Info: Figurer/Dampingfigur.png  used on input line 390.
+(pdftex.def)             Requested size: 298.75264pt x 218.01201pt.
+ [8 <./Figurer/Dampingfigur.png>]
+Overfull \vbox (2.05263pt too high) has occurred while \output is active []
+
+ [9]) [10]
 \openout2 = `kapitler/04_metode_1.aux'.
 
  (./kapitler/04_metode_1.tex
@@ -1693,91 +1711,91 @@ Chapter 4.
 
 
 ]
-<Figurer/rlc-measurement-setup-overview.jpeg, id=410, 971.3088pt x 728.4816pt>
+<Figurer/rlc-measurement-setup-overview.jpeg, id=444, 971.3088pt x 728.4816pt>
 File: Figurer/rlc-measurement-setup-overview.jpeg Graphic file (type jpg)
 <use Figurer/rlc-measurement-setup-overview.jpeg>
-Package pdftex.def Info: Figurer/rlc-measurement-setup-overview.jpeg  used on input line 34.
-(pdftex.def)             Requested size: 324.35907pt x 243.26753pt.
-<Figurer/rlc-board-overview.jpeg, id=411, 971.3088pt x 728.4816pt>
+Package pdftex.def Info: Figurer/rlc-measurement-setup-overview.jpeg  used on input line 53.
+(pdftex.def)             Requested size: 136.57635pt x 102.43135pt.
+<Figurer/rlc-board-overview.jpeg, id=445, 971.3088pt x 728.4816pt>
 File: Figurer/rlc-board-overview.jpeg Graphic file (type jpg)
 <use Figurer/rlc-board-overview.jpeg>
-Package pdftex.def Info: Figurer/rlc-board-overview.jpeg  used on input line 40.
-(pdftex.def)             Requested size: 324.35907pt x 243.26753pt.
-<Figurer/rlc-board-connections.jpeg, id=412, 971.3088pt x 728.4816pt>
+Package pdftex.def Info: Figurer/rlc-board-overview.jpeg  used on input line 59.
+(pdftex.def)             Requested size: 136.57635pt x 102.43135pt.
+<Figurer/rlc-board-connections.jpeg, id=446, 971.3088pt x 728.4816pt>
 File: Figurer/rlc-board-connections.jpeg Graphic file (type jpg)
 <use Figurer/rlc-board-connections.jpeg>
-Package pdftex.def Info: Figurer/rlc-board-connections.jpeg  used on input line 46.
-(pdftex.def)             Requested size: 298.75264pt x 224.05956pt.
- [13 <./Figurer/rlc-measurement-setup-overview.jpeg> <./Figurer/rlc-board-overview.jpeg>] [14 <./Figurer/rlc-board-connections.jpeg>]
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf, id=424, 724.7075pt x 460.72125pt>
+Package pdftex.def Info: Figurer/rlc-board-connections.jpeg  used on input line 65.
+(pdftex.def)             Requested size: 136.57635pt x 102.43135pt.
+ [13 <./Figurer/rlc-measurement-setup-overview.jpeg> <./Figurer/rlc-board-overview.jpeg> <./Figurer/rlc-board-connections.jpeg>]
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf, id=453, 724.7075pt x 460.72125pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf  used on input line 147.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf  used on input line 169.
 (pdftex.def)             Requested size: 392.64725pt x 249.62234pt.
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf, id=425, 724.7075pt x 460.72125pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf, id=454, 724.7075pt x 460.72125pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf  used on input line 152.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf  used on input line 174.
 (pdftex.def)             Requested size: 392.64725pt x 249.62234pt.
- [15 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf>]
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf, id=482, 724.7075pt x 523.9575pt>
+ [14 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf>]
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf, id=510, 724.7075pt x 523.9575pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf  used on input line 185.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf  used on input line 211.
 (pdftex.def)             Requested size: 392.64725pt x 283.88423pt.
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf, id=483, 724.7075pt x 551.05875pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf, id=511, 724.7075pt x 551.05875pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf  used on input line 190.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf  used on input line 216.
 (pdftex.def)             Requested size: 392.64725pt x 298.56789pt.
- [16 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf>] [17 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf> <../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf>]
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf, id=649, 724.7075pt x 523.9575pt>
+ [15 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf>] [16 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf> <../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf>]
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf, id=677, 724.7075pt x 523.9575pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf  used on input line 221.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf  used on input line 247.
 (pdftex.def)             Requested size: 392.64725pt x 283.88423pt.
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf, id=650, 724.7075pt x 523.9575pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf, id=678, 724.7075pt x 523.9575pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf  used on input line 226.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf  used on input line 252.
 (pdftex.def)             Requested size: 392.64725pt x 283.88423pt.
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf, id=651, 724.7075pt x 523.9575pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf, id=679, 724.7075pt x 523.9575pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf  used on input line 231.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf  used on input line 257.
 (pdftex.def)             Requested size: 392.64725pt x 283.88423pt.
- [18 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf>] [19 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf> <../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf>]
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf, id=788, 446.66875pt x 311.1625pt>
+ [17 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf>] [18 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf> <../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf>]
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf, id=816, 446.66875pt x 311.1625pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf  used on input line 271.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf  used on input line 298.
 (pdftex.def)             Requested size: 384.1096pt x 267.58504pt.
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf, id=789, 623.32875pt x 445.665pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf, id=817, 623.32875pt x 445.665pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf  used on input line 276.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf  used on input line 303.
 (pdftex.def)             Requested size: 384.1096pt x 274.62978pt.
-<../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf, id=790, 454.69875pt x 311.1625pt>
+<../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf, id=818, 454.69875pt x 311.1625pt>
 File: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf  used on input line 302.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf  used on input line 331.
 (pdftex.def)             Requested size: 384.1096pt x 262.86082pt.
- [20 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf>] [21 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf>]) [22 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf>]
+) [19 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf>] [20 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf>] [21 <../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf>]
 \openout2 = `kapitler/06_analogier.aux'.
 
  (./kapitler/06_analogier.tex
 Chapter 5.
-[23
+[22
 
 
 
 
-] [24] [25] [26]) [27]
+] [23] [24] [25]) [26]
 \openout2 = `kapitler/07_konklusion.aux'.
 
  (./kapitler/07_konklusion.tex
 Chapter 6.
-) [28
+) [27
 
 
 
@@ -1792,27 +1810,27 @@ Package microtype Info: Character `029' is missing
 (microtype)             Ignoring protrusion settings for this character.
 LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
 (Font)              scaled to size 10.0pt on input line 309.
- [29
+ [28
 
 
 
 
 ] (./main.lof
-pdfTeX warning (ext4): destination with the same identifier (name{cite.0:f:1:storr_series_rlc}) has been already used, duplicate ignored
+pdfTeX warning (ext4): destination with the same identifier (name{cite.0:f:1:physicsbootcamp_damping_resistance}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.5 ...e {storr_series_rlc}}}{6}{figure.caption.4}
+l.6 ..._damping_resistance}}}{8}{figure.caption.4}
                                                   %)
 \tf@lof=\write7
 \openout7 = `main.lof'.
 
- [30
+ [29
 
 ] (./main.lot)
 \tf@lot=\write8
 \openout8 = `main.lot'.
 
- [31
+ [30
 
 
 ]
@@ -1820,18 +1838,88 @@ l.5 ...e {storr_series_rlc}}}{6}{figure.caption.4}
 
  (./bilag/bilagA.tex
 Appendix A.
-[32
+[31
 
 
 
-] [33]
+] [32]
 Appendix B.
-[34
+[33
 
 ]
-<../Gruppekontrakt underskrifter.png, id=987, 614.295pt x 855.195pt>
+<../Gruppekontrakt underskrifter.png, id=1014, 614.295pt x 855.195pt>
 File: ../Gruppekontrakt underskrifter.png Graphic file (type png)
 <use ../Gruppekontrakt underskrifter.png>
 Package pdftex.def Info: ../Gruppekontrakt underskrifter.png  used on input line 120.
 (pdftex.def)             Requested size: 184.06496pt x 256.2473pt.
- [35 <../Gruppeko
+ [34 <../Gruppekontrakt underskrifter.png>]
+Appendix C.
+[35
+
+
+]
+Appendix D.
+[36
+
+
+] [37
+
+]
+Appendix E.
+(c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 192.
+LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
+(Font)              scaled to size 7.0pt on input line 192.
+ (./bilag/scripts/ProjektFrieSvingninger.m
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 7.0pt on input line 2.
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 5.0pt on input line 2.
+LaTeX Font Info:    Trying to load font information for T1+txtt on input line 2.
+ (c:/texlive/2026/texmf-dist/tex/latex/txfonts/t1txtt.fd
+File: t1txtt.fd 2000/12/15 v3.1
+)
+LaTeX Font Info:    Font shape `T1/ntxtt/b/n' in size <7> not available
+(Font)              Font shape `T1/txtt/bx/n' tried instead on input line 2.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `txtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Font Info:    Font shape `T1/ntxtt/m/it' in size <7> not available
+(Font)              Font shape `T1/txtt/m/sl' tried instead on input line 6.
+ [38
+
+
+] [39] [40] [41]) (./bilag/scripts/Matlabscript.m [42] [43] [44] [45] [46] [47] [48] [49] [50]) (./bilag/scripts/Plot_RCL_Forced_Response.m [51] [52] [53]) (./bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m [54] [55]) (./bilag/scripts/Plot_RCL_Transient_Theory.m [56] [57] [58]) (./bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m [59] [60] [61]) (./bilag/scripts/Plot_all_RCL_CSV.m [62] [63] [64]) (./bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m [65] [66]) (./bilag/scripts/Plot_critical_damping_136_8Ohm.m [67] [68])) [69] (./main.aux (./kapitler/01_indledning.aux) (./kapitler/03_teori.aux) (./kapitler/04_metode_1.aux) (./kapitler/05_metode_2.aux) (./kapitler/06_analogier.aux) (./kapitler/07_konklusion.aux) (./bilag/bilagA.aux))
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2020/03/25>
+ ***********
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 641B08051DBDE0A872D4B6D373F80ACC;6495.
+Package logreq Info: Writing requests to 'main.run.xml'.
+\openout1 = `main.run.xml'.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 65523 strings out of 466879
+ 1471185 string characters out of 5405524
+ 3208865 words of memory out of 5000000
+ 91642 multiletter control sequences out of 15000+600000
+ 747158 words of font info for 270 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 107i,13n,131p,1125b,4924s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xbtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txexs.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txsys.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
+Output written on main.pdf (72 pages, 12105407 bytes).
+PDF statistics:
+ 3795 PDF objects out of 4296 (max. 8388607)
+ 3475 compressed objects within 35 object streams
+ 2284 named destinations out of 2487 (max. 500000)
+ 53831 words of extra memory for PDF output out of 61914 (max. 10000000)
+

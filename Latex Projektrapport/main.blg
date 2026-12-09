@@ -1,15 +1,15 @@
-[0] Config.pm:329> INFO - This is Biber 2.22
-[0] Config.pm:332> INFO - Logfile is 'main.blg'
-[171] biber-MSWIN64:342> INFO - === 
-[224] Biber.pm:421> INFO - Reading 'main.bcf'
-[376] Biber.pm:1002> INFO - Found 10 citekeys in bib section 0
-[393] Biber.pm:4487> INFO - Processing section 0
-[407] Biber.pm:4680> INFO - Looking for bibtex file 'references.bib' for section 0
-[475] bibtex.pm:1713> INFO - LaTeX decoding ...
-[490] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
-[588] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[588] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[589] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
-[589] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[607] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
-[613] bbl.pm:779> INFO - Output to main.bbl
+[0] Config.pm:344> INFO - This is Biber 2.24
+[1] Config.pm:347> INFO - Logfile is 'main.blg'
+[321] biber-MSWIN64:357> INFO - === 
+[508] Biber.pm:434> INFO - Reading 'main.bcf'
+[1123] Biber.pm:1017> INFO - Found 10 citekeys in bib section 0
+[1195] Biber.pm:4507> INFO - Processing section 0
+[1247] Biber.pm:4700> INFO - Looking for bibtex file 'references.bib' for section 0
+[1401] bibtex.pm:1752> INFO - LaTeX decoding ...
+[1460] bibtex.pm:1558> INFO - Found BibTeX data source 'references.bib'
+[1737] UCollate.pm:95> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1738] UCollate.pm:95> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1738] Biber.pm:4336> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
+[1738] Biber.pm:4342> INFO - No sort tailoring available for locale 'en-US'
+[1784] bbl.pm:707> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[1798] bbl.pm:810> INFO - Output to main.bbl
