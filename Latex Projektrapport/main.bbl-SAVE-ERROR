@@ -42,6 +42,36 @@
       \field{note}{Chapter 4}
       \field{title}{Transient Analysis}
     \endentry
+    \entry{encyclopedia_harmonic_response}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=3dff4da21ee15ca01d854eadaa885330}{%
+           family={{Encyclopedia.pub}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{3dff4da21ee15ca01d854eadaa885330}
+      \strng{fullhash}{3dff4da21ee15ca01d854eadaa885330}
+      \strng{fullhashraw}{3dff4da21ee15ca01d854eadaa885330}
+      \strng{bibnamehash}{3dff4da21ee15ca01d854eadaa885330}
+      \strng{authorbibnamehash}{3dff4da21ee15ca01d854eadaa885330}
+      \strng{authornamehash}{3dff4da21ee15ca01d854eadaa885330}
+      \strng{authorfullhash}{3dff4da21ee15ca01d854eadaa885330}
+      \strng{authorfullhashraw}{3dff4da21ee15ca01d854eadaa885330}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Step response of a damped harmonic oscillator for various damping ratios}
+      \field{urlday}{9}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://encyclopedia.pub/media/common/202210/mceclip0-63467f7db5b20.png
+      \endverb
+      \verb{url}
+      \verb https://encyclopedia.pub/media/common/202210/mceclip0-63467f7db5b20.png
+      \endverb
+    \endentry
     \entry{halliday_damped_rlc}{inbook}{}{}
       \name{author}{3}{}{%
         {{hash=9d9a6552821ea504ab1a5c767dddff92}{%
@@ -145,6 +175,36 @@
       \verb https://www.electronics-tutorials.ws/accircuits/series-circuit.html
       \endverb
     \endentry
+    \entry{britannica_simple_harmonic_motion}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=e32d4b56f672cd6736099a214e4fd3aa}{%
+           family={{The Editors of Encyclopaedia Britannica}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{fullhash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{fullhashraw}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{bibnamehash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{authorbibnamehash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{authornamehash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{authorfullhash}{e32d4b56f672cd6736099a214e4fd3aa}
+      \strng{authorfullhashraw}{e32d4b56f672cd6736099a214e4fd3aa}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Simple harmonic motion}
+      \field{urlday}{9}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.britannica.com/science/simple-harmonic-motion
+      \endverb
+      \verb{url}
+      \verb https://www.britannica.com/science/simple-harmonic-motion
+      \endverb
+    \endentry
     \entry{trench_rlc_circuit}{online}{}{}
       \name{author}{1}{}{%
         {{hash=e71cf10a0b8c09a3d5fe19390cdf6a31}{%
@@ -195,13 +255,46 @@
       \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
       \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
       \strng{authorfullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{1}
       \field{sortinit}{W}
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{howpublished}{\url{https://en.wikipedia.org/wiki/Harmonic_oscillator}}
-      \field{note}{Accessed: 13 November 2026}
-      \field{title}{Harmonic Oscillator}
+      \field{title}{Harmonic oscillator}
+      \field{urlday}{9}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Harmonic_oscillator
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Harmonic_oscillator
+      \endverb
+    \endentry
+    \entry{wikipedia_resonance}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhashraw}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{2}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://en.wikipedia.org/wiki/Resonance}}
+      \field{note}{Accessed: 8 December 2026}
+      \field{title}{Resonance}
       \field{year}{2026}
     \endentry
     \entry{teacher_lecture}{misc}{}{}

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.5)  9 DEC 2026 10:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.5)  9 DEC 2026 11:00
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1620,60 +1620,59 @@ File: ts1ntxtlf.fd 2015/01/18 v1.0 fd file for TS1/ntxtlf
 )
 LaTeX Font Info:    Font shape `TS1/ntxtlf/m/n' will be
 (Font)              scaled to size 10.0pt on input line 15.
+<Figurer/damping-ratio.png, id=291, 722.7pt x 462.72874pt>
+File: Figurer/damping-ratio.png Graphic file (type png)
+<use Figurer/damping-ratio.png>
+Package pdftex.def Info: Figurer/damping-ratio.png  used on input line 22.
+(pdftex.def)             Requested size: 298.75264pt x 191.28748pt.
 LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 9.0pt on input line 45.
+(Font)              scaled to size 9.0pt on input line 23.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 9.0pt on input line 45.
+(Font)              scaled to size 9.0pt on input line 23.
 LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 6.6pt on input line 45.
+(Font)              scaled to size 6.6pt on input line 23.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 9.0pt on input line 45.
+(Font)              scaled to size 9.0pt on input line 23.
 LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 6.6pt on input line 45.
+(Font)              scaled to size 6.6pt on input line 23.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 9.0pt on input line 45.
+(Font)              scaled to size 9.0pt on input line 23.
 LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 6.6pt on input line 45.
+(Font)              scaled to size 6.6pt on input line 23.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 9.0pt on input line 45.
+(Font)              scaled to size 9.0pt on input line 23.
 LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 6.6pt on input line 45.
+(Font)              scaled to size 6.6pt on input line 23.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 9.0pt on input line 45.
+(Font)              scaled to size 9.0pt on input line 23.
 LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 6.6pt on input line 45.
+(Font)              scaled to size 6.6pt on input line 23.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 9.0pt on input line 45.
+(Font)              scaled to size 9.0pt on input line 23.
 LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 6.6pt on input line 45.
+(Font)              scaled to size 6.6pt on input line 23.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 9.0pt on input line 45.
+(Font)              scaled to size 9.0pt on input line 23.
 LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 6.6pt on input line 45.
+(Font)              scaled to size 6.6pt on input line 23.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 9.0pt on input line 45.
+(Font)              scaled to size 9.0pt on input line 23.
 LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 6.6pt on input line 45.
+(Font)              scaled to size 6.6pt on input line 23.
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 6.6pt on input line 23.
  [2
 
 
 
 
-{c:/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc}] [3] [4] [5]
-<Figurer/screenshot002.png, id=326, 345.54094pt x 172.39406pt>
+{c:/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc} <./Figurer/damping-ratio.png (PNG copy)>] [3] [4] [5]
+<Figurer/screenshot002.png, id=329, 345.54094pt x 172.39406pt>
 File: Figurer/screenshot002.png Graphic file (type png)
 <use Figurer/screenshot002.png>
-Package pdftex.def Info: Figurer/screenshot002.png  used on input line 261.
+Package pdftex.def Info: Figurer/screenshot002.png  used on input line 268.
 (pdftex.def)             Requested size: 298.75264pt x 149.05304pt.
- [6 <./Figurer/screenshot002.png>] [7]
-<Figurer/Dampingfigur.png, id=358, 445.665pt x 325.215pt>
-File: Figurer/Dampingfigur.png Graphic file (type png)
-<use Figurer/Dampingfigur.png>
-Package pdftex.def Info: Figurer/Dampingfigur.png  used on input line 348.
-(pdftex.def)             Requested size: 298.75264pt x 218.01201pt.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 6.6pt on input line 349.
- [8 <./Figurer/Dampingfigur.png>] [9]) [10]
+ [6 <./Figurer/screenshot002.png>] [7] [8] [9]) [10]
 \openout2 = `kapitler/04_metode_1.aux'.
 
  (./kapitler/04_metode_1.tex
@@ -1799,10 +1798,10 @@ LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
 
 
 ] (./main.lof
-pdfTeX warning (ext4): destination with the same identifier (name{cite.0:f:1:physicsbootcamp_damping_resistance}) has been already used, duplicate ignored
+pdfTeX warning (ext4): destination with the same identifier (name{cite.0:f:1:storr_series_rlc}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.5 ..._damping_resistance}}}{8}{figure.caption.4}
+l.5 ...e {storr_series_rlc}}}{6}{figure.caption.4}
                                                   %)
 \tf@lof=\write7
 \openout7 = `main.lof'.
@@ -1830,75 +1829,9 @@ Appendix B.
 [34
 
 ]
-<../Gruppekontrakt underskrifter.png, id=982, 614.295pt x 855.195pt>
+<../Gruppekontrakt underskrifter.png, id=987, 614.295pt x 855.195pt>
 File: ../Gruppekontrakt underskrifter.png Graphic file (type png)
 <use ../Gruppekontrakt underskrifter.png>
 Package pdftex.def Info: ../Gruppekontrakt underskrifter.png  used on input line 120.
 (pdftex.def)             Requested size: 184.06496pt x 256.2473pt.
- [35 <../Gruppekontrakt underskrifter.png>]
-Appendix C.
-[36
-
-
-]
-Appendix D.
-[37
-
-
-] [38
-
-]
-Appendix E.
-(c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
-File: lstlang1.sty 2025/11/14 1.11b listings language file
-)
-Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 192.
-LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
-(Font)              scaled to size 7.0pt on input line 192.
- (./bilag/scripts/ProjektFrieSvingninger.m
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 7.0pt on input line 2.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 5.0pt on input line 2.
-LaTeX Font Info:    Trying to load font information for T1+txtt on input line 2.
- (c:/texlive/2026/texmf-dist/tex/latex/txfonts/t1txtt.fd
-File: t1txtt.fd 2000/12/15 v3.1
-)
-LaTeX Font Info:    Font shape `T1/ntxtt/b/n' in size <7> not available
-(Font)              Font shape `T1/txtt/bx/n' tried instead on input line 2.
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `txtt' (encoding: T1).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
-LaTeX Font Info:    Font shape `T1/ntxtt/m/it' in size <7> not available
-(Font)              Font shape `T1/txtt/m/sl' tried instead on input line 6.
- [39
-
-
-] [40] [41] [42]) (./bilag/scripts/Matlabscript.m [43] [44] [45] [46] [47] [48] [49] [50] [51]) (./bilag/scripts/Plot_RCL_Forced_Response.m [52] [53] [54]) (./bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m [55] [56]) (./bilag/scripts/Plot_RCL_Transient_Theory.m [57] [58] [59]) (./bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m [60] [61] [62]) (./bilag/scripts/Plot_all_RCL_CSV.m [63] [64] [65]) (./bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m [66] [67]) (./bilag/scripts/Plot_critical_damping_136_8Ohm.m [68] [69])) [70] (./main.aux (./kapitler/01_indledning.aux) (./kapitler/03_teori.aux) (./kapitler/04_metode_1.aux) (./kapitler/05_metode_2.aux) (./kapitler/06_analogier.aux) (./kapitler/07_konklusion.aux) (./bilag/bilagA.aux))
- ***********
-LaTeX2e <2026-06-01>
-L3 programming layer <2020/03/25>
- ***********
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 7779F9C8CD236A9929B3A5E987B6CB70;6564.
-Package logreq Info: Writing requests to 'main.run.xml'.
-\openout1 = `main.run.xml'.
-
- ) 
-Here is how much of TeX's memory you used:
- 65306 strings out of 467050
- 1464987 string characters out of 5410550
- 3199080 words of memory out of 5000000
- 91269 multiletter control sequences out of 15000+600000
- 746657 words of font info for 265 fonts, out of 8000000 for 9000
- 1141 hyphenation exceptions out of 8191
- 107i,13n,131p,1108b,4922s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xbtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txexs.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txsys.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on main.pdf (73 pages, 12016928 bytes).
-PDF statistics:
- 3765 PDF objects out of 4296 (max. 8388607)
- 3446 compressed objects within 35 object streams
- 2283 named destinations out of 2487 (max. 500000)
- 53826 words of extra memory for PDF output out of 61914 (max. 10000000)
-
+ [35 <../Gruppeko

@@ -17,7 +17,14 @@ When describing the harmonic oscillation the value of damping ratio varies from:
 	\item Overdamped \(\zeta > 1\)
 \end{itemize}
 
-Solving the second order differential equation leads to different solutions depending on the damping of the system and also the forced responce the input function \(f\) drives the equation \eqref{eq:generalsecond} towards.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{Figurer/damping-ratio.png}
+	\caption{Graph over the behavior of the damped harmonic oscillator depending on the damping ratio \footcite{encyclopedia_harmonic_response}}
+    \label{fig:dampingfigur}
+\end{figure}
+
+Solving the second order differential equation leads to different solutions depending on the damping of the system and also the forced response the input function \(f\) drives the equation \eqref{eq:generalsecond} towards.
 
 For the general solution you first determine the homogenous solution given by setting equation \eqref{eq:generalsecond} equal to zero. 
 And determining the roots of the second order polynomial that fulfills \eqref{eq:generalsecond}
@@ -47,7 +54,7 @@ And determining the roots of the second order polynomial that fulfills \eqref{eq
 
 \subsection{Particular solution}
 
-When having a system under transient forced response oscillation, the system driven by the recovering of the harmonic wave from the second order differential equation, don't damped down to zero but gets carried by the driving factor for the oscillation controlling what equilibrium the damping effect try to reach. The oscillation of the system will therefor always to transiently to get back to equlibrium following the force of the driving factor of the system. This creates spikes and decays in the oscillation depending on the frequency and phase of the forced responce. 
+When having a system under transient forced response oscillation, the system driven by the recovering of the harmonic wave from the second order differential equation, don't damped down to zero but gets carried by the driving factor for the oscillation controlling what equilibrium the damping effect try to reach. The oscillation of the system will therefor always try transiently to get back to equilibrium following the force of the driving factor of the system. This creates spikes and decays in the oscillation depending on the frequency and phase of the forced response. 
 For a sinusoidal homogenous wave as the driving factor we can describe our new second order differential equation:
 
 \begin{equation}
@@ -58,7 +65,7 @@ where the particular part of the second order differential equation can be expre
 \begin{equation}
     f(t)=f_0 e^{i(\omega t)}
 \end{equation}
-When rearranging terms and making a substition we get that the particular solution to the second order differential equation can be expressed as:
+When rearranging terms and making a substitution we get that the particular solution to the second order differential equation can be expressed as:
 
 \begin{equation}
     Z_0 = \frac{f_0}{\omega_0^2-\omega^2 + 2i\zeta\omega_0\omega}
@@ -66,7 +73,7 @@ When rearranging terms and making a substition we get that the particular soluti
     Here \(Z_0\) are equal to \(|Z_0| e^{i\varphi}\) where \(\varphi\) are the phase shift of the driven oscillation and the term \(|Z_0\) can be characterized as the amplitude of the oscillating wave. 
 
 
-    we can find \(\varphi\) by taking the argument: \(\varphi=\arg(Z_0)\):
+    We can find \(\varphi\) by taking the argument: \(\varphi=\arg(Z_0)\):
 
     \begin{equation}
         \varphi = \tan^{-1}\left(\frac{2\omega \omega_0 \zeta}{\omega^2 - \omega^2}\right)
@@ -75,7 +82,7 @@ When rearranging terms and making a substition we get that the particular soluti
 
  Since the solution are a complex number taking: \(Re(Z)\) gives us the value for x.
 
- when measuring the forced responce for an oscillating system one important frequency usualy stand out namely the resonance frequency\footcite{wikipedia_resonance}, the resonance frequency depending on the system can be expressed in different ways. The general formular for resonance frequency are equal to: 
+ When measuring the forced response for an oscillating system, one important frequency usually stand out, namely the resonance frequency\footcite{wikipedia_resonance}, the resonance frequency, depending on the system, can be expressed in different ways. The general formula for resonance frequency is equal to: 
  \begin{equation}
     \omega_r = \omega_0 \sqrt{1-2\zeta^2}
  \end{equation}
@@ -255,11 +262,11 @@ The two springs act on the disc at a radius \(R\), with tensions \(T_1\) and
 
 \section{Electrical harmonic Oscillation in RCL Curcuit}
 
-When speaking about an RCL Circuit we primarily see that this circuit is build up of the three components, as seen in figure: \ref{fig:screenshot002}
-\begin{figure}
+When talking about an RCL Circuit we primarily see that this circuit is build up of the three components, as seen in figure: \ref{fig:screenshot002}
+\begin{figure} [h]
 	\centering
 	\includegraphics[width=0.7\linewidth]{Figurer/screenshot002}
-	\caption{https://www.electronics-tutorials.ws/accircuits/series-circuit.html}
+	\caption{Circuit diagram for a series RCL circuit with variable power source \footcite{storr_series_rlc}}
 	\label{fig:screenshot002}
 \end{figure}
 
@@ -272,7 +279,7 @@ When speaking about an RCL Circuit we primarily see that this circuit is build u
 
 Along the Circuit the voltage drop over each of the three components \footcite{trench_rlc_circuit} can be calculated separately, for the first component the resistor, the given voltage drop over the circuit are given by\footcite{electrical_engineering_transient}:
 \begin{equation}
-	V_r=IR
+	V_R=IR
 \end{equation}
 Where I is the current through the system and R are the respective resistance for the resistor.
 
@@ -283,9 +290,9 @@ For the next component the Inductor the voltage drop can be found by using the g
 \end{equation}
 Where L is the inductance of the coil and \(\frac{di}{dt}\) are the change in current through the system.
 
-For the Last component the capacitor we find that the voltage over this capacitor can be seen as the change in stored electrical charge over the capacitance of the capacitor:
+For the Last component, we find that the voltage over the capacitor can be seen as the change in stored electrical charge over the capacitance of the capacitor:
 \begin{equation}
-	V_c =\frac{Q}{C}
+	V_C =\frac{Q}{C}
 \end{equation}
 
 The given change in charge over the time interval that the capacitor charges are given as:
@@ -299,7 +306,7 @@ If we follow the Kirchhoff Voltage law over the whole closed system we get that 
 	L \frac{di}{dt} + RI +\frac{1}{C}Q =0
 \end{equation}
 
-When having an voltage source delivering the voltage to the system we se that for the Kirchsoffs voltage law the whole closed systems voltage are equal to\footcite{storr_series_rlc}:
+When having a voltage source delivering the voltage to the system, we see that for the Kirchhoff voltage law, the whole closed systems voltage are equal to\footcite{storr_series_rlc}:
 
 \begin{equation}
 	V_s-V_R-V_L-V_C=0
@@ -308,31 +315,30 @@ When having an voltage source delivering the voltage to the system we se that fo
 And when we rearrange terms for the equation we see that we get:
 
 \begin{equation}
-	v_s=	L \frac{di}{dt} + RI+ \frac{1}{C}Q =0
+	V_s=	L \frac{di}{dt} + RI+ \frac{1}{C}Q =0
 \end{equation}
 
-For the whole system we see that we can substitute \(I=\frac{dQ}{dt}\)
-and then we get the equation:
+For the whole system we see that we can substitute \(I=\frac{dQ}{dt}\) and then we get the equation:
 
 \begin{equation}
 	V_s=L \frac{d^2Q}{dt^2} +R \frac{dQ}{dt} + \frac{1}{C} Q
 	\label{eq:andenordens}
 \end{equation}
-Since we are measuring the voltage over the capacitor, we want to calculate the differential equation for voltage, this we do by substituting \(V_c=Q/C\) 
+Since we are measuring the voltage over the capacitor, we want to calculate the differential equation for voltage, this we do by substituting \(V_C=Q/C\) 
 
 
-By this substitution and dividing it by \(LC\), we get:
+By this substitution and dividing by \(LC\), we get:
 \begin{equation}
-	\frac{V_s}{LC} = \frac{d^2 V_c}{dt^2} + \frac{R}{L} \frac{dV_c}{dt}+\frac{V_c}{LC}
+	\frac{V_s}{LC} = \frac{d^2 V_C}{dt^2} + \frac{R}{L} \frac{dV_C}{dt}+\frac{V_C}{LC}
 	\label{eq:rigtigandenordens}
 \end{equation}
  
 
-We now see that we have created a inhomogones second order differental equation. 
-Where we have the general homogenous characterical equation that should be forfilled for this type of equation should be:
+We now see that we have created an inhomogeneous second order differential equation. 
+Where we have the general homogenous characteristic equation that should be fulfilled for this type of equation should be:
 
 \begin{equation}
-	r^2 + \frac{R}{L}r+\frac{1}{LC}=0
+	V_C^2 + \frac{R}{L}V_C+\frac{1}{LC}=0
 	\label{eq:Andengrads}
 \end{equation}
 
@@ -343,15 +349,10 @@ Here we can use the general formula for finding roots for the equation that are 
 \end{equation}
 
 \section{Damped Oscillation}
-\begin{figure}
-	\centering
-	\includegraphics[width=0.7\linewidth]{Figurer/Dampingfigur}
-	\caption{Det skal lige rettes til det er godt nok forvirrende med det om man skal bruge spænding eller ladning alt efter kilde \footcite{physicsbootcamp_damping_resistance}}
-	\label{fig:dampingfigur}
-\end{figure}
 
-When charactericisng the motion of the RCL Curcuit there are typicaly three types of oscillations depending on the damping of the system.
-These are characatories from our root with the different dampings leading to different relacions for the value of \footcite{physicsbootcamp_damping_resistance}
+
+When characterizing the motion of the RCL Circuit there are typically three types of oscillations depending on the damping of the system.
+These are characterized from our root with the different dampings leading to different relations for the value of \footcite{physicsbootcamp_damping_resistance}
 \begin{equation}
 	\alpha = \frac{R}{2L}
 \end{equation}
@@ -363,15 +364,15 @@ and
 \subsection{Underdamped Oscillation}
 
 
-From the roots of the general solution of the second order equation, we firstly can expericence an underdamped motion, descriped as when the discriminant \(\alpha < \omega_0\) and the damping ratio:
+From the roots of the general solution of the second order equation, we firstly can experience an underdamped motion, described as when the discriminant \(\alpha < \omega_0\) and the damping ratio:
 \begin{equation}
 	\zeta=\frac{\alpha}{\omega_0}<1
 \end{equation}
-Under these curcumstances the general solution for the homogenous part of the equation are given by the complex solution characterized by the complex conjugate of our roots:\eqref{eq:Andengrads}
+Under these circumstances the general solution for the homogenous part of the equation are given by the complex solution characterized by the complex conjugate of our roots:\eqref{eq:Andengrads}
 \begin{equation}
-	V_c(t)=e^{-\alpha t}\left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)
+	V_C(t)=e^{-\alpha t}\left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)
 \end{equation}
-where \(\omega_d = \sqrt{\omega_0 ^2 - \alpha^2}\)\footcite{halliday_damped_rlc} \b{Det skal jeg lige skrive om ved ligningen}
+where \(\omega_d = \sqrt{\omega_0 ^2 - \alpha^2}\)\footcite{halliday_damped_rlc} 
 The oscillation envelope decays with time constant
 \(\tau_{\mathrm d}=1/\alpha=2L/R\), since
 \(e^{-\alpha t}=e^{-t/\tau_{\mathrm d}}\). Here \(t\) is elapsed time,
@@ -382,26 +383,26 @@ whereas \(\tau_{\mathrm d}\) is the time for the envelope to fall to
 
 
 \subsection{Critical damping}
-Under the expericence of critical damping the motion of the RLC-Curcuit decay as seen in figure exponentialy  \ref{fig:dampingfigur}
+Under the experience of critical damping the motion of the RCL Circuit decay as seen in figure exponentially  \ref{fig:dampingfigur}
 
 
 At the critical damping point the discriminant of the equation \eqref{eq:Andengrads}
-are equal to \(\alpha=\omega_0,\) and \(\zeta =1\)since this are the case we have a double root at this specific damping given as:
+are equal to \(\alpha=\omega_0,\) and \(\zeta =1\)since this is the case we have a double root at this specific damping given as:
 \begin{equation}
 	r_1=r_2=-\alpha
 \end{equation}
 The general solution for equation \eqref{eq:Andengrads} are equal to:
 \begin{equation}
-		V_c(t)=Ae^{-\alpha t}+Bte^{-\alpha t}
+		V_C(t)=Ae^{-\alpha t}+Bte^{-\alpha t}
 \end{equation}
 
 \subsection{Overdamping}
 
-When a system experiences overdamping, the effect of the harmonic oscillation are more abrupt than at critical damping, that leads to the damping being created by the resistance of the RLC circuit are so large that it no longer experiences oscillation when coming to rest. The damping are so large that it takes more time for the system to come to rest than at critical damping.
+When a system experiences overdamping, the effect of the harmonic oscillation are more abrupt than at critical damping, that leads to the damping being created by the resistance of the RCL circuit are so large that it no longer experiences oscillation when coming to rest. The damping are so large that it takes more time for the system to come to rest than at critical damping.
 At overdamping the damping ratio are \(\zeta >1\) that leads to the real general homogenous solution to the second order differential equation \eqref{eq:andenordens} being equal to:
 \(r_{1,2}=-\alpha \pm \sqrt{\alpha^2-\omega_0^2}\)
 \begin{equation}
-	V_c(t)=Ae^{r_1 t} + Be^{r_2 t}
+	V_C (t)=Ae^{r_1 t} + Be^{r_2 t}
 \end{equation}
 
 
@@ -414,27 +415,27 @@ At overdamping the damping ratio are \(\zeta >1\) that leads to the real general
 Depending on the forced oscillation created from the voltage source the particular solution depends on the generated wave function. For the  driven oscillation, if we have a direct DC signal given to the system the value:
 \(V_s\) will be a constant value, not dependent on time, and the particular general solution will take into account that the inhomogeneous part is a polynomial of degree 0, so the solution will be equal to some constant value: \(V_p=A\)
 
-Since we for the whole setup on the RLC curcuit are dependent on the driven oscillation from the voltage supply we have the equation from the earlier chapter: \eqref{eq:rigtigandenordens} 
+Since we for the whole setup on the RCL circuit are dependent on the driven oscillation from the voltage supply we have the equation from the earlier chapter: \eqref{eq:rigtigandenordens} 
 \begin{equation}
-	\frac{V_s}{LC} = \frac{d^2 V_c}{dt^2} + \frac{R}{L} \frac{dV_c}{dt}+\frac{V_c}{LC}
+	\frac{V_s}{LC} = \frac{d^2 V_C}{dt^2} + \frac{R}{L} \frac{dV_C}{dt}+\frac{V_C}{LC}
 \end{equation}
 
-If the generated inhomogeneus equation are equal to a forced oscillation from the voltage source that are equal to sine wave function 
+If the generated inhomogeneous equation are equal to a forced oscillation from the voltage source that are equal to sine wave function 
 \begin{equation}
 	V_s(t)=\frac{V_0}{LC} cos(\omega(t) t)
 \end{equation}
-The second order differental equation will equal:
+The second order differential equation will equal:
 
 \begin{equation}
-	\frac{d^2v_c}{dt^2} + 2\zeta \omega_0 \frac{d v_c}{dt}+\omega_0 ^2 V_c = \frac{V_0}{L^2C^2}cos(\omega t)
+	\frac{d^2V_C}{dt^2} + 2\zeta \omega_0 \frac{d V_C}{dt}+\omega_0 ^2 V_C = \frac{V_0}{L^2C^2}cos(\omega t)
 \end{equation}
 
 
 
-The particular solution for the steady state inhomogeunus wave will be equal to:
+The particular solution for the steady state inhomogeneous wave will be equal to:
  
 \begin{equation}
-	v_c(t)=\frac{V_0}{\omega C Z} cos(\omega t + \varphi)
+	V_C(t)=\frac{V_0}{\omega C Z} cos(\omega t + \varphi)
 \end{equation}
 
 Where \(Z\) are the impedance of the system given by 

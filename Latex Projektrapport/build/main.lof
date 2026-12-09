@@ -1,8 +1,8 @@
 \babel@toc {english}{}\relax 
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {2.1}{\ignorespaces https://www.electronics-tutorials.ws/accircuits/series-circuit.html}}{6}{figure.caption.3}%
-\contentsline {figure}{\numberline {2.2}{\ignorespaces Det skal lige rettes til det er godt nok forvirrende med det om man skal bruge spænding eller ladning alt efter kilde \blx@tocontentsinit {0}\footcite {physicsbootcamp_damping_resistance}}}{8}{figure.caption.4}%
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Graph over the behavior of the damped harmonic oscillator depending on the damping ratio \blx@tocontentsinit {0}\footcite {encyclopedia_harmonic_response}}}{2}{figure.caption.2}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Circuit diagram for a series RLC circuit with variable \blx@tocontentsinit {0}\footcite {storr_series_rlc}}}{6}{figure.caption.4}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {4.1}{\ignorespaces Overview of the Digilent measurement unit and RLC circuit board.}}{13}{figure.caption.5}%
