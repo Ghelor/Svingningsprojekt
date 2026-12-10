@@ -20,18 +20,19 @@ Paths are resolved relative to the script, and the exported PDFs are written to
 the OneDrive measurement folder.
 
 The script generates transient plots 17–23, the network-analyzer comparison
-plots 06 and 12–14, the forced-response plots 10, 11, and 15, and the four
+plots 06 and 12–14, the forced-response plots 10, 11, 15, and 16, and the four
 measurement plots `01_measured_sweep_signals_R10.pdf` and the three
 `*_without_theory.pdf` plots for the R = 10 and 1000 Ohm sweeps. Transient
 plots show the measured input, measured capacitor voltage, and theoretical
 model together, with fit details below the graph. The forced-response plots
-plot the channel marked `Relative: yes` in each CSV as exported, rather than
-dividing the two channel magnitudes again. They compare that relative magnitude
-with the theoretical capacitor-voltage transfer magnitude and report
-comparison statistics. The CSVs do not identify whether magnitudes are peak
-or RMS or which probe was across the capacitor, so no peak/RMS conversion is
-applied and the overlays are diagnostic. The PDF names and `plots/` paths
-match the references in the LaTeX and Typst reports.
+use the channel marked `Relative: yes` directly as the measured transfer
+ratio. The R = 10 Ohm plot compares this with the capacitor-output theory; the
+measurement labelled R = 1000 Ohm is instead shown with an empirical
+inductor-output fit because its response does not match the nominal
+capacitor-output model. The latter fit parameters are not measurements of the
+installed components. The CSVs do not identify whether absolute magnitudes
+are peak or RMS, so no peak/RMS conversion is applied. The PDF names and
+`plots/` paths match the references in the LaTeX and Typst reports.
 
 The component scripts can still be run on their own for inspection or
 one-off analyses:
@@ -39,8 +40,11 @@ one-off analyses:
 - `Plot_RCL_Transient_Theory.m` generates the measured transient-response fits.
 - `Plot_RCL_NetworkAnalyzer_Theory.m` generates supplementary network-analyzer
   comparisons for R = 10 and 0 Ohm.
-- `Plot_RCL_Forced_Response.m` generates the forced-response magnitude plots
-  for R = 10 and 1000 Ohm, plus the R = 10 Ohm phase plot and fit statistics.
+- `Plot_RCL_Forced_Response.m` generates the R = 10 Ohm capacitor-response
+  plots and the R = 1000 Ohm-labelled measurement's inductor-output fit plots.
+  The latter fit uses the relative channel directly and reports its effective
+  resistance, gain, phase offset, and fit statistics; these are empirical fit
+  parameters, not measurements of the installed components.
 - `Plot_all_RCL_CSV.m` plots all CSV measurements and overlays a theoretical
   response when the circuit values can be identified from the filename.
 - `Plot_all_RCL_CSV_Without_Theory.m` plots all CSV measurements without theory.
