@@ -47,6 +47,34 @@ Equation~\eqref{eq:generalsecond}.
 	\end{gathered}
 \end{equation}
 
+The roots of the characteristic equation determine the homogeneous
+response. The general solution for each damping regime is:
+\begin{itemize}
+	\item For an underdamped system, \(\zeta<1\), the roots and solution are
+	\[
+		r_{1,2}=-\zeta\omega_0\pm i\omega_{\mathrm d},
+		\qquad
+		\omega_{\mathrm d}=\omega_0\sqrt{1-\zeta^2},
+	\]
+	\[
+		x_{\mathrm h}(t)=e^{-\zeta\omega_0t}
+		\left(A\cos(\omega_{\mathrm d}t)+B\sin(\omega_{\mathrm d}t)\right).
+	\]
+	\item For critical damping, \(\zeta=1\), there is a repeated root
+	\(r_1=r_2=-\omega_0\), giving
+	\[
+		x_{\mathrm h}(t)=(A+Bt)e^{-\omega_0t}.
+	\]
+	\item For an overdamped system, \(\zeta>1\), the roots are real and
+	distinct:
+	\[
+		r_{1,2}=-\zeta\omega_0\pm\omega_0\sqrt{\zeta^2-1},
+		\qquad
+		x_{\mathrm h}(t)=Ae^{r_1t}+Be^{r_2t}.
+	\]
+\end{itemize}
+The constants \(A\) and \(B\) are determined by the initial conditions.
+
 \begin{equation}
     V_C(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
 \end{equation}
