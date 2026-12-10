@@ -24,8 +24,8 @@ The damping ratio determines whether the oscillation is:
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.7\linewidth]{Figurer/damping-ratio.png}
-	\caption{Graph showing the behavior of the damped harmonic oscillator
+	\includegraphics[width=0.7\linewidth]{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalAmplitude.pdf}
+	\caption{Graph showing the behavior of the damped harmonic oscillation
 	for each damping ratio\protect\footcite{encyclopedia_harmonic_response}}
 	\label{fig:dampingfigur}
 \end{figure}
@@ -491,6 +491,27 @@ When making the substitution \(V_c(t)=Z_0 e^{i\omega t}\), we see that the resul
 \begin{equation}
     H_c(i\omega)=\frac{V_c}{V_s}=\frac{\omega_0^2}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}
 \end{equation}
+
+
+\begin{equation}
+	\begin{gathered}
+		\frac{d^2x}{dt^2} + 2\zeta\omega_0\frac{dx}{dt} + \omega_0^2 x = 0 \\
+		\Downarrow \\
+		r^2 + 2\zeta\omega_0 r + \omega_0^2 = 0
+	\end{gathered}
+\end{equation}
+
+\begin{equation}
+    V_C(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
+\end{equation}
+where the impedance and phase are
+\begin{equation}
+    Z=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2},
+    \qquad
+    \varphi=\tan^{-1}\left(\frac{R}{\omega L-\frac{1}{\omega C}}\right)+n\pi.
+\end{equation}
+
+
 
 Here, \(Z\) is the impedance of the system, given by:
 \begin{equation}

@@ -1,32 +1,31 @@
 \babel@toc {english}{}\relax 
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {2.1}{\ignorespaces Graph showing the behavior of the damped harmonic oscillator for each damping ratio\footcite {encyclopedia_harmonic_response}}}{2}{figure.caption.2}%
-\contentsline {figure}{\numberline {2.2}{\ignorespaces https://www.electronics-tutorials.ws/accircuits/series-circuit.html}}{6}{figure.caption.3}%
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Graph showing the behavior of the damped harmonic oscillation for each damping ratio\footcite {encyclopedia_harmonic_response}}}{3}{figure.caption.2}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces https://www.electronics-tutorials.ws/accircuits/series-circuit.html}}{7}{figure.caption.3}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Overview of the Digilent measurement unit and RLC circuit board.}}{13}{figure.caption.4}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces Closer view of the RLC circuit board and measurement unit.}}{13}{figure.caption.4}%
-\contentsline {figure}{\numberline {4.3}{\ignorespaces Close-up of the circuit-board connections and attached component.}}{13}{figure.caption.4}%
-\contentsline {figure}{\numberline {4.4}{\ignorespaces Measured transient response for \(10 \Omega \) underdamped free oscillation }}{14}{figure.caption.7}%
-\contentsline {figure}{\numberline {4.5}{\ignorespaces Measured transient response for \(R = 100\,\mathrm {\Omega }\)}}{15}{figure.caption.8}%
-\contentsline {figure}{\numberline {4.6}{\ignorespaces Earlier measured transient response for nominal \(R = 130\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 130\,\mathrm {\Omega }\).}}{16}{figure.caption.10}%
-\contentsline {figure}{\numberline {4.7}{\ignorespaces Measured transient response using measured and model resistance \(R = 136.8\,\mathrm {\Omega }\), \(L = 4.7\,\mathrm {mH}\), and \(C = 1\,\mathrm {\mu F}\).}}{16}{figure.caption.11}%
-\contentsline {figure}{\numberline {4.8}{\ignorespaces Measured transient overdamped response for \(R = 1000\,\mathrm {\Omega }\).}}{17}{figure.caption.13}%
-\contentsline {figure}{\numberline {4.9}{\ignorespaces Measured overdamped response for \(R = 150\,\mathrm {\Omega }\).}}{18}{figure.caption.14}%
-\contentsline {figure}{\numberline {4.10}{\ignorespaces Measured overdamped transient response for \(R = 200\,\mathrm {\Omega }\).}}{18}{figure.caption.15}%
-\contentsline {figure}{\numberline {4.11}{\ignorespaces Measured voltage magnitude as a function of frequency for \(R=10\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\).}}{19}{figure.caption.17}%
-\contentsline {figure}{\numberline {4.12}{\ignorespaces Phase response of the driven RLC circuit for \(R=10\,\Omega \), measured using transient Bode analysis.}}{20}{figure.caption.18}%
-\contentsline {figure}{\numberline {4.13}{\ignorespaces Measured transfer magnitude and fitted inductor-output RLC model for the measurement labelled \(R=1000\,\Omega \). The fit uses \(R_{\mathrm {eff}}=36.9\,\Omega \), \(G=1.0852\), and is empirical rather than a measurement of the installed resistance.}}{21}{figure.caption.20}%
-\contentsline {figure}{\numberline {4.14}{\ignorespaces Measured phase and fitted inductor-output RLC model for the measurement labelled \(R=1000\,\Omega \), using a fitted phase offset of \(-10.09^\circ \).}}{22}{figure.caption.21}%
-\contentsline {figure}{\numberline {4.15}{\ignorespaces Measured voltages and nominal theoretical capacitor response for the sweep ending at \(2.5\,\mathrm {kHz}\).}}{24}{figure.caption.24}%
-\contentsline {figure}{\numberline {4.16}{\ignorespaces Measured voltages and nominal theoretical capacitor response for the sweep ending at \(5\,\mathrm {kHz}\).}}{24}{figure.caption.25}%
-\contentsline {figure}{\numberline {4.17}{\ignorespaces Measured voltages and nominal theoretical capacitor response for the sweep ending at \(10\,\mathrm {kHz}\).}}{25}{figure.caption.26}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Overview of the Digilent measurement unit and RLC circuit board.}}{14}{figure.caption.4}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Closer view of the RLC circuit board and measurement unit.}}{14}{figure.caption.4}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Close-up of the circuit-board connections and attached component.}}{14}{figure.caption.4}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Underdamped response \(V_C(t)=e^{-\alpha t}(A\cos (\omega _dt)+B\sin (\omega _dt))\), with \(R=10\,\Omega \), \(R^2=0.654\), and \(\mathrm {NRMSE}=7.32\%\).}}{15}{figure.caption.7}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Underdamped response \(V_C(t)=e^{-\alpha t}(A\cos (\omega _dt)+B\sin (\omega _dt))\), with \(R=100\,\Omega \), \(R^2=0.985\), and \(\mathrm {NRMSE}=0.84\%\).}}{16}{figure.caption.8}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Underdamped response \(V_C(t)=e^{-\alpha t}(A\cos (\omega _dt)+B\sin (\omega _dt))\), with \(R=130\,\Omega \), \(R^2=0.992\), and \(\mathrm {NRMSE}=0.62\%\).}}{17}{figure.caption.10}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Near-critical response \(V_C(t)=e^{-\alpha t}(A\cos (\omega _dt)+B\sin (\omega _dt))\), with \(R=136.8\,\Omega \), \(R^2=0.992\), and \(\mathrm {NRMSE}=1.40\%\).}}{17}{figure.caption.11}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Overdamped response \(V_C(t)=Ae^{s_1t}+Be^{s_2t}\), with \(R=1000\,\Omega \), \(R^2=0.993\), and \(\mathrm {NRMSE}=0.82\%\).}}{18}{figure.caption.13}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Overdamped response \(V_C(t)=Ae^{s_1t}+Be^{s_2t}\), with \(R=150\,\Omega \), \(R^2=0.997\), and \(\mathrm {NRMSE}=0.84\%\).}}{19}{figure.caption.14}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Overdamped response \(V_C(t)=Ae^{s_1t}+Be^{s_2t}\), with \(R=200\,\Omega \), \(R^2=0.987\), and \(\mathrm {NRMSE}=0.63\%\).}}{19}{figure.caption.15}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Voltage magnitude \(\displaystyle V_C= V_{\mathrm {in}}/[\omega C\sqrt {R^2+ (\omega L-1/(\omega C))^2}]\), with \(R=10\,\Omega \), \(R^2=-1.219\), and \(\mathrm {NRMSE}=44.35\%\).}}{20}{figure.caption.17}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Phase response \(\displaystyle \varphi (\omega )=\frac {\pi }{2}+ \tan ^{-1}\left ((\omega L-1/(\omega C))/R\right )\), with \(R=10\,\Omega \), \(R^2=0.899\), and \(\mathrm {NRMSE}=13.30\%\).}}{21}{figure.caption.18}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Fitted inductor-output magnitude \(\displaystyle |H_L(j\omega )|= \omega ^2LC/\sqrt {(1-\omega ^2LC)^2+(\omega RC)^2}\), with \(R_{\mathrm {eff}}=36.9\,\Omega \), \(G=1.0852\), \(R^2=0.968\), and \(\mathrm {NRMSE}=4.98\%\).}}{22}{figure.caption.20}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Fitted inductor-output phase \(\varphi _{\mathrm {model}}=\arg (H_L)+\varphi _0\), with \(R_{\mathrm {eff}}=36.9\,\Omega \), \(\varphi _0=-10.09^\circ \), and circular RMSE \(11.41^\circ \).}}{23}{figure.caption.21}%
+\contentsline {figure}{\numberline {4.15}{\ignorespaces Measured voltages and nominal model \(LC\ddot V_C+RC\dot V_C+V_C=V_{\mathrm {in}}\) for the \(5\,\mathrm {kHz}\) sweep, shown for \(-0.06\leq t\leq 0.06\,\mathrm {s}\), with \(R^2=-4.734\) and \(\mathrm {NRMSE}=40.70\%\).}}{25}{figure.caption.24}%
+\contentsline {figure}{\numberline {4.16}{\ignorespaces Measured voltages and nominal model \(LC\ddot V_C+RC\dot V_C+V_C=V_{\mathrm {in}}\) for the \(10\,\mathrm {kHz}\) sweep, shown for \(0\leq t\leq 0.10\,\mathrm {s}\), with \(R^2=0.489\) and \(\mathrm {NRMSE}=10.25\%\).}}{25}{figure.caption.25}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{38}{figure.caption.31}%
+\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{39}{figure.caption.30}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
