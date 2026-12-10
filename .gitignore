@@ -1,0 +1,32 @@
+# LaTeX build products
+Latex Projektrapport/build/
+Latex Projektrapport/bilag/*.aux
+Latex Projektrapport/kapitler/*.aux
+Latex Projektrapport/main.aux
+Latex Projektrapport/main.bbl
+Latex Projektrapport/main.bbl-SAVE-ERROR
+Latex Projektrapport/main.bcf
+Latex Projektrapport/main.bcf-SAVE-ERROR
+Latex Projektrapport/main.blg
+Latex Projektrapport/main.fdb_latexmk
+Latex Projektrapport/main.fls
+Latex Projektrapport/main.lof
+Latex Projektrapport/main.log
+Latex Projektrapport/main.lot
+Latex Projektrapport/main.out
+Latex Projektrapport/main.pdf
+Latex Projektrapport/main.run.xml
+Latex Projektrapport/main.synctex.gz
+Latex Projektrapport/main.toc
+Latex Projektrapport/pdflatex*.fls
+
+# Presentation build products
+Latex Projektrapport/Presentation_Mitvejsevaluering/build/
+Latex Projektrapport/Presentation_Mitvejsevaluering/*.aux
+Latex Projektrapport/Presentation_Mitvejsevaluering/*.fdb_latexmk
+Latex Projektrapport/Presentation_Mitvejsevaluering/*.fls
+Latex Projektrapport/Presentation_Mitvejsevaluering/*.log
+Latex Projektrapport/Presentation_Mitvejsevaluering/*.out
+Latex Projektrapport/Presentation_Mitvejsevaluering/*.pdf
+Latex Projektrapport/Presentation_Mitvejsevaluering/*.synctex.gz
+Latex Projektrapport/Presentation_Mitvejsevaluering/*.toc
