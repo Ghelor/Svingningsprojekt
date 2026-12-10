@@ -2372,7 +2372,12 @@
     <bcf:citekey order="10" intorder="1">physicsbootcamp_damping_resistance</bcf:citekey>
     <bcf:citekey order="11" intorder="1">electrical_engineering_transient</bcf:citekey>
     <bcf:citekey order="12" intorder="1">halliday_damped_rlc</bcf:citekey>
-    <bcf:citekey order="13" intorder="1">encyclopedia_harmonic_response</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">mit_second_order</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">openstax_rlc_series</bcf:citekey>
+    <bcf:citekey order="14" intorder="2">openstax_rlc_resonance</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">mit_rlc_impedance</bcf:citekey>
+    <bcf:citekey order="15" intorder="2">mit_second_order</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">encyclopedia_harmonic_response</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nty">

@@ -6,10 +6,11 @@
 \contentsline {section}{\numberline {2.2}Harmonic oscillation in a torsion pendulum}{4}{section.2.2}%
 \contentsline {section}{\numberline {2.3}Electrical Harmonic Oscillation in an RLC Circuit}{6}{section.2.3}%
 \contentsline {section}{\numberline {2.4}Damped Oscillation}{8}{section.2.4}%
-\contentsline {subsection}{\numberline {2.4.1}Underdamped Oscillation}{9}{subsection.2.4.1}%
-\contentsline {subsection}{\numberline {2.4.2}Critical damping}{9}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.1}Underdamped Oscillation}{8}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Critical damping}{8}{subsection.2.4.2}%
 \contentsline {subsection}{\numberline {2.4.3}Overdamping}{9}{subsection.2.4.3}%
 \contentsline {section}{\numberline {2.5}Forced response}{9}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Capacitor-output transfer function}{10}{subsection.2.5.1}%
 \contentsline {chapter}{\numberline {3}Experiment 1: Torsion Pendulum}{11}{chapter.3}%
 \contentsline {section}{\numberline {3.1}Description of the experiment}{11}{section.3.1}%
 \contentsline {section}{\numberline {3.2}Experimental setup}{11}{section.3.2}%
@@ -39,5 +40,5 @@
 \contentsline {chapter}{\numberline {B}Group contract}{34}{appendix.B}%
 \contentsline {chapter}{\numberline {C}Project schedule}{36}{appendix.C}%
 \contentsline {chapter}{\numberline {D}Declaration of the use of AI}{37}{appendix.D}%
-\contentsline {section}{\numberline {D.1}Author contrubtion list}{38}{appendix.D.1}%
+\contentsline {section}{\numberline {D.1}Author contrubtion list}{38}{section.D.1}%
 \contentsline {chapter}{\numberline {E}Matlab script code}{39}{appendix.E}%

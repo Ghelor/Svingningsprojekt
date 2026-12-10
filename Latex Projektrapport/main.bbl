@@ -104,6 +104,138 @@
       \field{note}{Chapter 31, Section 2}
       \field{title}{Damped Oscillations in an RLC Circuit}
     \endentry
+    \entry{mit_second_order}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c8f17b9639fd4046dd85c2daf62d2605}{%
+           family={{MIT OpenCourseWare}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Massachusetts Institute of Technology}%
+      }
+      \strng{namehash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \strng{fullhash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \strng{bibnamehash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \strng{authorbibnamehash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \strng{authornamehash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \strng{authorfullhash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \field{extraname}{1}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{6.002 Circuits and Electronics}
+      \field{title}{Lecture 15: Second-order Systems}
+      \field{urlday}{10}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/resources/6002_l15/
+      \endverb
+      \verb{url}
+      \verb https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/resources/6002_l15/
+      \endverb
+    \endentry
+    \entry{mit_rlc_impedance}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c8f17b9639fd4046dd85c2daf62d2605}{%
+           family={{MIT OpenCourseWare}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Massachusetts Institute of Technology}%
+      }
+      \strng{namehash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \strng{fullhash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \strng{bibnamehash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \strng{authorbibnamehash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \strng{authornamehash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \strng{authorfullhash}{c8f17b9639fd4046dd85c2daf62d2605}
+      \field{extraname}{2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{6.002 Circuits and Electronics}
+      \field{title}{Lecture 17: The Impedance Model}
+      \field{urlday}{10}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/resources/6002_l17/
+      \endverb
+      \verb{url}
+      \verb https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/resources/6002_l17/
+      \endverb
+    \endentry
+    \entry{openstax_rlc_series}{online}{}
+      \name{author}{1}{}{%
+        {{hash=958fd1d1699cbc3a1e96692dbf30b72e}{%
+           family={{OpenStax}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Rice University}%
+      }
+      \strng{namehash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \strng{fullhash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \strng{bibnamehash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \strng{authorbibnamehash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \strng{authornamehash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \strng{authorfullhash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \field{extraname}{1}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{University Physics Volume 2}
+      \field{title}{15.3 RLC Series Circuits with AC}
+      \field{urlday}{10}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac
+      \endverb
+      \verb{url}
+      \verb https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac
+      \endverb
+    \endentry
+    \entry{openstax_rlc_resonance}{online}{}
+      \name{author}{1}{}{%
+        {{hash=958fd1d1699cbc3a1e96692dbf30b72e}{%
+           family={{OpenStax}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Rice University}%
+      }
+      \strng{namehash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \strng{fullhash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \strng{bibnamehash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \strng{authorbibnamehash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \strng{authornamehash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \strng{authorfullhash}{958fd1d1699cbc3a1e96692dbf30b72e}
+      \field{extraname}{2}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{University Physics Volume 2}
+      \field{title}{15.5 Resonance in an AC Circuit}
+      \field{urlday}{10}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://openstax.org/books/university-physics-volume-2/pages/15-5-resonance-in-an-ac-circuit
+      \endverb
+      \verb{url}
+      \verb https://openstax.org/books/university-physics-volume-2/pages/15-5-resonance-in-an-ac-circuit
+      \endverb
+    \endentry
     \entry{physicsbootcamp_damping_resistance}{online}{}
       \name{author}{1}{}{%
         {{hash=b6bdaf09bd1a6cdc02e3983f38647a03}{%
