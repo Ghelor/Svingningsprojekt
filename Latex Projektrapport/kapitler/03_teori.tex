@@ -473,7 +473,7 @@ earlier in Equation~\eqref{eq:rigtigandenordens}:
 
 If the voltage source provides a sinusoidal driving signal, then:
 \begin{equation}
-	V_s(t)=V_0 \cos(\omega t)
+	V_s(t)=V_0 \sin(\omega t)
 \end{equation}
 The second-order differential equation becomes:
 
@@ -481,12 +481,15 @@ The second-order differential equation becomes:
 	\frac{d^2 V_c}{dt^2} + 2\zeta \omega_0 \frac{d V_c}{dt}+\omega_0^2 V_c = \frac{V_0}{LC}\cos(\omega t)
 \end{equation}
 
+Here having a sinusoidal driving signal means that the particular solution to the second order differential equation can be expressed as the complex exponential expression\footcite{mit_second_order}:
 
 
-The particular solution for the steady-state response is:
- 
 \begin{equation}
-	V_c(t)=\frac{V_0}{\omega C Z} \cos(\omega t + \varphi)
+    V_c(t)=V_0 e^{i\omega t}
+\end{equation}
+When making the substitution \(V_c(t)=Z_0 e^{i\omega t}\), we see that the resulting particular solution is given by:
+\begin{equation}
+    H_c(i\omega)=\frac{V_c}{V_s}=\frac{\omega_0^2}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}
 \end{equation}
 
 Here, \(Z\) is the impedance of the system, given by:
@@ -499,6 +502,8 @@ Here, \(Z\) is the impedance of the system, given by:
 \begin{equation}
 	\varphi = -\frac{\pi}{2} - \operatorname{atan2}\left(\omega L-\frac{1}{\omega C},R\right)
 \end{equation}
+
+Jeg kunne virkelig godt bruge mine noter her fra mit kapitel jeg er overhoved ikke sikker på noget af det her.
 
 % >>> ADDED: capacitor-output transfer function (also used in 05_metode_2.tex)
 \subsection{Capacitor-output transfer function}
@@ -530,9 +535,11 @@ At the natural angular frequency,
     \quad (\zeta>0).
 \end{equation}
 
-Teori her fra:
-
-\url{https://en.wikipedia.org/wiki/RLC_circuit}
+The series-RLC impedance and resonance relations are presented in
+\cite{openstax_rlc_series,openstax_rlc_resonance}. The transfer function
+follows from the capacitor impedance as a voltage divider; the impedance
+model and second-order-system formulation are also covered in
+\cite{mit_rlc_impedance,mit_second_order}.
 % <<< END ADDED FORMULAS
 
 
