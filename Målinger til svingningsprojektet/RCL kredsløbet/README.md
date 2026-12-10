@@ -20,11 +20,14 @@ Paths are resolved relative to the script, and the exported PDFs are written to
 the OneDrive measurement folder.
 
 The script generates transient plots 17–23, the network-analyzer comparison
-plots 06 and 12–14, the forced-response plots 10, 11, 15, and 16, and the four
-measurement plots `01_measured_sweep_signals_R10.pdf` and the three
-`*_without_theory.pdf` plots for the R = 10 and 1000 Ohm sweeps. Transient
-plots show the measured input, measured capacitor voltage, and theoretical
-model together, with fit details below the graph. The forced-response plots
+plots 06 and 12–14, the forced-response plots 10, 11, 15, and 16, and the
+measurement plots. The three R = 10 Ohm sweep plots overlay the nominal
+time-domain capacitor response driven by the measured input and are saved with
+the suffix `_with_theory.pdf`. The other measurement plots include
+`01_measured_sweep_signals_R10.pdf` and the network-analyzer measurement plot
+without a theoretical overlay. Transient plots show the measured input,
+measured capacitor voltage, and theoretical model together, with fit details
+below the graph. The forced-response plots
 use the channel marked `Relative: yes` directly as the measured transfer
 ratio. The R = 10 Ohm plot compares this with the capacitor-output theory; the
 measurement labelled R = 1000 Ohm is instead shown with an empirical

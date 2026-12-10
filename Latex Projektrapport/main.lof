@@ -19,11 +19,13 @@
 \contentsline {figure}{\numberline {4.12}{\ignorespaces Phase response of the driven RLC circuit for \(R=10\,\Omega \), measured using transient Bode analysis.}}{19}{figure.caption.18}%
 \contentsline {figure}{\numberline {4.13}{\ignorespaces Measured transfer magnitude and fitted inductor-output RLC model for the measurement labelled \(R=1000\,\Omega \). The fit uses \(R_{\mathrm {eff}}=36.9\,\Omega \), \(G=1.0852\), and is empirical rather than a measurement of the installed resistance.}}{20}{figure.caption.20}%
 \contentsline {figure}{\numberline {4.14}{\ignorespaces Measured phase and fitted inductor-output RLC model for the measurement labelled \(R=1000\,\Omega \), using a fitted phase offset of \(-10.09^\circ \).}}{21}{figure.caption.21}%
+\contentsline {figure}{\numberline {4.15}{\ignorespaces Measured voltages and nominal theoretical capacitor response for the sweep ending at \(2.5\,\mathrm {kHz}\).}}{22}{figure.caption.24}%
+\contentsline {figure}{\numberline {4.16}{\ignorespaces Measured voltages and nominal theoretical capacitor response for the sweep ending at \(5\,\mathrm {kHz}\).}}{23}{figure.caption.25}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{34}{figure.caption.26}%
+\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{36}{figure.caption.30}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }

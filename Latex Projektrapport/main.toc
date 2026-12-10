@@ -24,20 +24,21 @@
 \contentsline {subsection}{\numberline {4.5.2}Critical damping}{14}{subsection.4.5.2}%
 \contentsline {subsection}{\numberline {4.5.3}Overdamped response}{16}{subsection.4.5.3}%
 \contentsline {subsection}{\numberline {4.5.4}Forced-response frequency measurement}{18}{subsection.4.5.4}%
-\contentsline {chapter}{\numberline {5}Analogies}{22}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Question 1}{22}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Question 2}{22}{section.5.2}%
-\contentsline {subsection}{\numberline {5.2.1}Differences between the systems}{22}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.2.2}Similarities between the systems}{23}{subsection.5.2.2}%
-\contentsline {subsection}{\numberline {5.2.3}Comparison at component level}{23}{subsection.5.2.3}%
-\contentsline {section}{\numberline {5.3}Question 3}{24}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Question 4}{24}{section.5.4}%
-\contentsline {section}{\numberline {5.5}Question 5}{25}{section.5.5}%
-\contentsline {section}{\numberline {5.6}Question 6}{26}{section.5.6}%
-\contentsline {chapter}{\numberline {6}konklusion}{27}{chapter.6}%
-\contentsline {chapter}{\numberline {A}List of signs}{31}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Group contract}{33}{appendix.B}%
-\contentsline {chapter}{\numberline {C}Project schedule}{35}{appendix.C}%
-\contentsline {chapter}{\numberline {D}Declaration of the use of AI}{36}{appendix.D}%
-\contentsline {section}{\numberline {D.1}Author contrubtion list}{37}{section.D.1}%
-\contentsline {chapter}{\numberline {E}Matlab script code}{38}{appendix.E}%
+\contentsline {subsection}{\numberline {4.5.5}Theoretical response to the measured frequency sweeps}{21}{subsection.4.5.5}%
+\contentsline {chapter}{\numberline {5}Analogies}{24}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Question 1}{24}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Question 2}{24}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Differences between the systems}{24}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Similarities between the systems}{25}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Comparison at component level}{25}{subsection.5.2.3}%
+\contentsline {section}{\numberline {5.3}Question 3}{26}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Question 4}{26}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Question 5}{27}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Question 6}{28}{section.5.6}%
+\contentsline {chapter}{\numberline {6}konklusion}{29}{chapter.6}%
+\contentsline {chapter}{\numberline {A}List of signs}{33}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Group contract}{35}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Project schedule}{37}{appendix.C}%
+\contentsline {chapter}{\numberline {D}Declaration of the use of AI}{38}{appendix.D}%
+\contentsline {section}{\numberline {D.1}Author contrubtion list}{39}{appendix.D.1}%
+\contentsline {chapter}{\numberline {E}Matlab script code}{40}{appendix.E}%

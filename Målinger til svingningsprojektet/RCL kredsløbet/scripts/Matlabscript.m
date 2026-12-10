@@ -759,9 +759,16 @@ sweepCsvNames = {
     '1muF4,7mH10Ohmmåling nu med RCL i rækkefølge  sweep.csv'
     ['1muF4,7mH10Ohmmåling nu med RCL i rækkefølge  ' ...
     'sweep op til 5 Khz den anden var 2.5.csv']
+    '1muF4,7mH10Ohmmåling sweep med højere frekvens.csv'
+    };
+sweepOutputNames = {
+    'rcl_sweep_2_5kHz_R10_with_theory.pdf'
+    'rcl_sweep_5kHz_R10_with_theory.pdf'
+    'rcl_sweep_10kHz_R10_with_theory.pdf'
     };
 for csvIndex = 1:numel(sweepCsvNames)
-    plotRawMeasurement(dataFolder, plotFolder, sweepCsvNames{csvIndex});
+    plotRawMeasurement(dataFolder, plotFolder, sweepCsvNames{csvIndex}, ...
+        sweepOutputNames{csvIndex});
 end
 
 plotMeasuredSweepSignals(dataFolder, plotFolder, ...
@@ -772,7 +779,7 @@ plotNetworkAnalyzerMeasurement(dataFolder, plotFolder, ...
     'network med phase og vinkelfrekvens.csv']);
 end
 
-function plotRawMeasurement(dataFolder, plotFolder, csvName)
+function plotRawMeasurement(dataFolder, plotFolder, csvName, outputName)
 csvPath = fullfile(dataFolder, csvName);
 [columnNames, values] = readMeasurementCsv(csvPath);
 if size(values, 2) ~= numel(columnNames) || size(values, 2) < 3
@@ -786,14 +793,86 @@ figure('Name', fileName, 'NumberTitle', 'off', 'Color', 'w');
 axesHandle = axes;
 plotMeasurementSeries(axesHandle, time, values, 2:size(values, 2), ...
     columnNames);
+theoreticalVoltage = simulateSweepCapacitorResponse( ...
+    time, values(:, 3), values(:, 2), 10, 4.7e-3, 1e-6);
+hold(axesHandle, 'on');
+plot(axesHandle, time, theoreticalVoltage, 'k--', 'LineWidth', 1.8, ...
+    'DisplayName', 'Theoretical capacitor voltage (R = 10 Ohm)');
+hold(axesHandle, 'off');
 grid(axesHandle, 'on');
 xlabel(axesHandle, columnNames{1}, 'Interpreter', 'none');
 ylabel(axesHandle, 'Voltage (V)');
-title(axesHandle, 'R = 10 Ohm', 'Interpreter', 'none');
+title(axesHandle, ...
+    'R = 10 Ohm: measured sweep and theoretical capacitor response', ...
+    'Interpreter', 'none');
 styleMeasurementAxes(axesHandle);
 
 exportgraphics(gcf, fullfile(plotFolder, ...
-    [fileName '_without_theory.pdf']), 'ContentType', 'vector');
+    outputName), 'ContentType', 'vector');
+[rSquared, normalizedRmse] = fitStatistics( ...
+    theoreticalVoltage, values(:, 2));
+fprintf('%s: R^2 = %.5f, NRMSE = %.2f%%\n', ...
+    fileName, rSquared, normalizedRmse);
+end
+
+function theoreticalVoltage = simulateSweepCapacitorResponse( ...
+    time, inputVoltage, measuredOutput, resistance, inductance, capacitance)
+time = time(:);
+inputVoltage = inputVoltage(:);
+measuredOutput = measuredOutput(:);
+if numel(time) < 2 || numel(inputVoltage) ~= numel(time) || ...
+        numel(measuredOutput) ~= numel(time) || ...
+        any(~isfinite(time)) || any(~isfinite(inputVoltage)) || ...
+        any(~isfinite(measuredOutput)) || any(diff(time) <= 0)
+    error('RCLReportPlots:InvalidSweepData', ...
+        'Sweep time and voltage channels must be finite and time increasing.');
+end
+
+systemMatrix = [0 1; -1/(inductance*capacitance), ...
+    -resistance/inductance];
+inputVector = [0; 1/(inductance*capacitance)];
+zeroInput = zeros(size(inputVoltage));
+forcedResponse = integrateRclInput(time, inputVoltage, ...
+    systemMatrix, inputVector, [0; 0]);
+initialVoltageResponse = integrateRclInput(time, zeroInput, ...
+    systemMatrix, inputVector, [1; 0]);
+initialDerivativeResponse = integrateRclInput(time, zeroInput, ...
+    systemMatrix, inputVector, [0; 1]);
+
+fitSampleCount = min(numel(time), max(20, ceil(0.05*numel(time))));
+initialStateBasis = [initialVoltageResponse(1:fitSampleCount, 1), ...
+    initialDerivativeResponse(1:fitSampleCount, 1)];
+basisScales = vecnorm(initialStateBasis, 2, 1);
+if any(basisScales == 0)
+    error('RCLReportPlots:InvalidInitialStateFit', ...
+        'Could not estimate the sweep model initial state.');
+end
+scaledState = (initialStateBasis./basisScales) \ ...
+    (measuredOutput(1:fitSampleCount) - ...
+    forcedResponse(1:fitSampleCount, 1));
+initialState = scaledState./basisScales(:);
+theoreticalVoltage = forcedResponse(:, 1) + ...
+    initialVoltageResponse(:, 1)*initialState(1) + ...
+    initialDerivativeResponse(:, 1)*initialState(2);
+end
+
+function stateHistory = integrateRclInput( ...
+    time, inputVoltage, systemMatrix, inputVector, initialState)
+stateHistory = zeros(numel(time), 2);
+stateHistory(1, :) = initialState(:).';
+for sampleIndex = 1:numel(time)-1
+    step = time(sampleIndex+1) - time(sampleIndex);
+    inputStart = inputVoltage(sampleIndex);
+    inputMiddle = (inputStart + inputVoltage(sampleIndex+1))/2;
+    inputEnd = inputVoltage(sampleIndex+1);
+    state = stateHistory(sampleIndex, :).';
+    k1 = systemMatrix*state + inputVector*inputStart;
+    k2 = systemMatrix*(state + step*k1/2) + inputVector*inputMiddle;
+    k3 = systemMatrix*(state + step*k2/2) + inputVector*inputMiddle;
+    k4 = systemMatrix*(state + step*k3) + inputVector*inputEnd;
+    stateHistory(sampleIndex+1, :) = ...
+        (state + step*(k1 + 2*k2 + 2*k3 + k4)/6).';
+end
 end
 
 function plotMeasuredSweepSignals(dataFolder, plotFolder, csvName)
@@ -808,9 +887,9 @@ time = values(:, 1);
 time = time - time(1);
 figure('Name', 'Measured Sweep Signals', 'NumberTitle', 'off', ...
     'Color', 'w');
-plot(time, values(:, 2), 'DisplayName', 'Input Voltage');
+plot(time, values(:, 3), 'DisplayName', 'Input Voltage (Channel 2)');
 hold on;
-plot(time, values(:, 3), 'DisplayName', 'Capacitor Voltage');
+plot(time, values(:, 2), 'DisplayName', 'Capacitor Voltage (Channel 1)');
 hold off;
 xlabel('Time [s]');
 ylabel('Voltage [V]');

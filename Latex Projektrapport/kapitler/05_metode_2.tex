@@ -416,3 +416,119 @@ the analyzer's phase reference; the remaining circular phase RMSE is
     \(-10.09^\circ\).}
     \label{fig:forced-response-phase-r1000}
 \end{figure}
+
+\subsection{Theoretical response to the measured frequency sweeps}
+The three sweep records are driven by sine waves swept from \(10\,\mathrm{Hz}\)
+to \(2.5\,\mathrm{kHz}\), \(5\,\mathrm{kHz}\), and \(10\,\mathrm{kHz}\),
+respectively. Channel 2 is used as the measured input
+\(V_{\mathrm{in}}(t)\), and Channel 1 as the capacitor voltage \(V_C(t)\).
+For \(R=10\,\Omega\), \(L=4.7\,\mathrm{mH}\), and
+\(C=1\,\mathrm{\mu F}\), the theoretical capacitor response follows
+\begin{equation}
+    LC\frac{d^2V_C}{dt^2}+RC\frac{dV_C}{dt}+V_C=V_{\mathrm{in}}(t),
+\end{equation}
+which is equivalent to the transfer function
+\begin{equation}
+    H_C(s)=\frac{V_C(s)}{V_{\mathrm{in}}(s)}
+    =\frac{1}{LCs^2+RCs+1},
+    \qquad
+    H_C(j\omega)=\frac{1}{1-\omega^2LC+j\omega RC}.
+\end{equation}
+The plotted theoretical time trace is calculated by numerically integrating
+this differential equation using the measured input, with linear
+interpolation between samples. Its initial state is estimated from the first
+\(5\%\) of the measured capacitor-voltage samples. The corresponding
+steady-state magnitude is
+\begin{equation}
+    |H_C(j\omega)|
+    =\frac{1}{\sqrt{(1-\omega^2LC)^2+(\omega RC)^2}}.
+\end{equation}
+The theoretical values for all three sweeps are:
+\begin{table}[H]
+    \centering
+    \small
+    \begin{tabular}{@{}lccc@{}}
+        \toprule
+        Quantity & \(10\,\mathrm{Hz}\)--\(2.5\,\mathrm{kHz}\) &
+        \(10\,\mathrm{Hz}\)--\(5\,\mathrm{kHz}\) &
+        \(10\,\mathrm{Hz}\)--\(10\,\mathrm{kHz}\) \\
+        \midrule
+        Resistance \(R\) & \(10\,\Omega\) & \(10\,\Omega\) & \(10\,\Omega\) \\
+        Inductance \(L\) & \(4.7\,\mathrm{mH}\) & \(4.7\,\mathrm{mH}\) &
+        \(4.7\,\mathrm{mH}\) \\
+        Capacitance \(C\) & \(1\,\mathrm{\mu F}\) & \(1\,\mathrm{\mu F}\) &
+        \(1\,\mathrm{\mu F}\) \\
+        Natural frequency \(f_0=1/(2\pi\sqrt{LC})\) &
+        \(2321.51\,\mathrm{Hz}\) & \(2321.51\,\mathrm{Hz}\) &
+        \(2321.51\,\mathrm{Hz}\) \\
+        Capacitor-voltage peak frequency
+        \(f_{\mathrm{peak}}=\frac{1}{2\pi}
+        \sqrt{\frac{1}{LC}-\frac{R^2}{2L^2}}\) &
+        \(2309.13\,\mathrm{Hz}\) & \(2309.13\,\mathrm{Hz}\) &
+        \(2309.13\,\mathrm{Hz}\) \\
+        Maximum capacitor gain \(|H_C|_{\max}\) &
+        \(6.874\,\mathrm{V/V}\) & \(6.874\,\mathrm{V/V}\) &
+        \(6.874\,\mathrm{V/V}\) \\
+        Damping ratio \(\zeta=\frac{R}{2}\sqrt{\frac{C}{L}}\) &
+        \(0.07293\) (underdamped) & \(0.07293\) (underdamped) &
+        \(0.07293\) (underdamped) \\
+        \bottomrule
+    \end{tabular}
+    \caption{Nominal theoretical values for the two measured frequency sweeps.}
+    \label{tab:forced-sweep-theory}
+\end{table}
+The model agreement is quantified by
+\begin{equation}
+    R^2=1-\frac{\sum_{k=1}^{N}(V_{C,\mathrm{meas},k}
+    -V_{C,\mathrm{theory},k})^2}
+    {\sum_{k=1}^{N}(V_{C,\mathrm{meas},k}
+    -\overline{V}_{C,\mathrm{meas}})^2},
+    \qquad
+    \mathrm{NRMSE}=100\frac{
+    \sqrt{\frac{1}{N}\sum_{k=1}^{N}
+    (V_{C,\mathrm{meas},k}-V_{C,\mathrm{theory},k})^2}}
+    {\max(V_{C,\mathrm{meas}})-\min(V_{C,\mathrm{meas}})}.
+\end{equation}
+\begin{table}[H]
+    \centering
+    \small
+    \begin{tabular}{@{}lcc@{}}
+        \toprule
+        Measurement & \(R^2\) & NRMSE \\
+        \midrule
+        \(10\,\mathrm{Hz}\)--\(2.5\,\mathrm{kHz}\) sweep &
+        \(-13.167\) & \(56.69\%\) \\
+        \(10\,\mathrm{Hz}\)--\(5\,\mathrm{kHz}\) sweep &
+        \(-4.734\) & \(40.70\%\) \\
+        \(10\,\mathrm{Hz}\)--\(10\,\mathrm{kHz}\) sweep &
+        \(0.489\) & \(10.25\%\) \\
+        \bottomrule
+    \end{tabular}
+    \caption{Agreement between the measured capacitor voltage and the
+    nominal time-domain model.}
+    \label{tab:forced-sweep-fit}
+\end{table}
+The negative \(R^2\) values show that the nominal model does not closely
+reproduce these measured sweeps; the theoretical curves are comparisons, not
+fits to the measured response.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_2_5kHz_R10_with_theory.pdf}
+    \caption{Measured voltages and nominal theoretical capacitor response
+    for the sweep ending at \(2.5\,\mathrm{kHz}\).}
+    \label{fig:forced-sweep-2500}
+\end{figure}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_5kHz_R10_with_theory.pdf}
+    \caption{Measured voltages and nominal theoretical capacitor response
+    for the sweep ending at \(5\,\mathrm{kHz}\).}
+    \label{fig:forced-sweep-5000}
+\end{figure}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz_R10_with_theory.pdf}
+    \caption{Measured voltages and nominal theoretical capacitor response
+    for the sweep ending at \(10\,\mathrm{kHz}\).}
+    \label{fig:forced-sweep-10000}
+\end{figure}
