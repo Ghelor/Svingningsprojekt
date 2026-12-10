@@ -500,6 +500,40 @@ Here, \(Z\) is the impedance of the system, given by:
 	\varphi = -\frac{\pi}{2} - \operatorname{atan2}\left(\omega L-\frac{1}{\omega C},R\right)
 \end{equation}
 
+% >>> ADDED: capacitor-output transfer function (also used in 05_metode_2.tex)
+\subsection{Capacitor-output transfer function}
+
+\begin{equation}
+    H_C(i\omega)
+    = \frac{V_C}{V_s}
+    = \frac{\omega_0^2}
+    {\omega_0^2-\omega^2+2i\zeta\omega_0\omega},
+    \qquad
+    \omega_0=\frac{1}{\sqrt{LC}},
+    \qquad
+    f_0=\frac{\omega_0}{2\pi},
+    \qquad
+    \alpha=\frac{R}{2L},
+    \qquad
+    \zeta=\frac{\alpha}{\omega_0}
+    =\frac{R}{2}\sqrt{\frac{C}{L}}.
+\end{equation}
+At the natural angular frequency,
+\begin{equation}
+    H_C(i\omega_0)
+    =\frac{1}{2i\zeta}
+    =-\frac{i}{2\zeta},
+    \qquad
+    |H_C(i\omega_0)|=\frac{1}{2\zeta},
+    \qquad
+    \arg H_C(i\omega_0)=-\frac{\pi}{2}
+    \quad (\zeta>0).
+\end{equation}
+
+Teori her fra:
+
+https://en.wikipedia.org/wiki/RLC_circuit
+% <<< END ADDED FORMULAS
 
 
 
