@@ -799,12 +799,9 @@ INPUT .\Figurer\screenshot002.png
 INPUT .\Figurer\screenshot002.png
 INPUT .\Figurer\screenshot002.png
 INPUT .\Figurer\screenshot002.png
-INPUT .\Figurer\Dampingfigur.png
-INPUT .\Figurer\Dampingfigur.png
-INPUT .\Figurer\Dampingfigur.png
-INPUT .\Figurer\Dampingfigur.png
-INPUT .\Figurer\Dampingfigur.png
-INPUT .\Figurer\Dampingfigur.png
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Italic-tlf-t1.tfm
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\txfonts\t1xtt.tfm
 INPUT .\kapitler\04_metode_1.tex
 INPUT .\kapitler\04_metode_1.tex
 OUTPUT kapitler\04_metode_1.aux
@@ -917,6 +914,32 @@ INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\15_bode_magnitu
 INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\15_bode_magnitude_R1000_channel_comparison.pdf
 INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\15_bode_magnitude_R1000_channel_comparison.pdf
 INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\15_bode_magnitude_R1000_channel_comparison.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\16_phase_response_R1000_channel_comparison.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\16_phase_response_R1000_channel_comparison.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\16_phase_response_R1000_channel_comparison.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\16_phase_response_R1000_channel_comparison.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\16_phase_response_R1000_channel_comparison.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\16_phase_response_R1000_channel_comparison.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_2_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_2_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_2_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_2_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_2_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_2_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_5kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_5kHz_R10_with_theory.pdf
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\vf\public\newtx\ntxmia.vf
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\txmiaSTbb.tfm
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_10kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_10kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_10kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_10kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_10kHz_R10_with_theory.pdf
+INPUT ..\Målinger til svingningsprojektet\RCL kredsløbet\plots\rcl_sweep_10kHz_R10_with_theory.pdf
 INPUT .\kapitler\06_analogier.tex
 INPUT .\kapitler\06_analogier.tex
 OUTPUT kapitler\06_analogier.aux
@@ -929,9 +952,6 @@ OUTPUT kapitler\07_konklusion.aux
 INPUT .\kapitler\07_konklusion.tex
 INPUT .\kapitler\07_konklusion.tex
 INPUT kapitler\07_konklusion.tex
-INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Italic-tlf-t1.tfm
-INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-sc-t1.tfm
-INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\txfonts\t1xtt.tfm
 INPUT .\main.lof
 INPUT .\main.lof
 INPUT main.lof
