@@ -3,27 +3,29 @@
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {2.1}{\ignorespaces Graph showing the behavior of the damped harmonic oscillator for each damping ratio\footcite {encyclopedia_harmonic_response}}}{2}{figure.caption.2}%
 \contentsline {figure}{\numberline {2.2}{\ignorespaces https://www.electronics-tutorials.ws/accircuits/series-circuit.html}}{6}{figure.caption.3}%
-\contentsline {figure}{\numberline {2.3}{\ignorespaces Damping in an RLC circuit\blx@tocontentsinit {0}\footcite {physicsbootcamp_damping_resistance}}}{8}{figure.caption.4}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Overview of the Digilent measurement unit and RLC circuit board.}}{13}{figure.caption.5}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces Closer view of the RLC circuit board and measurement unit.}}{13}{figure.caption.5}%
-\contentsline {figure}{\numberline {4.3}{\ignorespaces Close-up of the circuit-board connections and attached component.}}{13}{figure.caption.5}%
-\contentsline {figure}{\numberline {4.4}{\ignorespaces Measured transient response for \(10 \Omega \) underdamped free oscillation }}{14}{figure.caption.8}%
-\contentsline {figure}{\numberline {4.5}{\ignorespaces Measured transient response for \(R = 100\,\mathrm {\Omega }\)}}{15}{figure.caption.9}%
-\contentsline {figure}{\numberline {4.6}{\ignorespaces Earlier measured transient response for nominal \(R = 130\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 130\,\mathrm {\Omega }\).}}{16}{figure.caption.11}%
-\contentsline {figure}{\numberline {4.7}{\ignorespaces Measured transient response using measured and model resistance \(R = 136.8\,\mathrm {\Omega }\), \(L = 4.7\,\mathrm {mH}\), and \(C = 1\,\mathrm {\mu F}\).}}{16}{figure.caption.12}%
-\contentsline {figure}{\numberline {4.8}{\ignorespaces Measured transient overdamped response for \(R = 1000\,\mathrm {\Omega }\).}}{17}{figure.caption.14}%
-\contentsline {figure}{\numberline {4.9}{\ignorespaces Measured overdamped response for \(R = 150\,\mathrm {\Omega }\).}}{18}{figure.caption.15}%
-\contentsline {figure}{\numberline {4.10}{\ignorespaces Measured overdamped transient response for \(R = 200\,\mathrm {\Omega }\).}}{18}{figure.caption.16}%
-\contentsline {figure}{\numberline {4.11}{\ignorespaces Measured voltage peak as a function of frequency for \(R=10\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\).}}{19}{figure.caption.18}%
-\contentsline {figure}{\numberline {4.12}{\ignorespaces Phase response of the driven RLC circuit for \(R=10\,\Omega \), measured using transient Bode analysis.}}{20}{figure.caption.19}%
-\contentsline {figure}{\numberline {4.13}{\ignorespaces Measured voltage peak as a function of frequency for \(R=1000\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\), obtained using transient Bode analysis of the RLC circuit.}}{21}{figure.caption.21}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Overview of the Digilent measurement unit and RLC circuit board.}}{12}{figure.caption.4}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Closer view of the RLC circuit board and measurement unit.}}{12}{figure.caption.4}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Close-up of the circuit-board connections and attached component.}}{12}{figure.caption.4}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Measured transient response for \(10 \Omega \) underdamped free oscillation }}{13}{figure.caption.7}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Measured transient response for \(R = 100\,\mathrm {\Omega }\)}}{14}{figure.caption.8}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Earlier measured transient response for nominal \(R = 130\,\mathrm {\Omega }\), with \(R_{\mathrm {model}} = 130\,\mathrm {\Omega }\).}}{15}{figure.caption.10}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Measured transient response using measured and model resistance \(R = 136.8\,\mathrm {\Omega }\), \(L = 4.7\,\mathrm {mH}\), and \(C = 1\,\mathrm {\mu F}\).}}{15}{figure.caption.11}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Measured transient overdamped response for \(R = 1000\,\mathrm {\Omega }\).}}{16}{figure.caption.13}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Measured overdamped response for \(R = 150\,\mathrm {\Omega }\).}}{17}{figure.caption.14}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Measured overdamped transient response for \(R = 200\,\mathrm {\Omega }\).}}{17}{figure.caption.15}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Measured voltage magnitude as a function of frequency for \(R=10\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\).}}{18}{figure.caption.17}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Phase response of the driven RLC circuit for \(R=10\,\Omega \), measured using transient Bode analysis.}}{19}{figure.caption.18}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Measured transfer magnitude and fitted inductor-output RLC model for the measurement labelled \(R=1000\,\Omega \). The fit uses \(R_{\mathrm {eff}}=36.9\,\Omega \), \(G=1.0852\), and is empirical rather than a measurement of the installed resistance.}}{20}{figure.caption.20}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Measured phase and fitted inductor-output RLC model for the measurement labelled \(R=1000\,\Omega \), using a fitted phase offset of \(-10.09^\circ \).}}{21}{figure.caption.21}%
+\contentsline {figure}{\numberline {4.15}{\ignorespaces Measured voltages and nominal theoretical capacitor response for the sweep ending at \(2.5\,\mathrm {kHz}\).}}{22}{figure.caption.24}%
+\contentsline {figure}{\numberline {4.16}{\ignorespaces Measured voltages and nominal theoretical capacitor response for the sweep ending at \(5\,\mathrm {kHz}\).}}{23}{figure.caption.25}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{34}{figure.caption.26}%
+\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{36}{figure.caption.30}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }

@@ -24,7 +24,7 @@ capacitance satisfy:
 
 \textbf{Overdamping}
 
-\section{Forsøgsbeskrivelse}
+\section{Description of the experiment}
 The purpose of this experiment is to examine the oscillatory motion of a
 mechanical torsion pendulum. A torsion pendulum consists of a disc that can
 rotate around a fixed axis. A wire produces a restoring torque that opposes
@@ -34,7 +34,7 @@ and external forces. By measuring the angle of the pendulum as a function of
 time, we can analyze its motion and compare it with the theoretical model of
 harmonic and damped oscillations.
 
-\section{Forsøgsopstilling}
+\section{Experimental setup}
 The experimental setup consists of a round metal disc mounted on a rotary
 motion sensor at the top of a stand. A spring is connected to each side of
 the disc by a string. The strings are wrapped around the disc so that the
@@ -43,7 +43,7 @@ the setup and pulls a string, causing the disc to rotate. The motor applies
 an external force to the system, allowing us to investigate the disc's
 oscillations. The rotation sensor measures the angle of the disc as a
 function of time and transfers the measurements to a computer for analysis.
-\section{Forsøgsprocedure}
+\section{Experimental procedure}
 The experimental setup shown in Figures~\ref{fig:rlc-setup-overview}--\ref{fig:rlc-board-connections} was used to investigate both free and driven oscillations. During the measurements, one channel of the measurement unit recorded the amplified input voltage supplied to the circuit, while a second channel measured the voltage across a component, such as the resistor or capacitor, to observe the system's response. To examine driven oscillations, MATLAB was used to sweep through a range of driving frequencies. This made it possible to measure changes in amplitude and phase and to identify the resonant frequency. Additionally, the resistor, capacitor, and inductor values were changed to produce different damping regimes for comparison with the theoretical model.
 
 \begin{figure}[H]
@@ -296,7 +296,7 @@ circuit:
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf}
-    \caption{Measured voltage peak as a function of frequency for \(R=10\,\Omega\), \(L=4.7\,\mathrm{mH}\), and \(C=1\,\mathrm{\mu F}\).}
+    \caption{Measured voltage magnitude as a function of frequency for \(R=10\,\Omega\), \(L=4.7\,\mathrm{mH}\), and \(C=1\,\mathrm{\mu F}\).}
 \end{figure}
 \begin{figure}[htbp]
     \centering
@@ -304,31 +304,231 @@ circuit:
     \caption{Phase response of the driven RLC circuit for \(R=10\,\Omega\), measured using transient Bode analysis.}
 \end{figure}
 
-We also measured the forced response of the \(R=1000\,\Omega\) RLC circuit
-to compare underdamped and overdamped systems. For this setup, the
-frequency-dependent voltage values were:
+We also measured the forced response in the setup labelled
+\(R=1000\,\Omega\). In this CSV, Channel 1 is marked as a relative channel
+and Channel 2 as an absolute channel, so Channel 1 gives the measured
+voltage ratio and phase. The measured response has a pronounced peak and
+does not match the nominal capacitor-output model for \(R=1000\,\Omega\).
+The shape is better described by the inductor-output transfer function of a
+series RLC circuit:
+\begin{equation}
+    H_L(i\omega)
+    = \frac{V_L}{V_{\mathrm{in}}}
+    = \frac{-\omega^2LC}
+    {1-\omega^2LC+i\omega RC},
+    \qquad
+    |H_L(i\omega)|
+    = \frac{\omega^2LC}
+    {\sqrt{(1-\omega^2LC)^2+(\omega RC)^2}}.
+\end{equation}
+The model phase includes a fitted measurement offset,
+\(\varphi_{\mathrm{model}}=\arg(H_L)+\varphi_0\). The fitted effective
+resistance, gain, and phase offset are empirical fit parameters; in
+particular, the fitted resistance is not a measurement of the installed
+resistor.
+
+For comparison, the nominal capacitor-output theory follows from the
+forced-oscillator equation. With \(F_0=V_{\mathrm{in}}/(LC)\), the RLC
+parameters give
+\begin{equation}
+    H_C(i\omega)
+    = \frac{V_C}{V_{\mathrm{in}}}
+    = \frac{\omega_0^2}
+    {\omega_0^2-\omega^2+2i\zeta\omega_0\omega},
+    \qquad
+    \omega_0=\frac{1}{\sqrt{LC}},
+    \qquad
+    \zeta=\frac{R}{2}\sqrt{\frac{C}{L}}.
+\end{equation}
+This is the theoretical response for the nominal components, distinct from
+the empirical inductor-output fit shown in the figures.
 
 \begin{table}
     \centering
-    \begin{tabular}{|l|l|}
-        \hline
-        Calculated quantity & Value \\
-        \hline
-            Resistance \(R\) & \(1000\,\mathrm{\Omega}\) \\
-            Natural frequency \(f_0\) & \(2321.51\,\mathrm{Hz}\) \\
-            Angular frequency \(\omega_0\) & \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
-            Capacitor-voltage peak frequency \(f_{\mathrm{peak}}\) &
-            \(0\,\mathrm{Hz}\) (DC) \\
-            Capacitor voltage at peak \(V_{C,\mathrm{peak}}\) &
-            \(V_0\) \\
-        \hline
+    \small
+    \begin{tabular}{@{}p{3.4cm}p{6.5cm}p{3.7cm}@{}}
+        \toprule
+        Quantity & Relation & Value \\
+        \midrule
+        Nominal \(R,L,C\) & Values used for the nominal model &
+            \(1000\,\Omega,\ 4.7\,\mathrm{mH},\ 1\,\mathrm{\mu F}\) \\
+        Natural frequency \(f_0\) &
+            \(\displaystyle \frac{1}{2\pi\sqrt{LC}}\) &
+            \(2321.51\,\mathrm{Hz}\) \\
+        Natural angular frequency \(\omega_0\) &
+            \(\displaystyle \frac{1}{\sqrt{LC}}\) &
+            \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
+        Damping rate \(\alpha\) &
+            \(\displaystyle \frac{R}{2L}\) &
+            \(106382.98\,\mathrm{s^{-1}}\) \\
+        Damping ratio \(\zeta\) &
+            \(\displaystyle \frac{\alpha}{\omega_0}\) &
+            \(7.293\) (overdamped) \\
+        Capacitor-output peak &
+            \(\displaystyle f_{\mathrm{peak}},\ |H_C|_{\max}\) &
+            \(0\,\mathrm{Hz}\) (DC), \(1.000\) \\
+        Capacitor output at \(\omega_0\) &
+            \(\displaystyle |H_C(i\omega_0)|,\ \arg H_C(i\omega_0)\) &
+            \(0.06856,\ -90^\circ\) \\
+        \midrule
+        Fitted effective resistance \(R_{\mathrm{eff}}\) &
+            In the inductor-output fit &
+            \(36.9\,\Omega\) \\
+        Fitted gain and phase offset &
+            \(G,\ \varphi_0\) &
+            \(1.0852,\ -10.09^\circ\) \\
+        Magnitude fit quality &
+            \(R^2,\ \mathrm{NRMSE}\) &
+            \(0.968,\ 4.98\%\) \\
+        Phase fit residual &
+            Circular RMSE &
+            \(11.41^\circ\) \\
+        \bottomrule
     \end{tabular}
-    \caption{Forced-response values for the \(1000\,\Omega\) RLC circuit}
+    \caption{Nominal RLC theory and empirical inductor-output fit for the
+    measurement labelled \(R=1000\,\Omega\).}
     \label{tab:forced-response-theoretical-r1000}
 \end{table}
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf}
-    \caption{Measured voltage peak as a function of frequency for \(R=1000\,\Omega\), \(L=4.7\,\mathrm{mH}\), and \(C=1\,\mathrm{\mu F}\), obtained using transient Bode analysis of the RLC circuit.}
+    \caption{Measured transfer magnitude and fitted inductor-output RLC model for
+    the measurement labelled \(R=1000\,\Omega\). The fit uses
+    \(R_{\mathrm{eff}}=36.9\,\Omega\), \(G=1.0852\), and is empirical rather than
+    a measurement of the installed resistance.}
     \label{fig:forced-response-r1000}
+\end{figure}
+The network-analyzer CSV does not specify whether its voltage magnitudes are
+peak or RMS, so the figures show the measured ratio in \(\mathrm{V/V}\) and
+do not claim a peak or RMS voltage. The nominal \(R=1000\,\Omega\)
+capacitor-output theory is not used as a fit to these data because the
+measured response is inconsistent with that output. Instead, the plots show
+the fitted inductor-output model and its empirical calibration parameters.
+The phase response uses the same fitted inductor-output model and the same
+frequency points as the magnitude plot. Its fitted phase offset accounts for
+the analyzer's phase reference; the remaining circular phase RMSE is
+\(11.41^\circ\).
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_channel_comparison.pdf}
+    \caption{Measured phase and fitted inductor-output RLC model for the
+    measurement labelled \(R=1000\,\Omega\), using a fitted phase offset of
+    \(-10.09^\circ\).}
+    \label{fig:forced-response-phase-r1000}
+\end{figure}
+
+\subsection{Theoretical response to the measured frequency sweeps}
+The three sweep records are driven by sine waves swept from \(10\,\mathrm{Hz}\)
+to \(2.5\,\mathrm{kHz}\), \(5\,\mathrm{kHz}\), and \(10\,\mathrm{kHz}\),
+respectively. Channel 2 is used as the measured input
+\(V_{\mathrm{in}}(t)\), and Channel 1 as the capacitor voltage \(V_C(t)\).
+For \(R=10\,\Omega\), \(L=4.7\,\mathrm{mH}\), and
+\(C=1\,\mathrm{\mu F}\), the theoretical capacitor response follows
+\begin{equation}
+    LC\frac{d^2V_C}{dt^2}+RC\frac{dV_C}{dt}+V_C=V_{\mathrm{in}}(t),
+\end{equation}
+which is equivalent to the transfer function
+\begin{equation}
+    H_C(s)=\frac{V_C(s)}{V_{\mathrm{in}}(s)}
+    =\frac{1}{LCs^2+RCs+1},
+    \qquad
+    H_C(j\omega)=\frac{1}{1-\omega^2LC+j\omega RC}.
+\end{equation}
+The plotted theoretical time trace is calculated by numerically integrating
+this differential equation using the measured input, with linear
+interpolation between samples. Its initial state is estimated from the first
+\(5\%\) of the measured capacitor-voltage samples. The corresponding
+steady-state magnitude is
+\begin{equation}
+    |H_C(j\omega)|
+    =\frac{1}{\sqrt{(1-\omega^2LC)^2+(\omega RC)^2}}.
+\end{equation}
+The theoretical values for all three sweeps are:
+\begin{table}[H]
+    \centering
+    \small
+    \begin{tabular}{@{}lccc@{}}
+        \toprule
+        Quantity & \(10\,\mathrm{Hz}\)--\(2.5\,\mathrm{kHz}\) &
+        \(10\,\mathrm{Hz}\)--\(5\,\mathrm{kHz}\) &
+        \(10\,\mathrm{Hz}\)--\(10\,\mathrm{kHz}\) \\
+        \midrule
+        Resistance \(R\) & \(10\,\Omega\) & \(10\,\Omega\) & \(10\,\Omega\) \\
+        Inductance \(L\) & \(4.7\,\mathrm{mH}\) & \(4.7\,\mathrm{mH}\) &
+        \(4.7\,\mathrm{mH}\) \\
+        Capacitance \(C\) & \(1\,\mathrm{\mu F}\) & \(1\,\mathrm{\mu F}\) &
+        \(1\,\mathrm{\mu F}\) \\
+        Natural frequency \(f_0=1/(2\pi\sqrt{LC})\) &
+        \(2321.51\,\mathrm{Hz}\) & \(2321.51\,\mathrm{Hz}\) &
+        \(2321.51\,\mathrm{Hz}\) \\
+        Capacitor-voltage peak frequency
+        \(f_{\mathrm{peak}}=\frac{1}{2\pi}
+        \sqrt{\frac{1}{LC}-\frac{R^2}{2L^2}}\) &
+        \(2309.13\,\mathrm{Hz}\) & \(2309.13\,\mathrm{Hz}\) &
+        \(2309.13\,\mathrm{Hz}\) \\
+        Maximum capacitor gain \(|H_C|_{\max}\) &
+        \(6.874\,\mathrm{V/V}\) & \(6.874\,\mathrm{V/V}\) &
+        \(6.874\,\mathrm{V/V}\) \\
+        Damping ratio \(\zeta=\frac{R}{2}\sqrt{\frac{C}{L}}\) &
+        \(0.07293\) (underdamped) & \(0.07293\) (underdamped) &
+        \(0.07293\) (underdamped) \\
+        \bottomrule
+    \end{tabular}
+    \caption{Nominal theoretical values for the two measured frequency sweeps.}
+    \label{tab:forced-sweep-theory}
+\end{table}
+The model agreement is quantified by
+\begin{equation}
+    R^2=1-\frac{\sum_{k=1}^{N}(V_{C,\mathrm{meas},k}
+    -V_{C,\mathrm{theory},k})^2}
+    {\sum_{k=1}^{N}(V_{C,\mathrm{meas},k}
+    -\overline{V}_{C,\mathrm{meas}})^2},
+    \qquad
+    \mathrm{NRMSE}=100\frac{
+    \sqrt{\frac{1}{N}\sum_{k=1}^{N}
+    (V_{C,\mathrm{meas},k}-V_{C,\mathrm{theory},k})^2}}
+    {\max(V_{C,\mathrm{meas}})-\min(V_{C,\mathrm{meas}})}.
+\end{equation}
+\begin{table}[H]
+    \centering
+    \small
+    \begin{tabular}{@{}lcc@{}}
+        \toprule
+        Measurement & \(R^2\) & NRMSE \\
+        \midrule
+        \(10\,\mathrm{Hz}\)--\(2.5\,\mathrm{kHz}\) sweep &
+        \(-13.167\) & \(56.69\%\) \\
+        \(10\,\mathrm{Hz}\)--\(5\,\mathrm{kHz}\) sweep &
+        \(-4.734\) & \(40.70\%\) \\
+        \(10\,\mathrm{Hz}\)--\(10\,\mathrm{kHz}\) sweep &
+        \(0.489\) & \(10.25\%\) \\
+        \bottomrule
+    \end{tabular}
+    \caption{Agreement between the measured capacitor voltage and the
+    nominal time-domain model.}
+    \label{tab:forced-sweep-fit}
+\end{table}
+The negative \(R^2\) values show that the nominal model does not closely
+reproduce these measured sweeps; the theoretical curves are comparisons, not
+fits to the measured response.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_2_5kHz_R10_with_theory.pdf}
+    \caption{Measured voltages and nominal theoretical capacitor response
+    for the sweep ending at \(2.5\,\mathrm{kHz}\).}
+    \label{fig:forced-sweep-2500}
+\end{figure}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_5kHz_R10_with_theory.pdf}
+    \caption{Measured voltages and nominal theoretical capacitor response
+    for the sweep ending at \(5\,\mathrm{kHz}\).}
+    \label{fig:forced-sweep-5000}
+\end{figure}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz_R10_with_theory.pdf}
+    \caption{Measured voltages and nominal theoretical capacitor response
+    for the sweep ending at \(10\,\mathrm{kHz}\).}
+    \label{fig:forced-sweep-10000}
 \end{figure}
