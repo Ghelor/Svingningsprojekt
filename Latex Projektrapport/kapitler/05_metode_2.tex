@@ -24,7 +24,7 @@ capacitance satisfy:
 
 \textbf{Overdamping}
 
-\section{Forsøgsbeskrivelse}
+\section{Description of the experiment}
 The purpose of this experiment is to examine the oscillatory motion of a
 mechanical torsion pendulum. A torsion pendulum consists of a disc that can
 rotate around a fixed axis. A wire produces a restoring torque that opposes
@@ -34,7 +34,7 @@ and external forces. By measuring the angle of the pendulum as a function of
 time, we can analyze its motion and compare it with the theoretical model of
 harmonic and damped oscillations.
 
-\section{Forsøgsopstilling}
+\section{Experimental setup}
 The experimental setup consists of a round metal disc mounted on a rotary
 motion sensor at the top of a stand. A spring is connected to each side of
 the disc by a string. The strings are wrapped around the disc so that the
@@ -43,7 +43,7 @@ the setup and pulls a string, causing the disc to rotate. The motor applies
 an external force to the system, allowing us to investigate the disc's
 oscillations. The rotation sensor measures the angle of the disc as a
 function of time and transfers the measurements to a computer for analysis.
-\section{Forsøgsprocedure}
+\section{Experimental procedure}
 The experimental setup shown in Figures~\ref{fig:rlc-setup-overview}--\ref{fig:rlc-board-connections} was used to investigate both free and driven oscillations. During the measurements, one channel of the measurement unit recorded the amplified input voltage supplied to the circuit, while a second channel measured the voltage across a component, such as the resistor or capacitor, to observe the system's response. To examine driven oscillations, MATLAB was used to sweep through a range of driving frequencies. This made it possible to measure changes in amplitude and phase and to identify the resonant frequency. Additionally, the resistor, capacitor, and inductor values were changed to produce different damping regimes for comparison with the theoretical model.
 
 \begin{figure}[H]
@@ -296,7 +296,7 @@ circuit:
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf}
-    \caption{Measured voltage peak as a function of frequency for \(R=10\,\Omega\), \(L=4.7\,\mathrm{mH}\), and \(C=1\,\mathrm{\mu F}\).}
+    \caption{Measured voltage magnitude as a function of frequency for \(R=10\,\Omega\), \(L=4.7\,\mathrm{mH}\), and \(C=1\,\mathrm{\mu F}\).}
 \end{figure}
 \begin{figure}[htbp]
     \centering
@@ -329,6 +329,24 @@ frequency-dependent voltage values were:
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf}
-    \caption{Measured voltage peak as a function of frequency for \(R=1000\,\Omega\), \(L=4.7\,\mathrm{mH}\), and \(C=1\,\mathrm{\mu F}\), obtained using transient Bode analysis of the RLC circuit.}
+    \caption{Measured voltage magnitude for the nominal \(R=1000\,\Omega\) circuit, compared with the nominal theory and the selected \(R=100\,\Omega\) model.}
     \label{fig:forced-response-r1000}
+\end{figure}
+Among the two candidate resistances, \(100\,\Omega\) fits better than
+\(10\,\Omega\) (\(R^2\approx -1.67\), NRMSE \(\approx 45.1\%\), compared with
+\(R^2\approx -3.73\), NRMSE \(\approx 60.2\%\)). The fit is still poor, so
+\(100\,\Omega\) is only the selected comparison model and not a measurement
+of the installed resistor. The network-analyzer CSVs label these values
+\texttt{Magnitude (V)}, not dB, but do not specify peak versus RMS. The figures
+therefore show voltage magnitude in volts rather than claiming \(V_{C,\mathrm{peak}}\).
+The corresponding phase response is shown below with both the nominal theory
+and selected comparison model. The curves are compared with the same phase
+data as the magnitude plot. Both phase fits are poor: the nominal theory has
+\(R^2\approx -0.62\) and NRMSE \(\approx 55.4\%\), while the selected
+\(100\,\Omega\) model has \(R^2\approx -2.85\) and NRMSE \(\approx 85.5\%\).
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_channel_comparison.pdf}
+    \caption{Measured phase response with nominal RLC theory and the selected \(R=100\,\Omega\) comparison model for the \(R=1000\,\Omega\) measurement.}
+    \label{fig:forced-response-phase-r1000}
 \end{figure}

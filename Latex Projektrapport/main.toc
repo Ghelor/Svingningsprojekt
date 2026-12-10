@@ -1,0 +1,43 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
+\contentsline {chapter}{\numberline {2}Theory}{2}{chapter.2}%
+\contentsline {section}{\numberline {2.1}The General Harmonic Oscillation}{2}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Particular solution}{3}{subsection.2.1.1}%
+\contentsline {section}{\numberline {2.2}Harmonic oscillation in a torsion pendulum}{4}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Electrical Harmonic Oscillation in an RLC Circuit}{6}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Damped Oscillation}{8}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Underdamped Oscillation}{9}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Critical damping}{9}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}Overdamping}{9}{subsection.2.4.3}%
+\contentsline {section}{\numberline {2.5}Forced response}{9}{section.2.5}%
+\contentsline {chapter}{\numberline {3}Experiment 1: Torsion Pendulum}{11}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Description of the experiment}{11}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Experimental setup}{11}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Experimental procedure}{11}{section.3.3}%
+\contentsline {chapter}{\numberline {4}Experiment 2: Series RLC Oscillations}{12}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Damping}{12}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Description of the experiment}{12}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Experimental setup}{12}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Experimental procedure}{12}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Results}{13}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Underdamped response}{13}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Critical damping}{15}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}Overdamped response}{17}{subsection.4.5.3}%
+\contentsline {subsection}{\numberline {4.5.4}Forced-response frequency measurement}{19}{subsection.4.5.4}%
+\contentsline {chapter}{\numberline {5}Analogies}{22}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Question 1}{22}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Question 2}{22}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Differences between the systems}{22}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Similarities between the systems}{23}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Comparison at component level}{23}{subsection.5.2.3}%
+\contentsline {section}{\numberline {5.3}Question 3}{24}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Question 4}{24}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Question 5}{25}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Question 6}{26}{section.5.6}%
+\contentsline {chapter}{\numberline {6}konklusion}{27}{chapter.6}%
+\contentsline {chapter}{\numberline {A}List of signs}{31}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Group contract}{33}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Project schedule}{35}{appendix.C}%
+\contentsline {chapter}{\numberline {D}Declaration of the use of AI}{36}{appendix.D}%
+\contentsline {section}{\numberline {D.1}Author contrubtion list}{37}{appendix.D.1}%
+\contentsline {chapter}{\numberline {E}Matlab script code}{38}{appendix.E}%

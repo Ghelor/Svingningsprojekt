@@ -20,7 +20,9 @@ Paths are resolved relative to the script, and the exported PDFs are written to
 the OneDrive measurement folder.
 
 The script generates transient plots 17–23, the network-analyzer comparison
-plots 06 and 12–14, and the forced-response plots 10, 11, and 15. Transient
+plots 06 and 12–14, the forced-response plots 10, 11, and 15, and the four
+measurement plots `01_measured_sweep_signals_R10.pdf` and the three
+`*_without_theory.pdf` plots for the R = 10 and 1000 Ohm sweeps. Transient
 plots show the measured input, measured capacitor voltage, and theoretical
 model together, with fit details below the graph. The forced-response plots
 plot the channel marked `Relative: yes` in each CSV as exported, rather than

@@ -1,8 +1,8 @@
-PWD c:/Users/holge/OneDrive - Syddansk Universitet/Svingninger lokal/Svingningsprojekt/Latex Projektrapport
+PWD c:/Users/holge/Svingningsprojekt/Latex Projektrapport
 INPUT c:/texlive/2026/texmf.cnf
 INPUT c:/texlive/2026/texmf-dist/web2c/texmf.cnf
 INPUT c:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT c:/Users/holge/OneDrive - Syddansk Universitet/Svingninger lokal/Svingningsprojekt/Latex Projektrapport/main.tex
+INPUT c:/Users/holge/Svingningsprojekt/Latex Projektrapport/main.tex
 OUTPUT main.log
 INPUT c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
 INPUT c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
@@ -893,6 +893,12 @@ INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitu
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xtt.tfm
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_channel_comparison.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_channel_comparison.pdf
 INPUT ./kapitler/06_analogier.tex
 INPUT ./kapitler/06_analogier.tex
 OUTPUT kapitler/06_analogier.aux
@@ -907,7 +913,6 @@ INPUT ./kapitler/07_konklusion.tex
 INPUT kapitler/07_konklusion.tex
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Italic-tlf-t1.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-sc-t1.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xtt.tfm
 INPUT ./main.lof
 INPUT ./main.lof
 INPUT main.lof

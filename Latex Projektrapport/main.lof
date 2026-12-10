@@ -16,14 +16,15 @@
 \contentsline {figure}{\numberline {4.8}{\ignorespaces Measured transient overdamped response for \(R = 1000\,\mathrm {\Omega }\).}}{17}{figure.caption.14}%
 \contentsline {figure}{\numberline {4.9}{\ignorespaces Measured overdamped response for \(R = 150\,\mathrm {\Omega }\).}}{18}{figure.caption.15}%
 \contentsline {figure}{\numberline {4.10}{\ignorespaces Measured overdamped transient response for \(R = 200\,\mathrm {\Omega }\).}}{18}{figure.caption.16}%
-\contentsline {figure}{\numberline {4.11}{\ignorespaces Measured voltage peak as a function of frequency for \(R=10\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\).}}{19}{figure.caption.18}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Measured voltage magnitude as a function of frequency for \(R=10\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\).}}{19}{figure.caption.18}%
 \contentsline {figure}{\numberline {4.12}{\ignorespaces Phase response of the driven RLC circuit for \(R=10\,\Omega \), measured using transient Bode analysis.}}{20}{figure.caption.19}%
-\contentsline {figure}{\numberline {4.13}{\ignorespaces Measured voltage peak as a function of frequency for \(R=1000\,\Omega \), \(L=4.7\,\mathrm {mH}\), and \(C=1\,\mathrm {\mu F}\), obtained using transient Bode analysis of the RLC circuit.}}{21}{figure.caption.21}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Measured voltage magnitude for the nominal \(R=1000\,\Omega \) circuit, compared with the nominal theory and the selected \(R=100\,\Omega \) model.}}{20}{figure.caption.21}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Measured phase response with nominal RLC theory and the selected \(R=100\,\Omega \) comparison model for the \(R=1000\,\Omega \) measurement.}}{21}{figure.caption.22}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{34}{figure.caption.26}%
+\contentsline {figure}{\numberline {B.1}{\ignorespaces Signatures for the group contract}}{34}{figure.caption.27}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }

@@ -13,6 +13,9 @@ if ~isfolder(plotFolder)
     mkdir(plotFolder);
 end
 
+fprintf('Generating the four supplied measurement figures...\n');
+generateRequestedMeasurementFigures(dataFolder, plotFolder);
+
 set(groot, 'defaultFigureColor', 'w', ...
     'defaultAxesColor', 'w', 'defaultAxesXColor', 'k', ...
     'defaultAxesYColor', 'k', 'defaultAxesGridColor', [0.5 0.5 0.5], ...
@@ -370,15 +373,15 @@ end
 function generateForcedResponseFigures(dataFolder, plotFolder)
 plotForcedResponse(dataFolder, plotFolder, ...
     '1muF4,7mH10Ohmmåling Måling af frekvens.csv', ...
-    10, true, '10_bode_magnitude_R10_channel_comparison.pdf');
+    10, true, '10_bode_magnitude_R10_channel_comparison.pdf', false);
 plotForcedResponse(dataFolder, plotFolder, ...
     ['1muF4,7mH1000Ohmmåling nu med RCL i rækkefølge  ' ...
     'network med phase og vinkelfrekvens channel 2.csv'], ...
-    1000, false, '15_bode_magnitude_R1000_channel_comparison.pdf');
+    1000, false, '15_bode_magnitude_R1000_channel_comparison.pdf', true);
 end
 
 function plotForcedResponse(dataFolder, plotFolder, csvName, resistance, ...
-    plotPhase, outputName)
+    plotPhase, outputName, compareResistance)
 csvPath = fullfile(dataFolder, csvName);
 if ~isfile(csvPath)
     error('ForcedResponse:MissingCsv', ...
@@ -389,9 +392,9 @@ data = readtable(csvPath, 'FileType', 'text', ...
 frequencyColumn = find(contains(data.Properties.VariableNames, ...
     'Frequency', 'IgnoreCase', true), 1);
 channel1Column = find(contains(data.Properties.VariableNames, ...
-    'Channel 1 Magnitude', 'IgnoreCase', true), 1);
+    'Channel 1 Magnitude (V)', 'IgnoreCase', true), 1);
 channel2Column = find(contains(data.Properties.VariableNames, ...
-    'Channel 2 Magnitude', 'IgnoreCase', true), 1);
+    'Channel 2 Magnitude (V)', 'IgnoreCase', true), 1);
 phaseColumn = find(contains(data.Properties.VariableNames, ...
     'Phase', 'IgnoreCase', true), 1);
 if isempty(frequencyColumn) || isempty(channel1Column) || ...
@@ -454,10 +457,30 @@ omega = 2*pi*frequency;
 omega0 = 1/sqrt(inductance*capacitance);
 naturalFrequency = omega0/(2*pi);
 reactance = omega*inductance - 1./(omega*capacitance);
-impedanceMagnitude = sqrt(resistance^2 + reactance.^2);
-theoreticalGain = 1./(omega*capacitance.*impedanceMagnitude);
-theoreticalVoltage = inputVoltage .* theoreticalGain;
+theoreticalVoltageForResistance = @(candidateResistance) inputVoltage ./ ...
+    (omega*capacitance.*sqrt(candidateResistance.^2 + reactance.^2));
+theoreticalVoltage = theoreticalVoltageForResistance(resistance);
 [voltageR2, voltageNrmse] = fitStatistics(theoreticalVoltage, measuredVoltage);
+if compareResistance
+    resistanceOptions = [10 100];
+    candidateSse = zeros(size(resistanceOptions));
+    for candidateIndex = 1:numel(resistanceOptions)
+        candidateVoltage = theoreticalVoltageForResistance( ...
+            resistanceOptions(candidateIndex));
+        candidateSse(candidateIndex) = ...
+            sum((measuredVoltage - candidateVoltage).^2);
+        [candidateR2, candidateNrmse] = ...
+            fitStatistics(candidateVoltage, measuredVoltage);
+        fprintf('Candidate R = %g Ohm: R^2 = %.4f, NRMSE = %.2f%%\n', ...
+            resistanceOptions(candidateIndex), candidateR2, candidateNrmse);
+    end
+    [~, selectedIndex] = min(candidateSse);
+    comparisonResistance = resistanceOptions(selectedIndex);
+    comparisonVoltage = ...
+        theoreticalVoltageForResistance(comparisonResistance);
+    [comparisonR2, comparisonNrmse] = ...
+        fitStatistics(comparisonVoltage, measuredVoltage);
+end
 if naturalFrequency < frequency(1) || naturalFrequency > frequency(end)
     error('ForcedResponse:FrequencyOutsideData', ...
         'The measured frequency range in "%s" does not include f0.', csvPath);
@@ -465,26 +488,44 @@ end
 
 figure('Color', 'w');
 semilogx(frequency, measuredVoltage, 'b-', 'LineWidth', 1.8, ...
-    'DisplayName', 'Measured V_{C,peak}');
+    'DisplayName', 'Measured voltage magnitude (V)');
 hold on;
 semilogx(frequency, theoreticalVoltage, 'k--', 'LineWidth', 1.8, ...
-    'DisplayName', sprintf('RLC theory (R^2 = %.3f, NRMSE = %.1f%%)', ...
-    voltageR2, voltageNrmse));
+    'DisplayName', sprintf('Theory, R = %g Ohm (R^2 = %.3f, NRMSE = %.1f%%)', ...
+    resistance, voltageR2, voltageNrmse));
+if compareResistance
+    semilogx(frequency, comparisonVoltage, '--', 'Color', [0.85 0.33 0.1], ...
+        'LineWidth', 1.8, ...
+        'DisplayName', sprintf( ...
+        'Selected model, R = %g Ohm (R^2 = %.3f, NRMSE = %.1f%%)', ...
+        comparisonResistance, comparisonR2, comparisonNrmse));
+end
 xline(naturalFrequency, 'k:', sprintf('f_0 = %.1f Hz', naturalFrequency), ...
     'LabelVerticalAlignment', 'middle', 'HandleVisibility', 'off');
 grid on;
 xlabel('Frequency [Hz]');
-ylabel('Capacitor voltage V_{C,peak} [V]');
-title(sprintf('Forced response: R = %g Ohm, L = 4.7 mH, C = 1 uF', ...
-    resistance));
+ylabel('Capacitor voltage magnitude [V]');
+if compareResistance
+    title(sprintf(['Forced response: nominal R = %g Ohm, selected model ' ...
+        'R = %g Ohm, L = 4.7 mH, C = 1 uF'], ...
+        resistance, comparisonResistance));
+else
+    title(sprintf('Forced response: R = %g Ohm, L = 4.7 mH, C = 1 uF', ...
+        resistance));
+end
 legend('Location', 'best');
 set(gca, 'Color', 'w', 'XColor', 'k', 'YColor', 'k');
 exportgraphics(gcf, fullfile(plotFolder, outputName), ...
     'ContentType', 'vector');
-fprintf(['%s: R = %g Ohm, f0 = %.2f Hz, measured range = %.4f-%.4f V_peak, ' ...
+fprintf(['%s: R = %g Ohm, f0 = %.2f Hz, measured range = %.4f-%.4f V, ' ...
     'R^2 = %.4f, NRMSE = %.2f%%\n'], ...
     outputName, resistance, naturalFrequency, ...
     min(measuredVoltage), max(measuredVoltage), voltageR2, voltageNrmse);
+if compareResistance
+    fprintf(['Selected comparison R = %g Ohm: R^2 = %.4f, ' ...
+        'NRMSE = %.2f%%\n'], ...
+        comparisonResistance, comparisonR2, comparisonNrmse);
+end
 
 if plotPhase
     theoreticalPhase = (-pi/2 - atan2(reactance, resistance))*180/pi;
@@ -565,4 +606,192 @@ if measuredRange == 0
 else
     normalizedRmse = 100*sqrt(mean(residuals.^2))/measuredRange;
 end
+end
+
+function generateRequestedMeasurementFigures(dataFolder, plotFolder)
+sweepCsvNames = {
+    '1muF4,7mH10Ohmmåling nu med RCL i rækkefølge  sweep.csv'
+    ['1muF4,7mH10Ohmmåling nu med RCL i rækkefølge  ' ...
+    'sweep op til 5 Khz den anden var 2.5.csv']
+    };
+for csvIndex = 1:numel(sweepCsvNames)
+    plotRawMeasurement(dataFolder, plotFolder, sweepCsvNames{csvIndex});
+end
+
+plotMeasuredSweepSignals(dataFolder, plotFolder, ...
+    ['1muF4,7mH10Ohmmåling nu med RCL i rækkefølge  ' ...
+    'sweep op til 5 Khz den anden var 2.5.csv']);
+plotNetworkAnalyzerMeasurement(dataFolder, plotFolder, ...
+    ['1muF4,7mH1000Ohmmåling nu med RCL i rækkefølge  ' ...
+    'network med phase og vinkelfrekvens.csv']);
+end
+
+function plotRawMeasurement(dataFolder, plotFolder, csvName)
+csvPath = fullfile(dataFolder, csvName);
+[columnNames, values] = readMeasurementCsv(csvPath);
+if size(values, 2) ~= numel(columnNames) || size(values, 2) < 3
+    error('RCLReportPlots:InvalidMeasurementCsv', ...
+        'Expected a time column and at least two channels in "%s".', csvPath);
+end
+
+[~, fileName] = fileparts(csvName);
+time = values(:, 1);
+figure('Name', fileName, 'NumberTitle', 'off', 'Color', 'w');
+axesHandle = axes;
+plotMeasurementSeries(axesHandle, time, values, 2:size(values, 2), ...
+    columnNames);
+grid(axesHandle, 'on');
+xlabel(axesHandle, columnNames{1}, 'Interpreter', 'none');
+ylabel(axesHandle, 'Voltage (V)');
+title(axesHandle, 'R = 10 Ohm', 'Interpreter', 'none');
+styleMeasurementAxes(axesHandle);
+
+exportgraphics(gcf, fullfile(plotFolder, ...
+    [fileName '_without_theory.pdf']), 'ContentType', 'vector');
+end
+
+function plotMeasuredSweepSignals(dataFolder, plotFolder, csvName)
+csvPath = fullfile(dataFolder, csvName);
+[~, values] = readMeasurementCsv(csvPath);
+if size(values, 2) < 3
+    error('RCLReportPlots:InvalidMeasurementCsv', ...
+        'Expected time and two voltage channels in "%s".', csvPath);
+end
+
+time = values(:, 1);
+time = time - time(1);
+figure('Name', 'Measured Sweep Signals', 'NumberTitle', 'off', ...
+    'Color', 'w');
+plot(time, values(:, 2), 'DisplayName', 'Input Voltage');
+hold on;
+plot(time, values(:, 3), 'DisplayName', 'Capacitor Voltage');
+hold off;
+xlabel('Time [s]');
+ylabel('Voltage [V]');
+title('Measured Sweep Signals');
+grid on;
+legend('Location', 'best');
+styleMeasurementAxes(gca);
+exportgraphics(gcf, fullfile(plotFolder, ...
+    '01_measured_sweep_signals_R10.pdf'), 'ContentType', 'vector');
+end
+
+function plotNetworkAnalyzerMeasurement(dataFolder, plotFolder, csvName)
+csvPath = fullfile(dataFolder, csvName);
+[columnNames, values] = readMeasurementCsv(csvPath);
+if size(values, 2) < 4
+    error('RCLReportPlots:InvalidNetworkAnalyzerCsv', ...
+        'Expected frequency, two magnitudes, and phase in "%s".', csvPath);
+end
+
+validRows = isfinite(values(:, 1)) & values(:, 1) > 0 & ...
+    isfinite(values(:, 2)) & values(:, 2) > 0 & ...
+    isfinite(values(:, 3)) & values(:, 3) > 0 & ...
+    isfinite(values(:, 4));
+values = values(validRows, :);
+[frequency, sortOrder] = sort(values(:, 1));
+values = values(sortOrder, :);
+inductance = 4.7e-3;
+capacitance = 1e-6;
+resistance = 1000;
+omega0 = 1/sqrt(inductance*capacitance);
+dampingRatio = resistance/2*sqrt(capacitance/inductance);
+omega = 2*pi*frequency;
+theoreticalPhase = atan2d( ...
+    2*dampingRatio*omega0.*omega, omega0^2 - omega.^2);
+
+figure('Name', 'R = 1000 Ohm network measurement', ...
+    'NumberTitle', 'off', 'Color', 'w');
+layout = tiledlayout(2, 1);
+magnitudeAxes = nexttile(layout);
+plotMeasurementSeries(magnitudeAxes, frequency, values, [2 3], ...
+    columnNames);
+grid(magnitudeAxes, 'on');
+xlabel(magnitudeAxes, columnNames{1}, 'Interpreter', 'none');
+ylabel(magnitudeAxes, 'Magnitude (V)');
+title(magnitudeAxes, 'Magnitude');
+styleMeasurementAxes(magnitudeAxes);
+
+phaseAxes = nexttile(layout);
+plot(phaseAxes, frequency, values(:, 4), '-.', ...
+    'Marker', '.', 'MarkerSize', 5, ...
+    'DisplayName', columnNames{4});
+hold(phaseAxes, 'on');
+plot(phaseAxes, frequency, theoreticalPhase, '--', ...
+    'Color', [0.8 0.1 0.65], 'LineWidth', 2.2, ...
+    'DisplayName', 'Theory (R = 1000 Ohm)');
+hold(phaseAxes, 'off');
+grid(phaseAxes, 'on');
+xlabel(phaseAxes, columnNames{1}, 'Interpreter', 'none');
+ylabel(phaseAxes, 'Phase (deg)');
+title(phaseAxes, 'Phase');
+legend(phaseAxes, 'show', 'Interpreter', 'none', 'Location', 'best');
+styleMeasurementAxes(phaseAxes);
+
+layoutTitle = title(layout, ...
+    'R = 1000 Ohm, L = 4.7 mH, C = 1 uF', 'Interpreter', 'none');
+set(layoutTitle, 'Color', 'k');
+[~, fileName] = fileparts(csvName);
+exportgraphics(gcf, fullfile(plotFolder, ...
+    [fileName '_without_theory.pdf']), 'ContentType', 'vector');
+end
+
+function [columnNames, values] = readMeasurementCsv(csvPath)
+if ~isfile(csvPath)
+    error('RCLReportPlots:MissingMeasurementCsv', ...
+        'Could not find measurement data: %s', csvPath);
+end
+fileId = fopen(csvPath, 'r');
+if fileId < 0
+    error('RCLReportPlots:UnreadableMeasurementCsv', ...
+        'Could not open measurement data: %s', csvPath);
+end
+fileCleanup = onCleanup(@() fclose(fileId));
+headerLineNumber = 0;
+headerLine = '';
+while true
+    line = fgetl(fileId);
+    if ~ischar(line)
+        break;
+    end
+    line = strtrim(line);
+    if ~isempty(line) && ~startsWith(line, '#')
+        headerLine = line;
+        break;
+    end
+    headerLineNumber = headerLineNumber + 1;
+end
+clear fileCleanup;
+if isempty(headerLine)
+    error('RCLReportPlots:MissingMeasurementHeader', ...
+        'Could not find a column header in "%s".', csvPath);
+end
+
+columnNames = strtrim(strsplit(headerLine, ','));
+values = readmatrix(csvPath, 'NumHeaderLines', headerLineNumber);
+if isempty(values) || size(values, 2) ~= numel(columnNames)
+    error('RCLReportPlots:InvalidMeasurementCsv', ...
+        'Unexpected number of data columns in "%s".', csvPath);
+end
+end
+
+function plotMeasurementSeries(axesHandle, x, values, columns, columnNames)
+hold(axesHandle, 'on');
+for column = columns
+    validRows = isfinite(x) & isfinite(values(:, column));
+    plot(axesHandle, x(validRows), values(validRows, column), ...
+        '-.', 'Marker', '.', 'MarkerSize', 5, ...
+        'DisplayName', columnNames{column});
+end
+hold(axesHandle, 'off');
+legend(axesHandle, 'show', 'Interpreter', 'none', 'Location', 'best');
+end
+
+function styleMeasurementAxes(axesHandle)
+set(axesHandle, 'Color', 'w', 'XColor', 'k', 'YColor', 'k', ...
+    'GridColor', [0.5 0.5 0.5]);
+set([axesHandle.XLabel, axesHandle.YLabel, axesHandle.Title], ...
+    'Color', 'k');
+legendHandles = findobj(ancestor(axesHandle, 'figure'), 'Type', 'legend');
+set(legendHandles, 'Color', 'w', 'TextColor', 'k', 'EdgeColor', 'k');
 end
