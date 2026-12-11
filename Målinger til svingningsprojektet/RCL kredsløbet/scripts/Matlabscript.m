@@ -1,4 +1,4 @@
-% Generate the report figures for the RLC experiment.
+% Generate the report figures for the RCL experiment.
 % Run this file from any folder; paths are resolved relative to this script.
 
 scriptFolder = fileparts(mfilename('fullpath'));
@@ -244,7 +244,7 @@ semilogx(frequency, channel1, 'b-', 'LineWidth', 1.8, ...
     'DisplayName', 'Channel 1 measured (response)');
 hold on;
 semilogx(frequency, outputTheory, 'k--', 'LineWidth', 1.8, ...
-    'DisplayName', sprintf('RLC theory (R^2 = %.3f, NRMSE = %.1f%%)', ...
+    'DisplayName', sprintf('RCL theory (R^2 = %.3f, NRMSE = %.1f%%)', ...
     rSquared, normalizedRmse));
 grid on;
 xlabel('Frequency [Hz]');

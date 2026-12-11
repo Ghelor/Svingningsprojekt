@@ -1,4 +1,4 @@
-% Fit theoretical RLC models to the measured free-transient responses.
+% Fit theoretical RCL models to the measured free-transient responses.
 scriptFolder = fileparts(mfilename('fullpath'));
 projectFolder = fileparts(scriptFolder);
 dataFolder = fullfile(projectFolder, 'data');

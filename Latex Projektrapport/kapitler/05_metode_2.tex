@@ -1,10 +1,10 @@
-\chapter{Experiment 2: Series RLC Oscillations}
+\chapter{Experiment 2: Series RCL Oscillations}
 
 
 
 \section{Damping}
 
-The oscillations of an RLC circuit can be divided into three main groups,
+The oscillations of an RCL circuit can be divided into three main groups,
 depending on the damping.
 
 
@@ -51,13 +51,13 @@ The experimental setup shown in Figures~\ref{fig:rlc-setup-overview}--\ref{fig:r
     \begin{minipage}[t]{0.32\linewidth}
         \centering
         \includegraphics[width=\linewidth]{rlc-measurement-setup-overview.jpeg}
-        \caption{Overview of the Digilent measurement unit and RLC circuit board.}
+        \caption{Overview of the Digilent measurement unit and RCL circuit board.}
         \label{fig:rlc-setup-overview}
     \end{minipage}\hfill
     \begin{minipage}[t]{0.32\linewidth}
         \centering
         \includegraphics[width=\linewidth]{rlc-board-overview.jpeg}
-        \caption{Closer view of the RLC circuit board and measurement unit.}
+        \caption{Closer view of the RCL circuit board and measurement unit.}
         \label{fig:rlc-board-overview}
     \end{minipage}\hfill
     \begin{minipage}[t]{0.32\linewidth}
@@ -71,8 +71,6 @@ The experimental setup shown in Figures~\ref{fig:rlc-setup-overview}--\ref{fig:r
 % TODO: Add the electrical components used in the experiment.
 
 \section{Results}
-
-
 We measured and collected data for the RLC circuit's different damping
 regimes and transient responses. For the initial measurements, we kept the
 capacitance and inductance constant at \(C = 1\,\mathrm{\mu F}\) and
@@ -186,7 +184,7 @@ these component values as:
         \((A+Bt)\mathrm{e}^{-14586.50t}\) \\
         \hline
     \end{tabular}
-    \caption{Parameter values for critically damped RLC circuits}
+    \caption{Parameter values for critically damped RCL circuits}
     \label{tab:critical-transient}
 \end{table}
 
@@ -227,7 +225,7 @@ these component values as:
         \(A\mathrm{e}^{-975.21t}+B\mathrm{e}^{-218173.72t}\) \\
         \hline
     \end{tabular}
-    \caption{Overdamped parameters for transient responses in RLC circuits}
+    \caption{Overdamped parameters for transient responses in RCL circuits}
     \label{tab:overdamped}
 \end{table}
 
@@ -331,7 +329,7 @@ with frequency and vice versa. The phase is
             Damping ratio \(\zeta\) & \(0.07293\) \\
         \hline
     \end{tabular}
-    \caption{Forced-response values for the \(10\,\Omega\) RLC circuit}
+    \caption{Forced-response values for the \(10\,\Omega\) RCL circuit}
     \label{tab:forced-response-theoretical}
 \end{table}
 
@@ -379,7 +377,7 @@ with frequency and vice versa. The phase is
 For the measurement labelled \(R=1000\,\Omega\), Channel 1 is relative and
 Channel 2 is absolute. The measured response therefore represents the
 inductor voltage relative to the input, not the capacitor-output transfer
-function. The corresponding series-RLC transfer function is
+function. The corresponding series-RCL transfer function is
 \begin{equation}
     H_L(s)=\frac{V_L(s)}{V_{\mathrm{in}}(s)}
     =\frac{LCs^2}{LCs^2+RCs+1},
@@ -452,7 +450,7 @@ For \(R=10\,\Omega\), \(L=4.7\,\mathrm{mH}\), and
     LC\frac{\mathrm{d}^2V_C}{\mathrm{d}t^2}
     +RC\frac{\mathrm{d}V_C}{\mathrm{d}t}+V_C=V_{\mathrm{in}}(t),
 \end{equation}
-which is equivalent to the transfer function
+Which is equivalent to the transfer function
 \begin{equation}
     H_C(s)=\frac{V_C(s)}{V_{\mathrm{in}}(s)}
     =\frac{1}{LCs^2+RCs+1},
@@ -497,7 +495,11 @@ The model agreement is quantified by
     nominal and optimal time-domain models for the selected sweep.}
     \label{tab:forced-sweep-fit}
 \end{table}
-
+The nominal model does not reproduce the two shorter sweeps closely. The
+resistance fit improves the comparison, but the negative fitted \(R^2\) values
+show that those records are still not described well by a single linear
+series-RLC model. The 10 kHz sweep agrees substantially better with the
+nominal model and gives a good fitted-model agreement.
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_frequency_response_R10_measured.pdf}

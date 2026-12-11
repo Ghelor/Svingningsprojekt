@@ -1,4 +1,4 @@
-# RLC measurement files
+# RCL measurement files
 
 - `data/` contains the CSV measurements and native `.dwf3work` measurement sessions.
 - `scripts/` contains the MATLAB analysis scripts and a Python plotting script.

@@ -47,6 +47,34 @@ Equation~\eqref{eq:generalsecond}.
 	\end{gathered}
 \end{equation}
 
+The roots of the characteristic equation determine the homogeneous
+response. The general solution for each damping regime is:
+\begin{itemize}
+	\item For an underdamped system, \(\zeta<1\), the roots and solution are
+	\[
+		r_{1,2}=-\zeta\omega_0\pm i\omega_{\mathrm d},
+		\qquad
+		\omega_{\mathrm d}=\omega_0\sqrt{1-\zeta^2},
+	\]
+	\[
+		x_{\mathrm h}(t)=e^{-\zeta\omega_0t}
+		\left(A\cos(\omega_{\mathrm d}t)+B\sin(\omega_{\mathrm d}t)\right).
+	\]
+	\item For critical damping, \(\zeta=1\), there is a repeated root
+	\(r_1=r_2=-\omega_0\), giving
+	\[
+		x_{\mathrm h}(t)=(A+Bt)e^{-\omega_0t}.
+	\]
+	\item For an overdamped system, \(\zeta>1\), the roots are real and
+	distinct:
+	\[
+		r_{1,2}=-\zeta\omega_0\pm\omega_0\sqrt{\zeta^2-1},
+		\qquad
+		x_{\mathrm h}(t)=Ae^{r_1t}+Be^{r_2t}.
+	\]
+\end{itemize}
+The constants \(A\) and \(B\) are determined by the initial conditions.
+
 \subsection{Particular solution}
 
 For a sinusoidal driving force, the equation of motion is
@@ -676,9 +704,9 @@ KOMPLEKSE KONJUGAT??
     -2\gamma\cdot\omega\cdot\omega_0\cdot\ii\right)
 \]
 
-\section{Electrical Harmonic Oscillation in an RLC Circuit}
+\section{Electrical Harmonic Oscillation in an RCL Circuit}
 
-An RLC circuit consists of three components, as shown in
+An RCL circuit consists of three components, as shown in
 Figure~\ref{fig:screenshot002}:
 \begin{figure}
 	\centering
@@ -778,7 +806,7 @@ We can use the quadratic formula to find the roots:
 \section{Damped Oscillation}
 
 
-The motion of an RLC circuit can be classified into three types of
+The motion of an RCL circuit can be classified into three types of
 oscillation, depending on the system's damping. These types are determined
 by the roots of the characteristic equation and the values of the
 parameters\footcite{physicsbootcamp_damping_resistance}:
@@ -816,7 +844,7 @@ whereas \(\tau_{\mathrm d}\) is the time for the envelope to fall to
 
 
 \subsection{Critical damping}
-With critical damping, the response of the RLC circuit decays
+With critical damping, the response of the RCL circuit decays
 exponentially, as shown in Figure~\ref{fig:dampingfigur}.
 
 
@@ -850,11 +878,12 @@ homogeneous solution to the second-order differential equation
 \section{Forced response}  \label{sec:forced_response}
 
 The particular solution depends on the driving signal supplied by the
-voltage source. For a sinusoidal voltage source,
-\begin{equation}
-	V_s(t)=V_0\sin(\omega t),
-\end{equation}
-the equation derived in Equation~\eqref{eq:rigtigandenordens} becomes
+voltage source. For a DC signal, \(V_s\) is constant in time. Since the
+inhomogeneous term is then a polynomial of degree zero, the particular
+solution is also a constant, \(V_p=A\).
+
+For the driven oscillation in the RLC circuit, we use the equation derived
+earlier in Equation~\eqref{eq:rigtigandenordens}:
 \begin{equation}
 	\frac{d^2 V_c}{dt^2}+2\zeta\omega_0\frac{dV_c}{dt}+\omega_0^2V_c
 	=\frac{V_0}{LC}\sin(\omega t).
