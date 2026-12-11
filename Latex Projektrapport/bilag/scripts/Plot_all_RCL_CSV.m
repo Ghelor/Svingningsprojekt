@@ -1,4 +1,4 @@
-% Plot every CSV measurement and overlay an RLC model when its values are known.
+% Plot every CSV measurement and overlay an RCL model when its values are known.
 scriptFolder = fileparts(mfilename('fullpath'));
 projectFolder = fileparts(scriptFolder);
 set(groot, 'defaultFigureColor', 'w', ...
