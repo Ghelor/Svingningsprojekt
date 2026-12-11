@@ -27,13 +27,12 @@ the suffix `_with_theory.pdf`. The other measurement plots include
 `01_measured_sweep_signals_R10.pdf` and the network-analyzer measurement plot
 without a theoretical overlay. Transient plots show the measured input,
 measured capacitor voltage, and theoretical model together, with fit details
-below the graph. The forced-response plots
-use the channel marked `Relative: yes` directly as the measured transfer
-ratio. The R = 10 Ohm plot compares this with the capacitor-output theory; the
-measurement labelled R = 1000 Ohm is instead shown with an empirical
-inductor-output fit because its response does not match the nominal
-capacitor-output model. The latter fit parameters are not measurements of the
-installed components. The CSVs do not identify whether absolute magnitudes
+below the graph. The forced-response plots use the channel marked `Relative: yes` directly as
+the measured transfer ratio. The R = 10 Ohm plot compares this with the
+capacitor-output particular solution. The measurement labelled R = 1000 Ohm
+uses the analytical inductor-output transfer function because the measured
+channel is the voltage across the inductor. No resistance is optimized to
+improve agreement with the measurements. The CSVs do not identify whether absolute magnitudes
 are peak or RMS, so no peak/RMS conversion is applied. The PDF names and
 `plots/` paths match the references in the LaTeX and Typst reports.
 
@@ -44,10 +43,9 @@ one-off analyses:
 - `Plot_RCL_NetworkAnalyzer_Theory.m` generates supplementary network-analyzer
   comparisons for R = 10 and 0 Ohm.
 - `Plot_RCL_Forced_Response.m` generates the R = 10 Ohm capacitor-response
-  plots and the R = 1000 Ohm-labelled measurement's inductor-output fit plots.
-  The latter fit uses the relative channel directly and reports its effective
-  resistance, gain, phase offset, and fit statistics; these are empirical fit
-  parameters, not measurements of the installed components.
+  plots and the R = 1000 Ohm-labelled measurement's analytical
+  inductor-output plots. It uses the measured resistance and reports the
+  model-versus-measurement statistics without optimizing a fit parameter.
 - `Plot_all_RCL_CSV.m` plots all CSV measurements and overlays a theoretical
   response when the circuit values can be identified from the filename.
 - `Plot_all_RCL_CSV_Without_Theory.m` plots all CSV measurements without theory.

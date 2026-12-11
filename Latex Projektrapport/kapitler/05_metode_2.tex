@@ -279,8 +279,14 @@ In the forced-response equation, \(f_0\) denotes the amplitude of the
 driving oscillation, not the natural frequency. With this notation, the
 complex response amplitude is
 \begin{equation}
-    Z_0=\frac{f_0}{
-    \sqrt{\omega_0^2-\omega^2+2\zeta j\omega\omega_0}}.
+    Z_0(\omega)=\frac{f_0}{
+    \omega_0^2-\omega^2+2i\zeta\omega_0\omega}.
+\end{equation}
+The real particular solution is consequently
+\begin{equation}
+    z_{\mathrm p}(t,\omega)
+    =\lvert Z_0(\omega)\rvert
+    \cos\left(\omega t+\arg Z_0(\omega)\right).
 \end{equation}
 At the natural frequency, the impedance magnitude is equal to \(R\). For
 \(R=10\,\Omega\), \(C=1\,\mathrm{\mu F}\), and
@@ -301,11 +307,21 @@ The peak frequency is therefore
     \sqrt{\frac{1}{LC}-\frac{R^2}{2L^2}}.
 \end{equation}
 
-The forced-response voltage is \(V_C(t)=|Z_0|\cos(\omega t+\varphi)\). In a
-Bode analysis, the phase is
+The forced-response voltage is
+\(V_C(t)=|Z_0(\omega)|\cos(\omega t+\varphi)\). In a Bode analysis, the
+phase is
 \begin{equation}
-    \varphi=\arg Z(\omega).
+    \varphi=\arg Z_0(\omega).
 \end{equation}
+
+For the frequency-response measurements, the theoretical curve is the
+analytical particular solution above; it is not replaced by an empirical
+curve. The measured resistance, inductance, and capacitance are used as the
+model parameters, while the measured input voltage determines \(V_0\) and
+therefore \(f_0=V_0/(LC)\). The coefficients \(A\) and \(B\) in the
+transient-response solutions are fitted separately, as described by the
+homogeneous and particular solutions in the theory. No resistance is
+optimized to make a graph agree better with the measurements.
 
 \begin{table}[H]
     \centering
@@ -328,11 +344,29 @@ Bode analysis, the phase is
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{@{}lcc@{}}
+    \begin{tabular}{@{}lp{5.2cm}p{5.2cm}@{}}
         \toprule
-        Quantity & Magnitude response & Phase response \\
+            Quantity & Magnitude graph & Phase graph \\
         \midrule
         Measured resistance & \(10\,\Omega\) & \(10\,\Omega\) \\
+            Component values & \(L=4.7\,\mathrm{mH}\),
+            \(C=1\,\mathrm{\mu F}\) &
+            \(L=4.7\,\mathrm{mH}\),
+            \(C=1\,\mathrm{\mu F}\) \\
+            Damping ratio & \(\zeta=0.07293\) &
+            \(\zeta=0.07293\) \\
+            Forcing amplitude & \(f_0=V_0/(LC)\) &
+            \(f_0=V_0/(LC)\) \\
+            Complex amplitude &
+            \(\displaystyle Z_0(\omega)=
+            \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) &
+            \(\displaystyle Z_0(\omega)=
+            \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) \\
+            Particular solution &
+            \(\displaystyle z_{\mathrm p}(t,\omega)=
+            |Z_0|\cos(\omega t+\varphi)\) &
+            \(\displaystyle z_{\mathrm p}(t,\omega)=
+            |Z_0|\cos(\omega t+\varphi)\) \\
         Model error & \(R^2=-1.219,\ \mathrm{NRMSE}=44.35\%\) &
         \(R^2=0.899,\ \mathrm{NRMSE}=13.30\%\) \\
         \bottomrule
@@ -346,20 +380,20 @@ Bode analysis, the phase is
     \begin{subfigure}[t]{0.49\linewidth}
         \centering
         \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_measured_resistance.pdf}
-        \caption{Measured magnitude with the model using the measured
-        resistance. Vertical lines mark \(f_n\) and
+        \caption{Measured magnitude with the analytical particular solution.
+        Vertical lines mark \(f_n\) and
         \(f_{\mathrm{peak}}\).}
         \label{fig:forced-response-r10-magnitude}
     \end{subfigure}\hfill
     \begin{subfigure}[t]{0.49\linewidth}
         \centering
         \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_measured_resistance.pdf}
-        \caption{Measured phase with the model using the measured resistance.
+        \caption{Measured phase with the analytical particular solution.
         Vertical lines mark \(f_n\) and \(f_{\mathrm{peak}}\).}
         \label{fig:forced-response-r10-phase}
     \end{subfigure}
     \caption{Bode analysis for the \(R=10\,\Omega\) forced response.
-    The model using \(R=10\,\Omega\) has \(R^2=-1.219\) and
+    The analytical model using \(R=10\,\Omega\) has \(R^2=-1.219\) and
     \(\mathrm{NRMSE}=44.35\%\) for the magnitude response. For the phase
     response, the same model has \(R^2=0.899\) and
     \(\mathrm{NRMSE}=13.30\%\).}
@@ -387,14 +421,36 @@ The model uses the measured resistance of \(1000\,\Omega\).
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{@{}ll@{}}
+    \begin{tabular}{@{}lp{5.2cm}p{5.2cm}@{}}
         \toprule
-        Quantity & Measured-resistance model \\
+            Quantity & Magnitude graph & Phase graph \\
         \midrule
-        Resistance & \(1000\,\Omega\) \\
+            Resistance & \(1000\,\Omega\) & \(1000\,\Omega\) \\
+            Component values & \(L=4.7\,\mathrm{mH}\),
+                \(C=1\,\mathrm{\mu F}\) &
+                \(L=4.7\,\mathrm{mH}\),
+                \(C=1\,\mathrm{\mu F}\) \\
+                Damping ratio & \(\zeta=7.293\) & \(\zeta=7.293\) \\
+            Complex amplitude &
+            \(\displaystyle Z_0(\omega)=
+                \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) &
+                \(\displaystyle Z_0(\omega)=
+                \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) \\
+            Particular solution &
+            \(\displaystyle z_{\mathrm p}(t,\omega)=
+                |Z_0|\cos(\omega t+\varphi)\) &
+                \(\displaystyle z_{\mathrm p}(t,\omega)=
+                |Z_0|\cos(\omega t+\varphi)\) \\
+            Inductor-output transfer &
+            \(\displaystyle H_L(j\omega)=
+                \frac{j\omega L}{R+j\omega L+(j\omega C)^{-1}}\) &
+                \(\displaystyle H_L(j\omega)=
+                \frac{j\omega L}{R+j\omega L+(j\omega C)^{-1}}\) \\
         Magnitude error &
-        \(R^2=-1.682,\ \mathrm{NRMSE}=45.27\%\) \\
-        Phase error & \(\mathrm{RMSE}=55.54^\circ\) \\
+            \(R^2=-1.682,\ \mathrm{NRMSE}=45.27\%\) &
+            \(\mathrm{not\ applicable}\) \\
+            Phase error & \(\mathrm{not\ applicable}\) &
+            \(\mathrm{RMSE}=55.54^\circ\) \\
         \bottomrule
     \end{tabular}
     \caption{Measured-resistance model parameters for the
@@ -406,19 +462,19 @@ The model uses the measured resistance of \(1000\,\Omega\).
     \begin{subfigure}[t]{0.49\linewidth}
         \centering
         \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_measured_resistance.pdf}
-        \caption{Measured magnitude with the model using the measured
-        resistance. The vertical line marks \(f_n\).}
+        \caption{Measured magnitude with the analytical particular solution.
+        The vertical line marks \(f_n\).}
         \label{fig:forced-response-r1000-magnitude}
     \end{subfigure}\hfill
     \begin{subfigure}[t]{0.49\linewidth}
         \centering
         \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_measured_resistance.pdf}
-        \caption{Measured phase with the model using the measured resistance.
+        \caption{Measured phase with the analytical particular solution.
         The vertical line marks \(f_n\).}
         \label{fig:forced-response-r1000-phase}
     \end{subfigure}
     \caption{Bode analysis of the overdamped \(R=1000\,\Omega\) response.
-    The model using \(R=1000\,\Omega\) has \(R^2=-1.682\) and
+    The analytical model using \(R=1000\,\Omega\) has \(R^2=-1.682\) and
     \(\mathrm{NRMSE}=45.27\%\) for the magnitude response and
     \(\mathrm{RMSE}=55.54^\circ\) for the phase response.}
     \label{fig:forced-response-r1000}
