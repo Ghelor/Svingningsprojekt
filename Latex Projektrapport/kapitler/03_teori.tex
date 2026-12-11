@@ -49,230 +49,631 @@ Equation~\eqref{eq:generalsecond}.
 
 \subsection{Particular solution}
 
-When a system is driven, its response consists of a transient response and
-a steady-state response. The transient response decays over time, while the
-steady-state response is sustained by the driving force. The frequency and
-phase of the driving force affect the resulting oscillation.
-
-For a sinusoidal driving force, the second-order differential equation is:
-
+For a sinusoidal driving force, the equation of motion is
 \begin{equation}
-    \frac{d^2x}{dt^2}+2\zeta \omega_0 \frac{dx}{dt} + \omega_0^2 x = f_0*cos(\omega t )
+	\frac{d^2x}{dt^2}+2\zeta\omega_0\frac{dx}{dt}+\omega_0^2x
+	=f_0\cos(\omega t).
 \end{equation}
-The particular solution can be expressed as:
 
+The response consists of a transient solution and a steady-state particular
+solution. To find the particular solution, the real driving force is
+represented by the complex function
 \begin{equation}
-    f(t)=f_0 e^{i\omega t}
+	f(t)=f_0e^{i\omega t}.
 \end{equation}
-After rearranging the terms and making a substitution, the particular
-solution to the second-order differential equation can be written as:
-
+The corresponding complex particular solution is assumed to have the form
 \begin{equation}
-    Z_0 = \frac{f_0}{\omega_0^2-\omega^2 + 2i\zeta\omega_0\omega}
+	z(t)=Z_0e^{i\omega t},
 \end{equation}
-Here, \(Z_0=|Z_0|e^{i\varphi}\), where \(\varphi\) is the phase shift of
-the driven oscillation.
+where \(Z_0\) is a complex amplitude. Differentiation gives
+\begin{equation}
+	\dot{z}(t)=i\omega Z_0e^{i\omega t},
+	\qquad
+	\ddot{z}(t)=-\omega^2Z_0e^{i\omega t}.
+\end{equation}
+Substitution into the differential equation gives
+\begin{equation}
+	\left(\omega_0^2-\omega^2+2i\zeta\omega_0\omega\right)Z_0e^{i\omega t}
+	=f_0e^{i\omega t},
+\end{equation}
+and hence
+\begin{equation}
+	Z_0=\frac{f_0}{\omega_0^2-\omega^2
+		+2i\zeta\omega_0\omega}.
+\end{equation}
 
-
-We can find \(\varphi\) by taking the argument:
-\(\varphi=\arg(Z_0)\).
-
-The particular solution depends on the phase \(\varphi\) and the driving
-frequency \(\Omega\).
-
-The particular solution depends on the damping factor, as well as the
-amplitude (\(A\)) and phase (\(\varphi\)) of the driven oscillation.
-
-The phase can be found from
-\[
-	\varphi=\tan^{-1}\left(
-	\frac{2\omega\omega_0\zeta}{\omega_0^2-\omega^2}
+Writing the complex amplitude as
+\begin{equation}
+	Z_0=|Z_0|e^{i\varphi},
+\end{equation}
+the amplitude and phase shift are
+\begin{equation}
+	|Z_0|=\frac{f_0}{\sqrt{(\omega_0^2-\omega^2)^2
+		+(2\zeta\omega_0\omega)^2}}
+\end{equation}
+and
+\begin{equation}
+	\varphi=\arg(Z_0)=\tan^{-1}\left(
+	\frac{2\zeta\omega_0\omega}{\omega_0^2-\omega^2}
 	\right).
-\]
-
-One important frequency for a driven oscillating system is the resonance
-frequency\footcite{wikipedia_resonance}. In this model it is
+\end{equation}
+The real particular solution is therefore
 \begin{equation}
-	\omega_r=\omega_0\sqrt{1-2\zeta^2}.
+	x_{\mathrm{p}}(t)=|Z_0|\cos(\omega t+\varphi).
 \end{equation}
 
-Using the formula for the particular solution, the general solution to the
-differential equation is:
-
+The roots of the homogeneous equation are
 \begin{equation}
-    A(t)=A_0 \frac{1}{\Omega}
+	r_{1,2}=-\zeta\omega_0\pm\sqrt{\zeta^2\omega_0^2-\omega_0^2},
+\end{equation}
+so the general solution is
+\begin{equation}
+	x(t)=C_1e^{r_1t}+C_2e^{r_2t}
+	+|Z_0|\cos(\omega t+\varphi).
 \end{equation}
 
+The resonance frequency of the damped system is
+\begin{equation}
+	\omega_r=\omega_0\sqrt{1-2\zeta^2},
+\end{equation}
+which exists when \(\zeta<1/\sqrt{2}\).\footcite{wikipedia_resonance}
 
 \section{Harmonic oscillation in a torsion pendulum}
 
-From Newton's second law for rotation, the net torque acting on the disc is
+We know from Newton's Second Law of Rotation
 \[
-    \sum \tau = I\ddot{\theta},
-\]
-where \(I\) is the moment of inertia and \(\ddot{\theta}\) is the angular
-acceleration. The restoring torque from the springs follows Hooke's law for
-torsion:
-\[
-    \tau_{\mathrm{k}}=-k\theta,
-\]
-where \(k\) is the torsional spring constant and \(\theta\) is the angular
-displacement from equilibrium. The damping torque is
-\[
-    \tau_{\mathrm{d}}=-b\dot{\theta},
-\]
-where \(b\) is the damping coefficient. An applied motor torque is denoted by
-\(\tau_{\mathrm{motor}}(t)\). The sum of the torques is therefore
-\[
-    I\ddot{\theta}
-    =-k\theta-b\dot{\theta}+\tau_{\mathrm{motor}}(t).
-\]
-With the motor switched off, \(\tau_{\mathrm{motor}}=0\), so the equation of
-motion is
-\[
-    I\ddot{\theta}+b\dot{\theta}+k\theta=0.
-\]
-Dividing by \(I\) gives the standard second-order equation
-\[
-    \ddot{\theta}+2\zeta\omega_0\dot{\theta}+\omega_0^2\theta=0,
-\]
-where
-\[
-    2\zeta\omega_0=\frac{b}{I},
-    \qquad
-    \omega_0^2=\frac{k}{I},
-    \qquad
-    \zeta=\frac{b}{2\sqrt{Ik}}.
-\]
-Here \(\omega_0\) is the undamped natural angular frequency and \(\zeta\) is
-the damping ratio.
-
-To find the free response, we seek a solution of the form
-\(\theta(t)=C\e^{rt}\). Substitution into the differential equation gives
-the characteristic equation
-\[
-    r^2+2\zeta\omega_0r+\omega_0^2=0,
-\]
-whose roots are
-\[
-    r=-\zeta\omega_0\pm\omega_0\sqrt{\zeta^2-1}
-    =-\frac{b}{2I}\pm
-    \sqrt{\left(\frac{b}{2I}\right)^2-\frac{k}{I}}.
+    \tau_{\mathrm{net}}=I\cdot\alpha
 \]
 
-The form of the free response depends on the damping:
+Where \(\tau_{\mathrm{net}}\) is the net torque. From our mechanical system,
+we know that there are three torques acting on the system.
 \begin{itemize}
-    \item For an underdamped system, \(\zeta<1\), define the damped angular
-    frequency
+    \item \(\tau_{\mathrm{k}}\), originates from the springs. We are given that
+    the spring's follow Hooke's Law for torsion which says
     \[
-        \omega_{\mathrm d}
-        =\omega_0\sqrt{1-\zeta^2}
-        =\sqrt{\frac{k}{I}-\left(\frac{b}{2I}\right)^2}.
+        \tau_{\mathrm{k}}=-k\cdot\theta
     \]
-    The solution can then be written as
+    Where \(k\) is the spring constant, and \(\theta\) is the angle moved (?).
+    \item \(\tau_{\mathrm{D}}\) which is the damping, originating from the
+    magnet. We are given that it depends on the damping, \(b\), and acts against
+    the angular velocity, \(\omega\). It is given by
     \[
-        \theta(t)=\e^{-\zeta\omega_0t}
-        \left(C_1\cos(\omega_{\mathrm d}t)
-        +C_2\sin(\omega_{\mathrm d}t)\right)
-        =A\e^{-\zeta\omega_0t}
-        \cos(\omega_{\mathrm d}t+\varphi).
+        \tau_{\mathrm{D}}=-b\cdot\omega
     \]
-    For initial conditions \(\theta(0)=\theta_0\) and
-    \(\dot{\theta}(0)=\dot{\theta}_0\), the constants are
-    \[
-        C_1=\theta_0,
-        \qquad
-        C_2=\frac{\dot{\theta}_0+\zeta\omega_0\theta_0}
-        {\omega_{\mathrm d}}.
-    \]
-    Thus \(A=\sqrt{C_1^2+C_2^2}\) and
-    \(\varphi=\operatorname{atan2}(-C_2,C_1)\).
-
-    \item For critical damping, \(\zeta=1\), the repeated root is
-    \(r=-\omega_0\), giving
-    \[
-        \theta(t)=(C_1+C_2t)\e^{-\omega_0t}.
-    \]
-
-    \item For an overdamped system, \(\zeta>1\), both roots are real and
-    distinct, giving
-    \[
-        \theta(t)=C_1\e^{r_1t}+C_2\e^{r_2t},
-        \qquad
-        r_{1,2}=-\zeta\omega_0
-        \pm\omega_0\sqrt{\zeta^2-1}.
-    \]
+    \item \(\tau_{\mathrm{e}}\), the final torque depends on whether the motor
+    is turned on. We start by assuming it is turned off, and therefore equal to
+    zero.
 \end{itemize}
-In the underdamped case, the amplitude and phase are set by the initial
-conditions, and the exponential factor describes the decay of the motion.
 
-\subsection*{Forced oscillations}
+The sum of these three torques is equal to the net torque.
+\[
+    \tau_{\mathrm{net}}=\tau_{\mathrm{k}}+\tau_{\mathrm{D}}
+\]
+\[
+    \tau_{\mathrm{net}}=-k\cdot\theta-b\cdot\omega
+\]
 
-When the motor is on, the pendulum is driven by an external torque and its
-equation of motion becomes
+We know that the net torque is also equal to the product of the inertia of the
+system, and its angular acceleration. Therefore
 \[
-    I\ddot{\theta}+b\dot{\theta}+k\theta
-    =\tau_{\mathrm{motor}}(t).
+    I\cdot\alpha=-k\cdot\theta-b\cdot\omega
 \]
-For a sinusoidal driving torque
-\(\tau_{\mathrm{motor}}(t)=T_0\cos(\omega t)\), use the complex
-representation \(T_0\e^{\ii\omega t}\) and seek a particular solution
-\(\theta_{\mathrm p}(t)=C\e^{\ii\omega t}\). Substituting this trial solution
-into the equation gives
-\[
-    C=\frac{T_0}{k-I\omega^2+\ii b\omega}.
-\]
-The denominator has magnitude
-\[
-    Z=\sqrt{(k-I\omega^2)^2+(b\omega)^2}
-\]
-and phase
-\[
-    \varphi=\operatorname{atan2}(b\omega,k-I\omega^2).
-\]
-Taking the real part of the complex solution gives the steady-state angular
-displacement
-\[
-    \theta_{\mathrm p}(t)
-    =\frac{T_0}{Z}\cos(\omega t-\varphi).
-\]
-The complete response is the sum of this particular solution and the free
-response. For a damped system, the free response decays, leaving the
-steady-state oscillation.
 
-\subsection*{Resonance frequency}
+Since the \(\alpha\) and \(\omega\) are just \(\theta\) differentiated by
+time, we get.
+\[
+    I\cdot\frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+    =-k\cdot\theta-b\cdot\frac{\mathrm{d}\theta}{\mathrm{d}t}
+\]
 
-The steady-state amplitude is largest when \(Z\) is smallest. Writing
-\(x=\omega^2\), we have
+Rearranging we get
 \[
-    Z^2=(k-Ix)^2+b^2x.
+    I\cdot\frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+    +b\cdot\frac{\mathrm{d}\theta}{\mathrm{d}t}+k\theta=0
 \]
-Differentiating with respect to \(x\) and setting the derivative to zero
-gives
+
+We can rearrange further to get a second order differential equation on the
+standard form.
 \[
-    \begin{aligned}
-        -2I(k-Ix)+b^2&=0,\\
-        x_{\mathrm r}
-        &=\frac{k}{I}-\frac{b^2}{2I^2},\\
-        \omega_{\mathrm r}^2
-        &=x_{\mathrm r}
-        =\frac{k}{I}-\frac{b^2}{2I^2}
-        =\omega_0^2-\left(\frac{b}{2I}\right)^2.
-    \end{aligned}
+    \frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+    +2\zeta\omega_0\cdot\frac{\mathrm{d}\theta}{\mathrm{d}t}
+    +\omega_0^2\theta=0
 \]
-Therefore, when this quantity is positive, the resonance angular frequency
-is
+
+Where
+\[
+    \zeta=\frac{b}{2\cdot I\cdot\omega_0},
+    \qquad
+    \omega_0=\sqrt{\frac{k}{I}}.
+\]
+
+We guess that the differential equation has a solution on the form
+\[
+    \theta(t)=\e^{\beta t}
+\]
+
+This gives us
+\[
+    \frac{\mathrm{d}\theta}{\mathrm{d}t}=\beta\cdot\e^{\beta t},
+    \qquad
+    \frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+    =\beta^2\cdot\e^{\beta t}
+\]
+
+We can insert this in our equation
+\[
+    \beta^2\cdot\e^{\beta t}
+    +2\zeta\omega_0\cdot\beta\cdot\e^{\beta t}
+    +\omega_0^2\cdot\e^{\beta t}=0
+\]
+
+Factoring \(\e^{\beta t}\) we get
+\[
+    \e^{\beta t}\left(\beta^2+2\zeta\omega_0\beta+\omega_0^2\right)=0
+\]
+
+Since we know that \(\e^{\beta t}\neq0\), the contents of the parenthesis
+must be equal to zero. Thus we have a simple second order equation, with the
+solution:
+\[
+    \beta=\frac{-2\zeta\omega_0\pm
+    \sqrt{\left(2\zeta\omega_0\right)^2-4\omega_0^2}}{2}
+\]
+
+Which is equal to
+\[
+    \beta=-\zeta\cdot\omega_0\pm
+    \frac{1}{2}\sqrt{4\zeta^2\omega_0^2-4\omega_0^2}
+\]
+
+Using the product rule of square roots we get
+\[
+    \beta=-\zeta\cdot\omega_0\pm
+    \sqrt{\zeta^2\omega_0^2-\omega_0^2}
+\]
+
+Now we can first factorize \(\omega_0\), and then use the product rule again.
+\[
+    \beta=-\zeta\cdot\omega_0\pm
+    \omega_0\sqrt{\zeta^2-1}
+\]
+
+Now we factorize \(\omega_0\) again
+\[
+    \beta=\omega_0\left(-\zeta\pm\sqrt{\zeta^2-1}\right)
+\]
+
+SKRIV SAMMEN MED 3.1 MÅSKE??
+
+For the driven oscillations, we assume that the differential equation is equal
+to
+\[
+    \theta(t)=\cos(\omega t)
+\]
+
+This is based on the assumption that the oscillations are moving akin to a
+simple harmonic motion. Our differential equation is now
+\[
+    \frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+    +2\zeta\omega_0\cdot\frac{\mathrm{d}\theta}{\mathrm{d}t}
+    +\omega_0^2\cdot\theta=C\cdot\cos(\omega t)
+\]
+
+We solve the differential equation using complex numbers. We will rewrite the
+equation to
+\[
+    \frac{\mathrm{d}^{2}Z}{\mathrm{d}t^{2}}
+    +2\zeta\omega_0\cdot\frac{\mathrm{d}Z}{\mathrm{d}t}
+    +\omega_0\cdot Z=Z_0\cdot\e^{\ii\omega t}
+\]
+
+Where
+\[
+    \operatorname{Re}\left(
+    \frac{\mathrm{d}^{2}Z}{\mathrm{d}t^{2}}
+    +2\zeta\omega_0\cdot\frac{\mathrm{d}Z}{\mathrm{d}t}
+    +\omega_0\cdot Z
+    \right)
+    =Z_0\e^{\ii\omega t}
+    =\frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+    +2\zeta\omega_0\cdot\frac{\mathrm{d}\theta}{\mathrm{d}t}
+    +\omega_0^2\cdot\theta
+    =C\cos(\omega t)
+\]
+
+We guess one the solution
+\[
+    Z(t)=\delta\cdot\e^{\ii\omega t}
+\]
+
+Giving us
+\[
+    \frac{\mathrm{d}Z}{\mathrm{d}t}
+    =\delta\cdot\ii\omega\cdot\e^{\ii\omega t},
+    \qquad
+    \frac{\mathrm{d}^{2}Z}{\mathrm{d}t^{2}}
+    =-\delta\cdot\omega^2\cdot\e^{\ii\omega t}
+\]
+
+Upon insertion in the equation we get
+\[
+    -\delta\cdot\omega^2\cdot\e^{\ii\omega t}
+    +2\zeta\omega_0\cdot\delta\cdot\ii\omega\cdot\e^{\ii\omega t}
+    +\omega_0^2\cdot\delta\cdot\e^{\ii\omega t}
+    =C\cdot\e^{\ii\omega t}
+\]
+
+We remove \(\e^{\ii\omega t}\) and factorize \(\delta\)
+\[
+    \delta\left(-\omega^2+2\zeta\omega_0\cdot\ii\omega+\omega_0^2\right)=C
+\]
+
+We isolate \(\delta\)
+\[
+    \delta=\frac{C}{-\omega^2+2\zeta\omega_0\cdot\ii\omega+\omega_0^2}
+\]
+
+Since we know that all complex numbers can be expressed on the form
+\[
+    z=|z|\cdot\e^{\ii\theta},
+\]
+we wish to find the expression of \(\delta\) on the form
+\(\delta=A\cdot\e^{\ii\varphi}\), where
+\[
+    A=|\delta|.
+\]
+\[
+    A=\frac{C}{-\omega^2+2\zeta\omega_0\cdot\ii\omega+\omega_0^2}
+    =\frac{C}{-\omega^2+\omega_0^2+2\zeta\omega_0\ii\omega}
+\]
+
+Since we have complex elements in our equation, we need to keep track of what
+is real and what is complex.
+
+The numerator \(C\) is real, therefore the length is simply \(C\).
+
+In the denominator we have
+\[
+    -\omega^2+\omega_0^2
+\]
+being real and
+\[
+    2\zeta\omega_0\ii\omega
+\]
+being complex.
+
+We therefore get
+\[
+    A=\frac{C}{\sqrt{\left(-\omega^2+\omega_0^2\right)^2+
+    \left(2\zeta\omega_0\ii\omega\right)^2}}
+\]
+
+Now to find the argument of \(\delta\). We know that for complex numbers
+\[
+    \theta=\tan^{-1}\left(\frac{y}{x}\right),
+\]
+where \(y\) is complex and \(x\) is real, we get
+\[
+    \varphi=\tan^{-1}\left(
+    \frac{2\zeta\omega_0\omega}{-\omega^2+\omega_0^2}\right).
+\]
+
+Resonansfrequency
+
+Now that we know how to
+\[
+    A=\frac{C}{\sqrt{a^2+b^2}}
+\]
+\[
+    a^2+b^2=(-\omega^2+\omega_0^2)^2+
+    \left(2\gamma\omega\omega_0\right)^2
+\]
+\[
+    f(x)\coloneqq(-x^2+b^2)^2+2\cdot c\cdot b\cdot x^2
+\]
+\[
+    f'(x)=8\cdot c^2\cdot b^2\cdot x
+    -4\cdot x\cdot\left(b^2-x^2\right)
+\]
+\[
+    0=8\cdot c^2\cdot b^2\cdot x
+    -4\cdot x\cdot\left(b^2-x^2\right)
+\]
+
+The equation is solved for \(x\) by WordMat. with the following
+assumptions/conditions:
+\[
+    0\geq(2\cdot c^2-1)\cdot b^2
+\]
+\[
+    x=0\quad\lor\quad
+    x=-\sqrt{1-2c^2}\cdot b\quad\lor\quad
+    x=\sqrt{1-2c^2}\cdot b
+\]
+\[
+    \sqrt{1-2\cdot0{,}1^2}\cdot4{,}37\approx4{,}326079
+\]
+
+KORREKT YAY!!!!
+
+Formel for resonansfrekvens (burde være rigtig)
 \[
     \omega_{\mathrm r}
-    =\sqrt{\omega_0^2-\left(\frac{b}{2I}\right)^2}.
+    =\sqrt{1-2\cdot\gamma^2}\cdot\omega_0
+\]
+\[
+    r_{\mathrm{skive}}=4{,}47
 \]
 
-\subsection*{Torsion-pendulum setup}
-
-The two springs act on the disc at a radius \(R\), with tensions \(T_1\) and
-\(T_2\). Their combined torque, including damping, is
+NEDENSTÅENDE ER KAPP PROB \(\textnormal{:(}\), men hvem ved kun Jesus I guess
 \[
-    (T_1-T_2)R-b\dot{\theta}=I\ddot{\theta}.
+    \theta_0\cos(\omega t-\varphi)
+    =\theta_0\cdot\e^{\ii(\omega t-\varphi)}
+    =\theta_0\cdot\e^{\ii\omega t}\cdot\e^{-\ii\varphi}
+    =\delta\cdot\e^{\ii\omega t},
+    \qquad
+    \delta=\theta_0\cdot\e^{-\ii\varphi}
+\]
+\[
+    \theta'(t)=\delta\cdot\ii\cdot\omega\cdot\e^{\ii\omega t}
+\]
+\[
+    \theta''(t)=-\delta\cdot\omega^2\cdot\e^{\ii\omega t}
+\]
+\[
+    -\delta\cdot\omega^2\cdot\e^{\ii\omega t}
+    +2\cdot\gamma\cdot\delta\cdot\ii\cdot\omega\cdot\omega_0
+    \cdot\e^{\ii\omega t}
+    +\omega_0^2\cdot\delta\cdot\e^{\ii\omega t}
+    =\theta_0\cdot\e^{\ii\omega t}
+\]
+\[
+    \delta\left(-\omega^2+2\gamma\cdot\omega\cdot\omega_0\cdot\ii
+    +\omega_0^2\right)=\theta_0
+\]
+\[
+    \delta=\frac{\theta_0}{
+    -\omega^2+2\gamma\cdot\omega\cdot\omega_0\cdot\ii+\omega_0^2}
+\]
+
+KOMPLEKSE KONJUGAT???
+
+This is the particular solution
+
+The general solution
+\[
+    z_{\mathrm{ih}}=z_{\mathrm h}+z_{\mathrm p}
+\]
+\[
+    =C_1\cdot\e^{\omega_1t}+C_2\cdot\e^{\omega_2t}
+    +\frac{\theta_0}{-\omega^2+2\gamma\cdot\omega\cdot\omega_0+\omega_0^2}
+\]
+
+Intial conditions:
+\[
+    A=\delta
+\]
+\[
+    A\omega=\frac{\theta_0^2}{
+    \omega_0^4-\omega^4-4\gamma^2\omega^2\omega_0^2}
+\]
+\[
+    \delta=\delta\cdot\e^{\ii\varphi}
+\]
+\[
+    k=0{,}1225\cdot9{,}82\cdot0{,}64-0{,}054\approx2{,}052816
+\]
+\[
+    \kappa=2\cdot k\cdot r^2
+    =2\cdot2{,}052816\cdot0{,}026^2
+    =0{,}002775407
+\]
+\[
+    4{,}369+0{,}569=4{,}938
+\]
+\[
+    I=\frac{1}{2}m\cdot r^2
+    =\frac{1}{2}\cdot0{,}1225\cdot0{,}0932^2
+    =0{,}0001324378
+\]
+\[
+    \omega_0=\frac{0{,}002775407}{1{,}448\cdot10^{-4}}
+    \approx4{,}378033
+\]
+\[
+    f_0=\frac{\kappa}{2\cdot\alpha_0\cdot R^2\cdot I^{-1}}
+\]
+\[
+    f_0=\frac{0{,}002775407}{
+    2\mathrm{kg}\cdot\mathrm{m}\mathrm{s}^{2}\cdot\mathrm{m}
+    \cdot4{,}938^2\cdot0{,}026\,\mathrm{m}^{2}
+    \cdot1{,}448\cdot10^{-4}}
+    =0{,}01599543\cdot\mathrm{kg}\cdot\mathrm{m}^{4}\mathrm{s}^{2}
+\]
+\[
+    \omega_0=4{,}378033
+\]
+\[
+    \gamma=0{,}1
+\]
+\[
+    f(x)=f_0-\frac{x^2+\omega_0^2}{
+    2+2\cdot\gamma\cdot\omega_0\cdot x^2}
+\]
+\[
+    \zeta=\frac{4{,}6\cdot10^{-4}}{
+    2\cdot1{,}32438\cdot10^{-4}\cdot4{,}57781}
+    \approx0{,}3793652
+\]
+
+For the driven oscillations
+\[
+    T_{\mathrm{e}t}=I\cdot\frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+    +\gamma\frac{\mathrm{d}\theta}{\mathrm{d}t}+k\theta
+\]
+\[
+    T_{\mathrm{e}t}=\theta_{\mathrm m}\cdot\cos(\omega t)
+\]
+
+We guess \(y_{\mathrm p}=C\cdot\cos(\omega t)+D\cdot\sin(\omega t)\),
+where \(C\) and \(D\) are an amplitude different from
+\(\theta_{\mathrm m}\).
+
+It applies that
+\[
+    y_{\mathrm p}=\theta_{\mathrm{tot}}\cdot
+    \sin(\omega t+\varphi),
+    \qquad
+    \theta_{\mathrm{tot}}=\sqrt{C^2+D^2},
+    \qquad
+    \varphi=\tan^{-1}\left(\frac{C}{D}\right)
+\]
+\[
+    y_{\mathrm p}
+    =\sqrt{C^2+D^2}\cdot\sin\left(
+    \omega t\cdot\tan^{-1}\left(\frac{C}{D}\right)\right)
+\]
+
+Nedenstående gælder, da formlen bruges for
+\[
+    \sin(s+t)=\cos(s)\cdot\sin(t)+\cos(t)\cdot\sin(s)
+\]
+\[
+    \theta_{\mathrm{tot}}\cdot\cos(\omega t-\varphi)
+\]
+\[
+    =\theta_{\mathrm{tot}}\cos(\omega t)\cdot\sin(\varphi)
+    +\cos(\varphi)\cdot\sin(\omega t)
+    =C\cdot\cos(\omega t)+D\cdot\sin(\omega t)
+\]
+\[
+    \theta_{\mathrm{tot}}\left(\cos(\omega t+\sin(\varphi)
+    +\theta_{\mathrm{tot}}\cos(\varphi)+\sin(\omega t)
+    =C\cdot\cos(\omega t)+D\cdot\sin(\omega t)\right)
+\]
+
+Dette må gælde for alle \(t\),
+
+Vi sætter \(t=0\), dvs. \(\cos(\omega t)=1\) and
+\(\sin(\omega t)=0\)
+\[
+    \theta_{\mathrm{tot}}\cdot\sin(\varphi)=C
+\]
+
+Vi sætter \(t=\frac{\pi}{2\omega}\), dvs. \(\sin(\omega t)=1\) and
+\(\cos(\omega t)=0\)
+\[
+    \theta_{\mathrm{tot}}\cdot\cos(\varphi)=D
+\]
+\[
+    C+D=\theta_{\mathrm{tot}}\cdot\sin(\varphi)
+    +\theta_{\mathrm{tot}}\cdot\cos(\varphi)
+\]
+\[
+    C^2+D^2
+    =\theta_{\mathrm{tot}}\left(\sin(\varphi)+\cos(\varphi)\right)
+\]
+\[
+    =\theta_{\mathrm{tot}}^2(\sin(\varphi)+\cos(\varphi))^2
+\]
+\[
+    =\theta_{\mathrm{tot}}^2\cdot1
+\]
+\[
+    \theta_{\mathrm{tot}}=\sqrt{C^2+D^2}
+\]
+
+\[
+    (T_1-T_2)R-\beta\theta'=I\cdot\theta''
+\]
+
+Vi roterer første spring og trækker den ene længere
+\[
+    \Delta l_1=\Delta l_0+\varphi R-\theta R
+\]
+
+Det modsatte ved den anden
+\[
+    \Delta l_2=\Delta l_0+\theta r
+\]
+\[
+    T_1=k\cdot\Delta l_1
+    =k\left(\Delta l_0+\varphi R-\theta r\right)
+\]
+\[
+    T_2=k\cdot\Delta l_2
+    =k\left(\Delta l_0+\theta r\right)
+\]
+\[
+    T_1-T_2
+    =kR(\Delta l_1-\Delta l_2)
+    =kR\left(\Delta l_0+\varphi R-\theta r
+    -\Delta l_0+\theta r\right)
+\]
+\[
+    =-k\alpha R+2\theta RR
+\]
+\[
+    I\theta''+\beta\theta'+2kR^2\theta=-k\alpha R^2
+\]
+\[
+    \theta''+2\gamma\omega_0\theta'+\omega_0^2\theta=f
+\]
+
+Initital conditions
+\[
+    \theta(t=0)=C_1+C_2=\theta_0
+\]
+\[
+    \theta'(t=0)=A_1C_1+A_2C_2=0
+\]
+
+Finding resonance frequency
+\[
+    \frac{\mathrm{d}\sqrt{a^2+b^2}}{\mathrm{d}\omega}=0
+    \qquad \delta
+\]
+
+Insert \(\omega\) in \(\delta\)
+\[
+    \omega \qquad z\omega
+\]
+\[
+    I\cdot\frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+    +b\cdot\frac{\mathrm{d}\theta}{\mathrm{d}t}+k\theta=\tau
+\]
+\[
+    \frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+    +b\cdot\frac{\mathrm{d}\theta}{\mathrm{d}t}+k\theta
+\]
+\[
+    C(a-b\ii)+b\ii(a-b\ii)
+    =Ca-Cb\ii a^2-ab\ii+b\ii a+b^2
+    =Ca-Cb\ii a^2+b^2
+\]
+\[
+    \frac{\theta_0}{-\omega^2+\omega_0^2
+    -\theta_0^2\gamma\omega\omega_0\ii}
+    -\frac{\omega+\omega_0^2}{
+    2+2\gamma\omega\omega_0^2}
+\]
+\[
+    \delta=\frac{\theta_0}{
+    -\omega^2+\omega_0^2+2\gamma\cdot\omega\cdot\omega_0\ii}
+\]
+
+KOMPLEKSE KONJUGAT??
+\[
+    \theta_0\left(-\omega^2+\omega_0^2
+    +-2\cdot\gamma\cdot\omega\cdot\omega_0\cdot\ii\right)
+\]
+\[
+    \theta_0\left(-\omega^2+\omega_0^2
+    -2\cdot\gamma\cdot\omega\cdot\omega_0\cdot\ii\right)
+    \left(-\omega^2+\omega_0^2
+    +2\cdot\gamma\cdot\omega\cdot\omega_0\cdot\ii\right)
+    \left(-\omega^2+\omega_0^2
+    -2\gamma\cdot\omega\cdot\omega_0\cdot\ii\right)
 \]
 
 \section{Electrical Harmonic Oscillation in an RLC Circuit}
@@ -448,49 +849,55 @@ homogeneous solution to the second-order differential equation
 
 \section{Forced response}  \label{sec:forced_response}
 
-
-
 The particular solution depends on the driving signal supplied by the
-voltage source. For a DC signal, \(V_s\) is constant in time. Since the
-inhomogeneous term is then a polynomial of degree zero, the particular
-solution is also a constant, \(V_p=A\).
-
-For the driven oscillation in the RLC circuit, we use the equation derived
-earlier in Equation~\eqref{eq:rigtigandenordens}:
+voltage source. For a sinusoidal voltage source,
 \begin{equation}
-	\frac{V_s}{LC} = \frac{d^2 V_c}{dt^2} + \frac{R}{L} \frac{dV_c}{dt}+\frac{V_c}{LC}
+	V_s(t)=V_0\sin(\omega t),
+\end{equation}
+the equation derived in Equation~\eqref{eq:rigtigandenordens} becomes
+\begin{equation}
+	\frac{d^2 V_c}{dt^2}+2\zeta\omega_0\frac{dV_c}{dt}+\omega_0^2V_c
+	=\frac{V_0}{LC}\sin(\omega t).
 \end{equation}
 
-If the voltage source provides a sinusoidal driving signal, then:
+The particular solution can be found by using the complex exponential
+representation of the driving signal\footcite{mit_second_order}. We therefore
+assume a solution of the form
 \begin{equation}
-	V_s(t)=V_0 \sin(\omega t)
+	V_c(t)=A e^{i\omega t},
 \end{equation}
-The second-order differential equation becomes:
+where \(A\) is the complex amplitude. Substitution in the differential
+equation gives
+\begin{equation}
+	A\left(\omega_0^2-\omega^2+2i\zeta\omega_0\omega\right)
+	=\frac{V_0}{LC}.
+\end{equation}
+The particular solution is consequently
+\begin{equation}
+	A=\frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega},
+	\qquad f_0=\frac{V_0}{LC},
+\end{equation}
+where \(f_0\) is the amplitude of the forcing term.
 
+The magnitude of the complex amplitude is
 \begin{equation}
-	\frac{d^2 V_c}{dt^2} + 2\zeta \omega_0 \frac{d V_c}{dt}+\omega_0^2 V_c = \frac{V_0}{LC}\cos(\omega t)
+	\lvert A\rvert
+	=\frac{f_0}{\sqrt{\left(\omega_0^2-\omega^2\right)^2
+	+\left(2\zeta\omega_0\omega\right)^2}}.
 \end{equation}
-
-Here having a sinusoidal driving signal means that the particular solution to the second order differential equation can be expressed as the complex exponential expression\footcite{mit_second_order}:
-
-
+To find the angular frequency at which the response has its highest peak,
+we differentiate the amplitude with respect to \(\omega\) and set the
+derivative equal to zero:
 \begin{equation}
-    V_c(t)=V_0 e^{i\omega t}
+	\frac{d\lvert A\rvert}{d\omega}=0.
 \end{equation}
-When making the substitution \(V_c(t)=Z_0 e^{i\omega t}\), we see that the resulting particular solution is given by:
+This gives the resonance frequency
 \begin{equation}
-    H_c(i\omega)=\frac{V_c}{V_s}=\frac{\omega_0^2}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}
+	\omega_{\mathrm{peak}}=\omega_0\sqrt{1-2\zeta^2}
 \end{equation}
-
-\begin{equation}
-    V_C(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
-\end{equation}
-where the impedance and phase are
-\begin{equation}
-    Z=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2},
-    \qquad
-    \varphi=\tan^{-1}\left(\frac{R}{\omega L-\frac{1}{\omega C}}\right)+n\pi.
-\end{equation}
+for an underdamped system with \(\zeta<1/\sqrt{2}\). For larger damping
+ratios, the amplitude decreases monotonically with increasing angular
+frequency and there is no resonance peak.
 
 
 
