@@ -9,11 +9,11 @@ second-order differential equation relating the different types of motion
 
 \begin{equation}
 	\frac{d^2x}{dt^2}+2\zeta \omega_0 \frac{dx}{dt} + \omega_0^2 x = f
-	\label{eq:generalsecond}
+	\label{eq:generalsecod}
 \end{equation}
 
 Here, \(\zeta\) is the damping ratio of the system, and \(\omega_0\) is its
-natural frequency\footcite{teacher_lecture}.
+natural frequency\footcite{teacher_lecture}. The differential equation will be equal to f, which is the driving force, which we will discuss later. 
 
 The damping ratio determines whether the oscillation is:
 \begin{itemize}
@@ -22,22 +22,20 @@ The damping ratio determines whether the oscillation is:
 	\item overdamped, \(\zeta > 1\).
 \end{itemize}
 
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.7\linewidth]{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalAmplitude.pdf}
-	\caption{Graph showing the behavior of the damped harmonic oscillation
-	for each damping ratio\protect\footcite{encyclopedia_harmonic_response}}
-	\label{fig:dampingfigur}
-\end{figure}
-
 Solving the second-order differential equation gives different solutions,
 depending on the system's damping and on the forcing function \(f\) in
 Equation~\eqref{eq:generalsecond}.
 
 To find the general solution, first determine the homogeneous solution by
-setting Equation~\eqref{eq:generalsecond} equal to zero. Then determine the
+setting Equation~\eqref{eq:generalsecond} equal to zero. The solution to a second order homogeneous differential equation with constant coefficients is 
+\begin{equation}
+	x = e^{rt}
+	\label{eq:generalsecod}
+\end{equation}
+Then determine the
 roots of the second-order polynomial associated with
-Equation~\eqref{eq:generalsecond}.
+Equation
+By insterting the solution in~\eqref{eq:generalsecond}. We get
 
 \begin{equation}
 	\begin{gathered}
@@ -47,10 +45,18 @@ Equation~\eqref{eq:generalsecond}.
 	\end{gathered}
 \end{equation}
 
-The roots of the characteristic equation determine the homogeneous
-response. The general solution for each damping regime is:
+To find the solution, one must find the roots, which can be found using the quadratic formula:
+\[
+    r=\frac{-2\zeta\omega_0\pm
+    \sqrt{\left(2\zeta\omega_0\right)^2-4\omega_0^2}}{2}
+\]
+Using the product rule of square roots, and factoring \(\omega_0\), we get
+\[
+    r=\omega_0\left(-\zeta\pm\sqrt{\zeta^2-1}\right)
+\]
+The roots of the equation are thereby determined by the damping ratio, since \(\omega_0\) is a constant. The general solution for each damping regime is:
 \begin{itemize}
-	\item For an underdamped system, \(\zeta<1\), the roots and solution are
+	\item If \(\zeta<1\), the system is underdamped, and the roots and solution are
 	\[
 		r_{1,2}=-\zeta\omega_0\pm i\omega_{\mathrm d},
 		\qquad
@@ -60,12 +66,12 @@ response. The general solution for each damping regime is:
 		x_{\mathrm h}(t)=e^{-\zeta\omega_0t}
 		\left(A\cos(\omega_{\mathrm d}t)+B\sin(\omega_{\mathrm d}t)\right).
 	\]
-	\item For critical damping, \(\zeta=1\), there is a repeated root
+	\item If \(\zeta=1\), the system is critically damped, and there is a repeated root
 	\(r_1=r_2=-\omega_0\), giving
 	\[
 		x_{\mathrm h}(t)=(A+Bt)e^{-\omega_0t}.
 	\]
-	\item For an overdamped system, \(\zeta>1\), the roots are real and
+	\item If \(\zeta>1\), the system is overdamped, and the roots are real and
 	distinct:
 	\[
 		r_{1,2}=-\zeta\omega_0\pm\omega_0\sqrt{\zeta^2-1},
@@ -114,9 +120,9 @@ Writing the complex amplitude as
 \begin{equation}
 	Z_0=|Z_0|e^{i\varphi},
 \end{equation}
-the amplitude and phase shift are
+We define the amplitude and phase shift as
 \begin{equation}
-	|Z_0|=\frac{f_0}{\sqrt{(\omega_0^2-\omega^2)^2
+	A =|Z_0|=\frac{f_0}{\sqrt{(\omega_0^2-\omega^2)^2
 		+(2\zeta\omega_0\omega)^2}}
 \end{equation}
 and
@@ -127,18 +133,22 @@ and
 \end{equation}
 The real particular solution is therefore
 \begin{equation}
-	x_{\mathrm{p}}(t)=|Z_0|\cos(\omega t+\varphi).
+	z_{\mathrm{p}}(t)=|Z_0|\cos(\omega t+\varphi).
 \end{equation}
 
-The roots of the homogeneous equation are
-\begin{equation}
-	r_{1,2}=-\zeta\omega_0\pm\sqrt{\zeta^2\omega_0^2-\omega_0^2},
-\end{equation}
-so the general solution is
+As an example, the general solution for an overdamped system is
 \begin{equation}
 	x(t)=C_1e^{r_1t}+C_2e^{r_2t}
 	+|Z_0|\cos(\omega t+\varphi).
 \end{equation}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalAmplitude.pdf}
+	\caption{Graph showing the behavior of the damped harmonic oscillation
+		for each damping ratio\protect\footcite{encyclopedia_harmonic_response}}
+	\label{fig:dampingfigur}
+\end{figure}
 
 The resonance frequency of the damped system is
 \begin{equation}
