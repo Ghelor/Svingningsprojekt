@@ -5,9 +5,9 @@
 - `plots/` contains exported PDFs used by the LaTeX and Typst reports.
 
 Transient model decay rates, damped frequencies, and overdamped roots are
-specified directly from the report tables; they are not recalculated from the
-displayed model resistance. The coefficients \(A\) and \(B\) are fitted by
-least squares to the selected measured transient.
+calculated from the resistance recorded for each measurement, using
+\(L=4.7\,\mathrm{mH}\) and \(C=1\,\mathrm{\mu F}\). The coefficients \(A\) and
+\(B\) are fitted by least squares to the selected measured transient.
 - `figures/` contains MATLAB figure files.
 
 ## Recommended report workflow
@@ -27,14 +27,17 @@ the suffix `_with_theory.pdf`. The other measurement plots include
 `01_measured_sweep_signals_R10.pdf` and the network-analyzer measurement plot
 without a theoretical overlay. Transient plots show the measured input,
 measured capacitor voltage, and theoretical model together, with fit details
-below the graph. The forced-response plots
-use the channel marked `Relative: yes` directly as the measured transfer
-ratio. The R = 10 Ohm plot compares this with the capacitor-output theory; the
-measurement labelled R = 1000 Ohm is instead shown with an empirical
-inductor-output fit because its response does not match the nominal
-capacitor-output model. The latter fit parameters are not measurements of the
-installed components. The CSVs do not identify whether absolute magnitudes
-are peak or RMS, so no peak/RMS conversion is applied. The PDF names and
+below the graph. The forced-response plots use the channel marked `Relative: yes` directly as
+the measured transfer ratio. The R = 10 Ohm plot compares this with the
+capacitor-output particular solution. The measurement labelled R = 1000 Ohm
+uses the analytical inductor-output transfer function because the measured
+channel is the voltage across the inductor. Its nominal-resistance curve is
+shown alongside a diagnostic fit that adjusts the effective resistance for
+the magnitude response; this fitted value is not treated as the physical
+resistance. The selected CSV marks Channel 1 as relative and Channel 2 as
+absolute, while similarly named exports may reverse those flags. The CSVs do
+not identify whether absolute magnitudes are peak or RMS, so no peak/RMS
+conversion is applied. The PDF names and
 `plots/` paths match the references in the LaTeX and Typst reports.
 
 The component scripts can still be run on their own for inspection or
@@ -44,10 +47,9 @@ one-off analyses:
 - `Plot_RCL_NetworkAnalyzer_Theory.m` generates supplementary network-analyzer
   comparisons for R = 10 and 0 Ohm.
 - `Plot_RCL_Forced_Response.m` generates the R = 10 Ohm capacitor-response
-  plots and the R = 1000 Ohm-labelled measurement's inductor-output fit plots.
-  The latter fit uses the relative channel directly and reports its effective
-  resistance, gain, phase offset, and fit statistics; these are empirical fit
-  parameters, not measurements of the installed components.
+  plots and the R = 1000 Ohm-labelled measurement's analytical
+  inductor-output plots. It uses the measured resistance and reports the
+  model-versus-measurement statistics without optimizing a fit parameter.
 - `Plot_all_RCL_CSV.m` plots all CSV measurements and overlays a theoretical
   response when the circuit values can be identified from the filename.
 - `Plot_all_RCL_CSV_Without_Theory.m` plots all CSV measurements without theory.
