@@ -257,12 +257,7 @@ these component values as:
 
 \subsection{Forced-response frequency measurement}
 
-For the series RLC circuit, the total impedance is
-\begin{equation}
-    Z(\omega)=Z_R+Z_L+Z_C
-    =R+j\omega L+\frac{1}{j\omega C},
-\end{equation}
-and its magnitude is
+For the series RLC circuit, the magnitude is given by:
 \begin{equation}
     |Z(\omega)|
     =\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2}.
@@ -276,17 +271,24 @@ natural frequency in hertz is \(f_n\):
     =\frac{1}{2\pi\sqrt{LC}}.
 \end{equation}
 In the forced-response equation, \(f_0\) denotes the amplitude of the
-driving oscillation, not the natural frequency. With this notation, the
+driving oscillation. With this notation, the
 complex response amplitude is
 \begin{equation}
-    Z_0(\omega)=\frac{f_0}{
+    A(\omega)=\frac{f_0}{
     \omega_0^2-\omega^2+2i\zeta\omega_0\omega}.
+\end{equation}
+Its magnitude is
+\begin{equation}
+    \lvert A(\omega)\rvert
+    =\frac{f_0}{
+    \sqrt{\left(\omega_0^2-\omega^2\right)^2
+    +\left(2\zeta\omega_0\omega\right)^2}}.
 \end{equation}
 The real particular solution is consequently
 \begin{equation}
-    z_{\mathrm p}(t,\omega)
-    =\lvert Z_0(\omega)\rvert
-    \cos\left(\omega t+\arg Z_0(\omega)\right).
+    V_C(t,\omega)
+    =\lvert A(\omega)\rvert
+    \cos\left(\omega t+\arg A(\omega)\right).
 \end{equation}
 At the natural frequency, the impedance magnitude is equal to \(R\). For
 \(R=10\,\Omega\), \(C=1\,\mathrm{\mu F}\), and
@@ -295,7 +297,7 @@ At the natural frequency, the impedance magnitude is equal to \(R\). For
 
 When solving for the peak frequency, we get
 \begin{equation}
-    \frac{\mathrm{d}|Z_0|}{\mathrm{d}\omega}=0.
+    \frac{\mathrm{d}|A|}{\mathrm{d}\omega}=0.
 \end{equation}
 The peak frequency is therefore
 \begin{equation}
@@ -303,11 +305,12 @@ The peak frequency is therefore
     =\omega_0\sqrt{1-2\zeta^2},
     \qquad
     f_{\mathrm{peak}}
-    =\frac{\omega_0}{2\pi}\sqrt{1-2\zeta^2}.
+    =\frac{\omega_0}{2\pi}\sqrt{1-2\zeta^2},
+    \qquad \zeta<\frac{1}{\sqrt{2}}.
 \end{equation}
 
 The forced-response voltage is
-\(V_C(t)=|Z_0(\omega)|\cos(\omega t+\varphi)\). In a Bode analysis, the
+\(V_C(t)=|A(\omega)|\cos(\omega t+\varphi)\). In a Bode analysis, the
 phase is
 \begin{equation}
     \varphi=\operatorname{atan2}\left(
@@ -358,15 +361,15 @@ optimized to make a graph agree better with the measurements.
             Forcing amplitude & \(f_0=V_0/(LC)\) &
             \(f_0=V_0/(LC)\) \\
             Complex amplitude &
-            \(\displaystyle Z_0(\omega)=
+            \(\displaystyle A(\omega)=
             \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) &
-            \(\displaystyle Z_0(\omega)=
+            \(\displaystyle A(\omega)=
             \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) \\
             Particular solution &
-            \(\displaystyle z_{\mathrm p}(t,\omega)=
-            |Z_0|\cos(\omega t+\varphi)\) &
-            \(\displaystyle z_{\mathrm p}(t,\omega)=
-            |Z_0|\cos(\omega t+\varphi)\) \\
+            \(\displaystyle V_C(t,\omega)=
+            |A|\cos(\omega t+\varphi)\) &
+            \(\displaystyle V_C(t,\omega)=
+            |A|\cos(\omega t+\varphi)\) \\
         Model error & \(R^2=-1.219,\ \mathrm{NRMSE}=44.35\%\) &
         \(R^2=0.899,\ \mathrm{NRMSE}=13.30\%\) \\
         \bottomrule
@@ -416,15 +419,17 @@ The model uses the measured resistance of \(1000\,\Omega\).
                 \(C=1\,\mathrm{\mu F}\) \\
                 Damping ratio & \(\zeta=7.293\) & \(\zeta=7.293\) \\
             Complex amplitude &
-            \(\displaystyle Z_0(\omega)=
-                \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) &
-                \(\displaystyle Z_0(\omega)=
-                \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) \\
+                \(\displaystyle A_L(\omega)=
+                V_0\frac{j\omega L}
+                {R+j\omega L+(j\omega C)^{-1}}\) &
+                    \(\displaystyle A_L(\omega)=
+                V_0\frac{j\omega L}
+                {R+j\omega L+(j\omega C)^{-1}}\) \\
             Particular solution &
-            \(\displaystyle z_{\mathrm p}(t,\omega)=
-                |Z_0|\cos(\omega t+\varphi)\) &
-                \(\displaystyle z_{\mathrm p}(t,\omega)=
-                |Z_0|\cos(\omega t+\varphi)\) \\
+                \(\displaystyle V_L(t,\omega)=
+                    |A_L(\omega)|\cos(\omega t+\arg A_L(\omega))\) &
+                    \(\displaystyle V_L(t,\omega)=
+                    |A_L(\omega)|\cos(\omega t+\arg A_L(\omega))\) \\
            
         Magnitude error &
             \(R^2=-1.682,\ \mathrm{NRMSE}=45.27\%\) &
