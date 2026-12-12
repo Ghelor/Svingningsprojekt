@@ -5,9 +5,9 @@
 - `plots/` contains exported PDFs used by the LaTeX and Typst reports.
 
 Transient model decay rates, damped frequencies, and overdamped roots are
-specified directly from the report tables; they are not recalculated from the
-displayed model resistance. The coefficients \(A\) and \(B\) are fitted by
-least squares to the selected measured transient.
+calculated from the resistance recorded for each measurement, using
+\(L=4.7\,\mathrm{mH}\) and \(C=1\,\mathrm{\mu F}\). The coefficients \(A\) and
+\(B\) are fitted by least squares to the selected measured transient.
 - `figures/` contains MATLAB figure files.
 
 ## Recommended report workflow
@@ -31,9 +31,13 @@ below the graph. The forced-response plots use the channel marked `Relative: yes
 the measured transfer ratio. The R = 10 Ohm plot compares this with the
 capacitor-output particular solution. The measurement labelled R = 1000 Ohm
 uses the analytical inductor-output transfer function because the measured
-channel is the voltage across the inductor. No resistance is optimized to
-improve agreement with the measurements. The CSVs do not identify whether absolute magnitudes
-are peak or RMS, so no peak/RMS conversion is applied. The PDF names and
+channel is the voltage across the inductor. Its nominal-resistance curve is
+shown alongside a diagnostic fit that adjusts the effective resistance for
+the magnitude response; this fitted value is not treated as the physical
+resistance. The selected CSV marks Channel 1 as relative and Channel 2 as
+absolute, while similarly named exports may reverse those flags. The CSVs do
+not identify whether absolute magnitudes are peak or RMS, so no peak/RMS
+conversion is applied. The PDF names and
 `plots/` paths match the references in the LaTeX and Typst reports.
 
 The component scripts can still be run on their own for inspection or

@@ -215,17 +215,17 @@ these component values as:
         \(R\)  & \(\alpha\;(\mathrm{s^{-1}})\) &
         \(\zeta\) & Theoretical \(V_C(t)\) \\
         \hline
-        \(150\,\mathrm{\Omega}\) & \(19893.62\) & \(1.364\) &
-        \(A\mathrm{e}^{-6366.24t}+B\mathrm{e}^{-33421.00t}\) \\
+        \(150\,\mathrm{\Omega}\) & \(15957.45\) & \(1.094\) &
+        \(A\mathrm{e}^{-9486.42t}+B\mathrm{e}^{-22428.47t}\) \\
         \hline
-        \(200\,\mathrm{\Omega}\) & \(19148.94\) & \(1.313\) &
-        \(A\mathrm{e}^{-6742.66t}+B\mathrm{e}^{-31555.22t}\) \\
+        \(200\,\mathrm{\Omega}\) & \(21276.60\) & \(1.459\) &
+        \(A\mathrm{e}^{-5787.00t}+B\mathrm{e}^{-36766.19t}\) \\
         \hline
-        \(1000\,\mathrm{\Omega}\) & \(109574.47\) & \(7.512\) &
-        \(A\mathrm{e}^{-975.21t}+B\mathrm{e}^{-218173.72t}\) \\
+        \(1000\,\mathrm{\Omega}\) & \(106382.98\) & \(7.293\) &
+        \(A\mathrm{e}^{-1004.74t}+B\mathrm{e}^{-211761.21t}\) \\
         \hline
     \end{tabular}
-    \caption{Overdamped parameters for transient responses in RCL circuits}
+    \caption{Overdamped parameters calculated using the measured resistance for each transient response}
     \label{tab:overdamped}
 \end{table}
 
@@ -235,13 +235,13 @@ these component values as:
         \centering
         \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf}
         \caption{Overdamped response for \(R=1000\,\Omega\),
-        \(R^2=0.993\), and \(\mathrm{NRMSE}=0.82\%\).}
+        \(R^2=0.992\), and \(\mathrm{NRMSE}=0.89\%\).}
     \end{subfigure}\hfill
     \begin{subfigure}[t]{0.49\linewidth}
         \centering
         \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf}
         \caption{Overdamped response for \(R=150\,\Omega\),
-        \(R^2=0.997\), and \(\mathrm{NRMSE}=0.84\%\).}
+        \(R^2=0.992\), and \(\mathrm{NRMSE}=1.37\%\).}
     \end{subfigure}
 
     \vspace{0.5em}
@@ -249,7 +249,7 @@ these component values as:
         \centering
         \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf}
         \caption{Overdamped response for \(R=200\,\Omega\),
-        \(R^2=0.987\), and \(\mathrm{NRMSE}=0.63\%\).}
+        \(R^2=0.995\), and \(\mathrm{NRMSE}=0.39\%\).}
     \end{subfigure}
     \caption{Overdamped transient responses.}
 \end{figure}
@@ -300,18 +300,18 @@ When solving for the peak frequency, we get
 The peak frequency is therefore
 \begin{equation}
     \omega_{\mathrm{peak}}
-    =\sqrt{\frac{1}{LC}-\frac{R^2}{2L^2}},
+    =\omega_0\sqrt{1-2\zeta^2},
     \qquad
     f_{\mathrm{peak}}
-    =\frac{1}{2\pi}
-    \sqrt{\frac{1}{LC}-\frac{R^2}{2L^2}}.
+    =\frac{\omega_0}{2\pi}\sqrt{1-2\zeta^2}.
 \end{equation}
 
 The forced-response voltage is
 \(V_C(t)=|Z_0(\omega)|\cos(\omega t+\varphi)\). In a Bode analysis, the
 phase is
 \begin{equation}
-    \varphi=\arg Z_0(\omega).
+    \varphi=\operatorname{atan2}\left(
+    2\zeta\omega_0\omega,\omega_0^2-\omega^2\right).
 \end{equation}
 
 For the frequency-response measurements, the theoretical curve is the
@@ -400,23 +400,7 @@ optimized to make a graph agree better with the measurements.
     \label{fig:forced-response-r10}
 \end{figure}
 
-For the measurement labelled \(R=1000\,\Omega\), Channel 1 is relative and
-Channel 2 is absolute. The measured response therefore represents the
-inductor voltage relative to the input, not the capacitor-output transfer
-function. The corresponding series-RCL transfer function is
-\begin{equation}
-    H_L(s)=\frac{V_L(s)}{V_{\mathrm{in}}(s)}
-    =\frac{LCs^2}{LCs^2+RCs+1},
-\end{equation}
-and
-\begin{equation}
-    |H_L(j\omega)|=
-    \frac{\omega^2LC}
-    {\sqrt{(1-\omega^2LC)^2+(\omega RC)^2}},
-    \qquad
-    \arg H_L(j\omega)=
-    \operatorname{atan2}\left(\omega RC,-(1-\omega^2LC)\right).
-\end{equation}
+
 The model uses the measured resistance of \(1000\,\Omega\).
 \begin{table}[H]
     \centering
@@ -441,11 +425,7 @@ The model uses the measured resistance of \(1000\,\Omega\).
                 |Z_0|\cos(\omega t+\varphi)\) &
                 \(\displaystyle z_{\mathrm p}(t,\omega)=
                 |Z_0|\cos(\omega t+\varphi)\) \\
-            Inductor-output transfer &
-            \(\displaystyle H_L(j\omega)=
-                \frac{j\omega L}{R+j\omega L+(j\omega C)^{-1}}\) &
-                \(\displaystyle H_L(j\omega)=
-                \frac{j\omega L}{R+j\omega L+(j\omega C)^{-1}}\) \\
+           
         Magnitude error &
             \(R^2=-1.682,\ \mathrm{NRMSE}=45.27\%\) &
             \(\mathrm{not\ applicable}\) \\
