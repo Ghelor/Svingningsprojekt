@@ -333,28 +333,14 @@ For the first measurement, we tried to measure and compare the inhomogeneous wav
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{@{}ll@{}}
-        \toprule
-        Calculated quantity & Value \\
-        \midrule
-        Resistance \(R\) & \(10\,\mathrm{\Omega}\) \\
-        Natural frequency \(f_n\) & \(2321.51\,\mathrm{Hz}\) \\
-        Natural angular frequency \(\omega_0\) &
-        \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
-        Damping ratio \(\zeta\) & \(0.07293\) \\
-        \bottomrule
-    \end{tabular}
-    \caption{Forced-response values for the \(10\,\Omega\) RCL circuit}
-    \label{tab:forced-response-theoretical}
-\end{table}
-
-\begin{table}[H]
-    \centering
-    \small
     \begin{tabular}{@{}lp{11.2cm}@{}}
         \toprule
             Quantity & Value \\
         \midrule
+            Resistance \(R\) & \(10\,\Omega\) \\
+            Natural frequency \(f_n\) & \(2321.51\,\mathrm{Hz}\) \\
+            Natural angular frequency \(\omega_0\) &
+            \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
             Measured resistance & \(R=10\,\Omega\) \\
             Component values & \(L=4.7\,\mathrm{mH}\),
             \(C=1\,\mathrm{\mu F}\) \\
@@ -441,10 +427,11 @@ to see whether the peak magnitude disappears when the damping ratio is above
             \beta=\sqrt{\alpha^2-\omega_0^2}
             =105378.24\,\mathrm{rad/s}} \\
             Homogeneous solution &
-            \(\displaystyle V_{L,h}(t)=A e^{(-\alpha+\beta)t}
-            +B e^{(-\alpha-\beta)t}\) \\
+            \(\displaystyle V_{L,h}(t)=A e^{(-106382.98+105378.24)t}
+            +B e^{(-106382.98-105378.24)t}\) \\
             General solution &
-            \(\displaystyle V_L(t)=V_{L,h}(t)+
+            \(\displaystyle V_L(t)=A e^{(-106382.98+105378.24)t}
+            +B e^{(-106382.98-105378.24)t}+
             |A_L(\omega)|\cos(\omega t+\arg A_L(\omega))\) \\
             Magnitude error &
             \(R^2=-1.682,\ \mathrm{NRMSE}=45.27\%\) \\
@@ -489,10 +476,7 @@ forcing frequency changed.
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz_R10_measured.pdf}
-    \caption{Measured \(10\,\mathrm{kHz}\) frequency sweep for the
-    \(R=10\,\Omega\) RCL circuit. The measured input and capacitor voltage
-    are shown over the complete recorded time range. The vertical line marks
-    the measured peak frequency \(f_{\mathrm{peak}}=2334.51\,\mathrm{Hz}\).}
+    \caption{Measured frequency sweep up to 10\,\mathrm{kHz} of the \(R=10\,\Omega\) RCL circuit. With vertical lines marking the natural frequency \(f_n\) and the peak frequency \(f_{\mathrm{peak}}\).}
     \label{fig:forced-response-sweep}
 \end{figure}
 
