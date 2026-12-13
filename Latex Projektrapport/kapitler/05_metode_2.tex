@@ -356,7 +356,7 @@ For the first measurement, we tried to measure and compare the inhomogeneous wav
             \ensuremath{\displaystyle \alpha=\frac{R}{2L}=1063.83\,
             \mathrm{rad/s},\quad
             \omega_d=\sqrt{\omega_0^2-\alpha^2}
-            =14548.75\,\mathrm{rad/s}} \\
+            =14547.65\,\mathrm{rad/s}} \\
             Homogeneous solution &
             \(\displaystyle V_{C,h}(t)=e^{-\alpha t}
             \left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)\) \\
@@ -409,38 +409,42 @@ to see whether the peak magnitude disappears when the damping ratio is above
         \toprule
             Quantity & Value \\
         \midrule
+            Resistance \(R\) & \(1000\,\Omega\) \\
+            Natural frequency \(f_n\) & \(2321.51\,\mathrm{Hz}\) \\
+            Natural angular frequency \(\omega_0\) &
+            \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
             Measured resistance & \(R=1000\,\Omega\) \\
             Component values & \(L=4.7\,\mathrm{mH}\),
             \(C=1\,\mathrm{\mu F}\) \\
             Damping ratio & \(\zeta=7.293\) \\
             Forcing amplitude & \(f_0=V_0/(LC)\) \\
             Complex amplitude &
-            \(\displaystyle A_L(\omega)=
-            -\frac{V_0\omega^2}
+            \(\displaystyle A_C(\omega)=
+            \frac{f_0}
             {\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) \\
             Particular solution &
-            \(\displaystyle V_L(t,\omega)=
-            |A_L(\omega)|\cos(\omega t+\arg A_L(\omega))\) \\
+            \(\displaystyle V_C(t,\omega)=
+            |A_C(\omega)|\cos(\omega t+\arg A_C(\omega))\) \\
             Overdamped parameters &
             \ensuremath{\displaystyle \alpha=\frac{R}{2L}=106382.98\,
             \mathrm{rad/s},\quad
             \beta=\sqrt{\alpha^2-\omega_0^2}
-            =105378.24\,\mathrm{rad/s}} \\
+            =105378.24\,\mathrm{rad/s},\quad
+            r_{1,2}=-\alpha\pm\beta} \\
             Homogeneous solution &
-            \(\displaystyle V_{L,h}(t)=A e^{(-106382.98+105378.24)t}
-            +B e^{(-106382.98-105378.24)t}\) \\
+            \(\displaystyle V_{C,h}(t)=
+            A e^{r_1t}+B e^{r_2t}\) \\
             General solution &
-            \(\displaystyle V_L(t)=A e^{(-106382.98+105378.24)t}
-            +B e^{(-106382.98-105378.24)t}+
-            |A_L(\omega)|\cos(\omega t+\arg A_L(\omega))\) \\
-            Magnitude error &
+            \(\displaystyle V_C(t)=V_{C,h}(t)+
+            |A_C(\omega)|\cos(\omega t+\arg A_C(\omega))\) \\
+              Magnitude error &
             \(R^2=-1.682,\ \mathrm{NRMSE}=45.27\%\) \\
             Phase error &
             \(\mathrm{RMSE}=55.54^\circ\) \\
         \bottomrule
     \end{tabular}
     \caption{Measured-resistance model parameters for the
-    \(1000\,\Omega\) inductor-output measurement.}
+    \(1000\,\Omega\) capacitor-output measurement.}
     \label{tab:forced-response-theoretical-r1000}
 \end{table}
 \begin{figure}[H]
