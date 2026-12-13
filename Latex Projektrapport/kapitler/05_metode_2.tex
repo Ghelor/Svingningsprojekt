@@ -257,11 +257,7 @@ these component values as:
 
 \subsection{Forced-response frequency measurement}
 
-For the series RLC circuit, the magnitude is given by:
-\begin{equation}
-    |Z(\omega)|
-    =\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2}.
-\end{equation}
+
 The natural angular frequency is \(\omega_0\), while the corresponding
 natural frequency in hertz is \(f_n\):
 \begin{equation}
@@ -284,12 +280,23 @@ Its magnitude is
     \sqrt{\left(\omega_0^2-\omega^2\right)^2
     +\left(2\zeta\omega_0\omega\right)^2}}.
 \end{equation}
+
+
+%For the series RCL circuit, the magnitude is given by:
+%\begin{equation}
+ %   |Z(\omega)|
+  %  =\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2}.
+%\end{equation} 
 The real particular solution is consequently
 \begin{equation}
     V_C(t,\omega)
     =\lvert A(\omega)\rvert
     \cos\left(\omega t+\arg A(\omega)\right).
 \end{equation}
+
+
+
+
 At the natural frequency, the impedance magnitude is equal to \(R\). For
 \(R=10\,\Omega\), \(C=1\,\mathrm{\mu F}\), and
 \(L=4.7\,\mathrm{mH}\), the natural frequency is
@@ -317,14 +324,11 @@ phase is
     2\zeta\omega_0\omega,\omega_0^2-\omega^2\right).
 \end{equation}
 
-For the frequency-response measurements, the theoretical curve is the
-analytical particular solution above; it is not replaced by an empirical
-curve. The measured resistance, inductance, and capacitance are used as the
-model parameters, while the measured input voltage determines \(V_0\) and
-therefore \(f_0=V_0/(LC)\). The coefficients \(A\) and \(B\) in the
-transient-response solutions are fitted separately, as described by the
-homogeneous and particular solutions in the theory. No resistance is
-optimized to make a graph agree better with the measurements.
+
+When analyzing the behavior of the forced response, inhomogeneous oscillations, we use the Bode analysis method, where we change the frequency of the forced response sinusoidal wave signal, and measure the amplitude and phase of the response. At this type of measurement
+the value of \(f_0\) as described in the theories section are equal to \(V_0/(LC)\), where \(V_0\) is the given input voltage for the forced response. 
+
+For the first measurement, we tried to measure and compare the inhomogeneous wave response for our RCL circuit with the complex solution for the amplitude and phase for the particular solution for the forced response at a nominal resistance of \(R=10\,\Omega\), since the oscillations enters a steady state oscillation very quickly, we dont use the general solution for our measurement:
 
 \begin{table}[H]
     \centering
@@ -347,31 +351,36 @@ optimized to make a graph agree better with the measurements.
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{@{}lp{5.2cm}p{5.2cm}@{}}
+    \begin{tabular}{@{}lp{11.2cm}@{}}
         \toprule
-            Quantity & Magnitude graph & Phase graph \\
+            Quantity & Value \\
         \midrule
-        Measured resistance & \(10\,\Omega\) & \(10\,\Omega\) \\
+            Measured resistance & \(R=10\,\Omega\) \\
             Component values & \(L=4.7\,\mathrm{mH}\),
-            \(C=1\,\mathrm{\mu F}\) &
-            \(L=4.7\,\mathrm{mH}\),
             \(C=1\,\mathrm{\mu F}\) \\
-            Damping ratio & \(\zeta=0.07293\) &
-            \(\zeta=0.07293\) \\
-            Forcing amplitude & \(f_0=V_0/(LC)\) &
-            \(f_0=V_0/(LC)\) \\
+            Damping ratio & \(\zeta=0.07293\) \\
+            Forcing amplitude & \(f_0=V_0/(LC)\) \\
             Complex amplitude &
-            \(\displaystyle A(\omega)=
-            \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) &
             \(\displaystyle A(\omega)=
             \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) \\
             Particular solution &
             \(\displaystyle V_C(t,\omega)=
-            |A|\cos(\omega t+\varphi)\) &
-            \(\displaystyle V_C(t,\omega)=
-            |A|\cos(\omega t+\varphi)\) \\
-        Model error & \(R^2=-1.219,\ \mathrm{NRMSE}=44.35\%\) &
-        \(R^2=0.899,\ \mathrm{NRMSE}=13.30\%\) \\
+            |A(\omega)|\cos(\omega t+\varphi)\) \\
+            Underdamped parameters &
+            \ensuremath{\displaystyle \alpha=\frac{R}{2L}=1063.83\,
+            \mathrm{rad/s},\quad
+            \omega_d=\sqrt{\omega_0^2-\alpha^2}
+            =14548.75\,\mathrm{rad/s}} \\
+            Homogeneous solution &
+            \(\displaystyle V_{C,h}(t)=e^{-\alpha t}
+            \left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)\) \\
+            General solution &
+            \(\displaystyle V_C(t)=V_{C,h}(t)+
+            |A(\omega)|\cos(\omega t+\varphi)\) \\
+            Magnitude error &
+            \(R^2=-1.219,\ \mathrm{NRMSE}=44.35\%\) \\
+            Phase error &
+            \(R^2=0.899,\ \mathrm{NRMSE}=13.30\%\) \\
         \bottomrule
     \end{tabular}
     \caption{Measured-resistance response parameters for the
@@ -403,38 +412,43 @@ optimized to make a graph agree better with the measurements.
     \label{fig:forced-response-r10}
 \end{figure}
 
-
-The model uses the measured resistance of \(1000\,\Omega\).
+We also wanted to measure how the circuit responds at higher resistance values,
+to see whether the peak magnitude disappears when the damping ratio is above
+\(\zeta=1/\sqrt{2}\). We therefore repeated the Bode analysis with a
+\(1000\,\Omega\) resistance.
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{@{}lp{5.2cm}p{5.2cm}@{}}
+    \begin{tabular}{@{}lp{11.2cm}@{}}
         \toprule
-            Quantity & Magnitude graph & Phase graph \\
+            Quantity & Value \\
         \midrule
-            Resistance & \(1000\,\Omega\) & \(1000\,\Omega\) \\
+            Measured resistance & \(R=1000\,\Omega\) \\
             Component values & \(L=4.7\,\mathrm{mH}\),
-                \(C=1\,\mathrm{\mu F}\) &
-                \(L=4.7\,\mathrm{mH}\),
-                \(C=1\,\mathrm{\mu F}\) \\
-                Damping ratio & \(\zeta=7.293\) & \(\zeta=7.293\) \\
+            \(C=1\,\mathrm{\mu F}\) \\
+            Damping ratio & \(\zeta=7.293\) \\
+            Forcing amplitude & \(f_0=V_0/(LC)\) \\
             Complex amplitude &
-                \(\displaystyle A_L(\omega)=
-                V_0\frac{j\omega L}
-                {R+j\omega L+(j\omega C)^{-1}}\) &
-                    \(\displaystyle A_L(\omega)=
-                V_0\frac{j\omega L}
-                {R+j\omega L+(j\omega C)^{-1}}\) \\
+            \(\displaystyle A_L(\omega)=
+            -\frac{V_0\omega^2}
+            {\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) \\
             Particular solution &
-                \(\displaystyle V_L(t,\omega)=
-                    |A_L(\omega)|\cos(\omega t+\arg A_L(\omega))\) &
-                    \(\displaystyle V_L(t,\omega)=
-                    |A_L(\omega)|\cos(\omega t+\arg A_L(\omega))\) \\
-           
-        Magnitude error &
-            \(R^2=-1.682,\ \mathrm{NRMSE}=45.27\%\) &
-            \(\mathrm{not\ applicable}\) \\
-            Phase error & \(\mathrm{not\ applicable}\) &
+            \(\displaystyle V_L(t,\omega)=
+            |A_L(\omega)|\cos(\omega t+\arg A_L(\omega))\) \\
+            Overdamped parameters &
+            \ensuremath{\displaystyle \alpha=\frac{R}{2L}=106382.98\,
+            \mathrm{rad/s},\quad
+            \beta=\sqrt{\alpha^2-\omega_0^2}
+            =105378.24\,\mathrm{rad/s}} \\
+            Homogeneous solution &
+            \(\displaystyle V_{L,h}(t)=A e^{(-\alpha+\beta)t}
+            +B e^{(-\alpha-\beta)t}\) \\
+            General solution &
+            \(\displaystyle V_L(t)=V_{L,h}(t)+
+            |A_L(\omega)|\cos(\omega t+\arg A_L(\omega))\) \\
+            Magnitude error &
+            \(R^2=-1.682,\ \mathrm{NRMSE}=45.27\%\) \\
+            Phase error &
             \(\mathrm{RMSE}=55.54^\circ\) \\
         \bottomrule
     \end{tabular}
@@ -464,7 +478,7 @@ The model uses the measured resistance of \(1000\,\Omega\).
     \(\mathrm{RMSE}=55.54^\circ\) for the phase response.}
     \label{fig:forced-response-r1000}
 \end{figure}
-
+For this measurement, we that something is wrong with the data, since the measured magnitude response still have a very high peak, even though the damping ratio are well above the threshold at \(\zeta=1/\sqrt{2}\), on the fitted model the magnitude response fits greater with a \(33,9 \Omega\) resistance. 
 \subsection{Measured frequency sweep}
 
 While determining the oscillating inhomogeneous response of the RCL circuit,
@@ -481,3 +495,5 @@ forcing frequency changed.
     the measured peak frequency \(f_{\mathrm{peak}}=2334.51\,\mathrm{Hz}\).}
     \label{fig:forced-response-sweep}
 \end{figure}
+
+we see for the measurement the characteristic peaks around the natural frequency, and the peak frequency, where the amplitude for the driven oscillation experience the highest constructive interference and buildup of voltage because the driving frequency follows the natural rhythm of the circuits' oscillation. 
