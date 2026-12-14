@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber Harmonic Oscillations - First-Semester Project Report"] 1797262083.42162 "Harmonic Oscillations - First-Semester Project Report.bcf" "Harmonic Oscillations - First-Semester Project Report.bbl" "Harmonic Oscillations - First-Semester Project Report" 1797262104.83959 0
-  "Harmonic Oscillations - First-Semester Project Report.bcf" 1797262104 109448 02acf1219c74ab0c40ab9a09534e78e0 "pdflatex"
+["biber Harmonic Oscillations - First-Semester Project Report"] 1797263562.93422 "Harmonic Oscillations - First-Semester Project Report.bcf" "Harmonic Oscillations - First-Semester Project Report.bbl" "Harmonic Oscillations - First-Semester Project Report" 1797263572.64449 0
+  "Harmonic Oscillations - First-Semester Project Report.bcf" 1797263572 109448 02acf1219c74ab0c40ab9a09534e78e0 "pdflatex"
   "references.bib" 1796907451 4342 2194f9430ba58f42aa89f86f0145ecab ""
   (generated)
   "Harmonic Oscillations - First-Semester Project Report.bbl"
   "Harmonic Oscillations - First-Semester Project Report.blg"
   (rewritten before read)
-["pdflatex"] 1797262099.11618 "c:/Users/sebas/Projekt/Svingningsprojekt/Latex Projektrapport/main.tex" "Harmonic Oscillations - First-Semester Project Report.pdf" "Harmonic Oscillations - First-Semester Project Report" 1797262104.84044 0
+["pdflatex"] 1797263568.91089 "c:/Users/sebas/Projekt/Svingningsprojekt/Latex Projektrapport/main.tex" "Harmonic Oscillations - First-Semester Project Report.pdf" "Harmonic Oscillations - First-Semester Project Report" 1797263572.64515 0
   "../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_measured_resistance.pdf" 1797244300 61659 0 ""
   "../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_measured_resistance.pdf" 1797244300 62546 0 ""
   "../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_measured_resistance.pdf" 1797244300 77162 0 ""
@@ -353,17 +353,17 @@
   "Figurer/rlc-board-overview.jpeg" 1796833769 3195970 f8ef1e52faac072275d298a314cbc2a8 ""
   "Figurer/rlc-measurement-setup-overview.jpeg" 1796833769 3163108 3d5738827f8daa10fa08390b444a9e31 ""
   "Figurer/screenshot002.png" 1796833769 9679 a4e02c8a0e2ace836a6b79e40ac8b261 ""
-  "Harmonic Oscillations - First-Semester Project Report.aux" 1797262104 22516 801aa57293b81bd4fd9135f573319734 "pdflatex"
-  "Harmonic Oscillations - First-Semester Project Report.bbl" 1797262087 12736 5fc4833b7625cc9497f227c61f5f5814 "biber Harmonic Oscillations - First-Semester Project Report"
-  "Harmonic Oscillations - First-Semester Project Report.lof" 1797262104 3086 41aaa074d858d42f57c47cce9e0d47d3 "pdflatex"
-  "Harmonic Oscillations - First-Semester Project Report.lot" 1797262104 995 a57e6f2f28627162b3681b5b1981213f "pdflatex"
-  "Harmonic Oscillations - First-Semester Project Report.out" 1797262104 7646 6fc746f357377172f2d08a5008873aae "pdflatex"
-  "Harmonic Oscillations - First-Semester Project Report.run.xml" 1797262104 2697 b48894bef1085955d2b559837cc2ef51 "pdflatex"
-  "Harmonic Oscillations - First-Semester Project Report.toc" 1797262104 4233 ef7e886b210012be6bca3bf4f586a963 "pdflatex"
+  "Harmonic Oscillations - First-Semester Project Report.aux" 1797263572 22516 40ddb1a27cc3ccab5e8da72627378c4d "pdflatex"
+  "Harmonic Oscillations - First-Semester Project Report.bbl" 1797263565 12736 5fc4833b7625cc9497f227c61f5f5814 "biber Harmonic Oscillations - First-Semester Project Report"
+  "Harmonic Oscillations - First-Semester Project Report.lof" 1797263572 3086 41aaa074d858d42f57c47cce9e0d47d3 "pdflatex"
+  "Harmonic Oscillations - First-Semester Project Report.lot" 1797263572 995 a57e6f2f28627162b3681b5b1981213f "pdflatex"
+  "Harmonic Oscillations - First-Semester Project Report.out" 1797263572 7646 698a9018fe65f0a9ae9cd4583b10cff0 "pdflatex"
+  "Harmonic Oscillations - First-Semester Project Report.run.xml" 1797263572 2697 b48894bef1085955d2b559837cc2ef51 "pdflatex"
+  "Harmonic Oscillations - First-Semester Project Report.toc" 1797263572 4233 e5d3e4c32210c7213c89ceabeca4f91e "pdflatex"
   "c:/Users/sebas/Projekt/Svingningsprojekt/Latex Projektrapport/main.tex" 1797261581 6470 6ff8ba637b75ec39b679ede3d679d60c ""
   "frontmatter/forside.tex" 1797161081 1233 e6b78e4f04955e1e28788cc7f9c7e938 ""
   "kapitler/01_indledning.tex" 1797208799 1362 f2be5d7c7d056c2c81718c3ec5bfff49 ""
-  "kapitler/03_teori.tex" 1797262073 17432 9bbd28b27aadde5e4501c956167b9732 ""
+  "kapitler/03_teori.tex" 1797263545 17440 dad14b5e12913d19fdc212641b64b72f ""
   "kapitler/04_metode_1.tex" 1797258292 12503 00e8afaf344a8b49ad73e350616e4d60 ""
   "kapitler/05_metode_2.tex" 1797261581 19653 441b9142907241f0f361f95ab48abe1e ""
   "kapitler/06_analogier.tex" 1797244300 14386 52f5400fb45815ca67a21e4d972119c8 ""
