@@ -548,24 +548,6 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
 INPUT ./Harmonic Oscillations - First-Semester Project Report.aux
 INPUT ./Harmonic Oscillations - First-Semester Project Report.aux
 INPUT Harmonic Oscillations - First-Semester Project Report.aux
-INPUT ./kapitler/01_indledning.aux
-INPUT ./kapitler/01_indledning.aux
-INPUT kapitler/01_indledning.aux
-INPUT ./kapitler/03_teori.aux
-INPUT ./kapitler/03_teori.aux
-INPUT kapitler/03_teori.aux
-INPUT ./kapitler/04_metode_1.aux
-INPUT ./kapitler/04_metode_1.aux
-INPUT kapitler/04_metode_1.aux
-INPUT ./kapitler/05_metode_2.aux
-INPUT ./kapitler/05_metode_2.aux
-INPUT kapitler/05_metode_2.aux
-INPUT ./kapitler/06_analogier.aux
-INPUT ./kapitler/06_analogier.aux
-INPUT kapitler/06_analogier.aux
-INPUT ./kapitler/07_konklusion.aux
-INPUT ./kapitler/07_konklusion.aux
-INPUT kapitler/07_konklusion.aux
 OUTPUT Harmonic Oscillations - First-Semester Project Report.aux
 INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/omlntxmi.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/omlntxmi.fd
@@ -688,11 +670,10 @@ INPUT ./Harmonic Oscillations - First-Semester Project Report.toc
 INPUT ./Harmonic Oscillations - First-Semester Project Report.toc
 INPUT Harmonic Oscillations - First-Semester Project Report.toc
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
-OUTPUT Harmonic Oscillations - First-Semester Project Report.toc
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Italic-tlf-t1.tfm
+OUTPUT Harmonic Oscillations - First-Semester Project Report.toc
 INPUT ./kapitler/01_indledning.tex
 INPUT ./kapitler/01_indledning.tex
-OUTPUT kapitler/01_indledning.aux
 INPUT ./kapitler/01_indledning.tex
 INPUT ./kapitler/01_indledning.tex
 INPUT kapitler/01_indledning.tex
@@ -726,6 +707,11 @@ INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/t1ntxtt.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/t1ntxtt.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/t1ntxtt.fd
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/txfonts/t1xtt.tfm
+INPUT ./kapitler/03_teori.tex
+INPUT ./kapitler/03_teori.tex
+INPUT ./kapitler/03_teori.tex
+INPUT ./kapitler/03_teori.tex
+INPUT kapitler/03_teori.tex
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
@@ -741,12 +727,6 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txsys.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmia.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaSTbb.tfm
-INPUT ./kapitler/03_teori.tex
-INPUT ./kapitler/03_teori.tex
-OUTPUT kapitler/03_teori.aux
-INPUT ./kapitler/03_teori.tex
-INPUT ./kapitler/03_teori.tex
-INPUT kapitler/03_teori.tex
 INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
@@ -807,7 +787,6 @@ INPUT ./Figurer/screenshot002.png
 INPUT ./Figurer/screenshot002.png
 INPUT ./kapitler/04_metode_1.tex
 INPUT ./kapitler/04_metode_1.tex
-OUTPUT kapitler/04_metode_1.aux
 INPUT ./kapitler/04_metode_1.tex
 INPUT ./kapitler/04_metode_1.tex
 INPUT kapitler/04_metode_1.tex
@@ -829,7 +808,6 @@ INPUT ../Målinger til svingningsprojektet/Torsionspendul/CombinedPhaseResponse.
 INPUT ../Målinger til svingningsprojektet/Torsionspendul/CombinedPhaseResponse.pdf
 INPUT ./kapitler/05_metode_2.tex
 INPUT ./kapitler/05_metode_2.tex
-OUTPUT kapitler/05_metode_2.aux
 INPUT ./kapitler/05_metode_2.tex
 INPUT ./kapitler/05_metode_2.tex
 INPUT kapitler/05_metode_2.tex
@@ -850,6 +828,11 @@ INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_respo
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
@@ -872,11 +855,6 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txexs.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxsy.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txsys.tfm
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_overdamped.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_overdamped.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_overdamped.pdf
@@ -918,13 +896,11 @@ INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz_R10_measured.pdf
 INPUT ./kapitler/06_analogier.tex
 INPUT ./kapitler/06_analogier.tex
-OUTPUT kapitler/06_analogier.aux
 INPUT ./kapitler/06_analogier.tex
 INPUT ./kapitler/06_analogier.tex
 INPUT kapitler/06_analogier.tex
 INPUT ./kapitler/07_konklusion.tex
 INPUT ./kapitler/07_konklusion.tex
-OUTPUT kapitler/07_konklusion.aux
 INPUT ./kapitler/07_konklusion.tex
 INPUT ./kapitler/07_konklusion.tex
 INPUT kapitler/07_konklusion.tex
@@ -939,24 +915,6 @@ OUTPUT Harmonic Oscillations - First-Semester Project Report.lot
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Italic-tlf-t1.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-sc-t1.tfm
 INPUT Harmonic Oscillations - First-Semester Project Report.aux
-INPUT ./kapitler/01_indledning.aux
-INPUT ./kapitler/01_indledning.aux
-INPUT kapitler/01_indledning.aux
-INPUT ./kapitler/03_teori.aux
-INPUT ./kapitler/03_teori.aux
-INPUT kapitler/03_teori.aux
-INPUT ./kapitler/04_metode_1.aux
-INPUT ./kapitler/04_metode_1.aux
-INPUT kapitler/04_metode_1.aux
-INPUT ./kapitler/05_metode_2.aux
-INPUT ./kapitler/05_metode_2.aux
-INPUT kapitler/05_metode_2.aux
-INPUT ./kapitler/06_analogier.aux
-INPUT ./kapitler/06_analogier.aux
-INPUT kapitler/06_analogier.aux
-INPUT ./kapitler/07_konklusion.aux
-INPUT ./kapitler/07_konklusion.aux
-INPUT kapitler/07_konklusion.aux
 INPUT ./Harmonic Oscillations - First-Semester Project Report.out
 INPUT ./Harmonic Oscillations - First-Semester Project Report.out
 INPUT Harmonic Oscillations - First-Semester Project Report.run.xml
