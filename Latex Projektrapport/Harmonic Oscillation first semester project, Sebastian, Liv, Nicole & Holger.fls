@@ -839,6 +839,11 @@ INPUT ./Figurer/rlc-board-connections.jpeg
 INPUT ./Figurer/rlc-board-connections.jpeg
 INPUT ./Figurer/rlc-board-connections.jpeg
 INPUT ./Figurer/rlc-board-connections.jpeg
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
+INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxmi.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/NewTXMI.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
@@ -861,11 +866,6 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txexs.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txex-bar.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntxsy.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txsys.tfm
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf

@@ -6,34 +6,33 @@
 \contentsline {subsubsection}{Phase angle}{5}{subsubsection*.3}%
 \contentsline {section}{\numberline {2.2}Harmonic oscillation in a torsion pendulum}{5}{section.2.2}%
 \contentsline {section}{\numberline {2.3}Electrical Harmonic Oscillation in an RCL Circuit}{7}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Damped Oscillation}{9}{section.2.4}%
-\contentsline {subsection}{\numberline {2.4.1}Underdamped Oscillation}{9}{subsection.2.4.1}%
-\contentsline {subsection}{\numberline {2.4.2}Critical damping}{9}{subsection.2.4.2}%
-\contentsline {subsection}{\numberline {2.4.3}Overdamping}{10}{subsection.2.4.3}%
-\contentsline {section}{\numberline {2.5}Forced response}{10}{section.2.5}%
+\contentsline {subsection}{\numberline {2.3.1}Damped Oscillation}{9}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Underdamped Oscillation}{9}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Critical damping}{9}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Overdamping}{10}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.3.5}Forced response}{10}{subsection.2.3.5}%
 \contentsline {chapter}{\numberline {3}Experiment 1: Torsion Pendulum}{12}{chapter.3}%
 \contentsline {section}{\numberline {3.1}Description of the experiment}{12}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Experimental setup}{12}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Experimental procedure}{12}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Results}{13}{section.3.4}%
-\contentsline {subsection}{\numberline {3.4.1}Free oscillations}{13}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.1.1}Experimental setup}{12}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Experimental procedure}{12}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Results}{13}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Free oscillations}{13}{subsection.3.2.1}%
 \contentsline {subsubsection}{Natural Undamped Frequency and Initial Conditions}{13}{subsubsection*.6}%
 \contentsline {subsubsection}{Curve fitted free oscillations}{15}{subsubsection*.7}%
-\contentsline {subsection}{\numberline {3.4.2}Driven oscillations}{16}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.2.2}Driven oscillations}{16}{subsection.3.2.2}%
 \contentsline {subsubsection}{Calculating Frequency}{16}{subsubsection*.9}%
 \contentsline {subsubsection}{Amplitude}{17}{subsubsection*.11}%
 \contentsline {subsubsection}{Phase Angle}{17}{subsubsection*.12}%
 \contentsline {chapter}{\numberline {4}Experiment 2: Series RCL Oscillations}{18}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Damping}{18}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Description of the experiment}{18}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Experimental setup}{18}{section.4.3}%
-\contentsline {section}{\numberline {4.4}Experimental procedure}{18}{section.4.4}%
-\contentsline {section}{\numberline {4.5}Results}{19}{section.4.5}%
-\contentsline {subsection}{\numberline {4.5.1}Underdamped response}{19}{subsection.4.5.1}%
-\contentsline {subsection}{\numberline {4.5.2}Critical damping}{20}{subsection.4.5.2}%
-\contentsline {subsection}{\numberline {4.5.3}Overdamped response}{21}{subsection.4.5.3}%
-\contentsline {subsection}{\numberline {4.5.4}Forced-response frequency measurement}{22}{subsection.4.5.4}%
-\contentsline {subsection}{\numberline {4.5.5}Measured frequency sweep}{25}{subsection.4.5.5}%
+\contentsline {section}{\numberline {4.1}Description of the experiment}{18}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Experimental setup}{18}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Experimental procedure}{18}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2}Results}{19}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Underdamped response}{19}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Critical damping}{20}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Overdamped response}{21}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Forced-response frequency measurement}{22}{subsection.4.2.4}%
+\contentsline {subsection}{\numberline {4.2.5}Measured frequency sweep}{25}{subsection.4.2.5}%
 \contentsline {chapter}{\numberline {5}Analogies}{27}{chapter.5}%
 \contentsline {section}{\numberline {5.1}Analogy Between Physical Domains}{27}{section.5.1}%
 \contentsline {section}{\numberline {5.2}Comparison of the Two Physical Systems}{27}{section.5.2}%

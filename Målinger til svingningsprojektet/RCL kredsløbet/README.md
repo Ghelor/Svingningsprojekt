@@ -40,7 +40,13 @@ the magnitude response; this fitted value is not treated as the physical
 resistance. The selected CSV marks Channel 1 as relative and Channel 2 as
 absolute, while similarly named exports may reverse those flags. The CSVs do
 not identify whether absolute magnitudes are peak or RMS, so no peak/RMS
-conversion is applied. The PDF names and
+conversion is applied. The
+`15_bode_magnitude_R1000_capacitor_model_diagnostic.pdf` and
+`16_phase_response_R1000_capacitor_model_diagnostic.pdf` plots apply the
+capacitor-output model to the alternate Channel 1 export for comparison. That
+export has Channel 1 absolute and Channel 2 relative; inverting the latter
+reconstructs the same Channel 1/Channel 2 response, so it is not an independent
+capacitor-voltage measurement. The PDF names and
 `plots/` paths match the references in the LaTeX and Typst reports.
 
 The component scripts can still be run on their own for inspection or
@@ -50,10 +56,11 @@ one-off analyses:
   transient-response PDFs.
 - `Plot_RCL_NetworkAnalyzer_Theory.m` generates supplementary network-analyzer
   comparisons for R = 10 and 0 Ohm.
-- `Plot_RCL_Forced_Response.m` generates the R = 10 Ohm capacitor-response
-  plots and the R = 1000 Ohm-labelled measurement's analytical
-  inductor-output plots. It uses the measured resistance and reports the
-  model-versus-measurement statistics without optimizing a fit parameter.
+- `RCLMethod2Figures.m` generates the report figures, including the forced
+  responses: R = 10 Ohm capacitor-output plots, R = 1000 Ohm inductor-output
+  plots, and the R = 1000 Ohm capacitor-model diagnostic. The diagnostic fits
+  the Channel 1 transfer data; it does not treat the alternate export as a
+  separate capacitor measurement.
 - `Plot_all_RCL_CSV.m` plots all CSV measurements and overlays a theoretical
   response when the circuit values can be identified from the filename.
 - `Plot_all_RCL_CSV_Without_Theory.m` plots all CSV measurements without theory.

@@ -2,28 +2,6 @@
 
 
 
-\section{Damping}
-
-The oscillations of an RCL circuit can be divided into three main groups,
-depending on the damping.
-
-
-
-\textbf{Underdamping}
-For an underdamped system, characterized by \(R^2 \ll 4L/C\), the
-oscillations decay gradually, and their amplitude decreases over time.
-
-\textbf{Critical damping}
-Under critical damping, as shown in Figure~\ref{fig:damping-response}, the
-response decays without oscillating. This occurs when the resistance and
-capacitance satisfy:
-\begin{equation}
-	R^2 =4L/C
-\end{equation}
-
-
-\textbf{Overdamping}
-
 \section{Description of the experiment}
 The purpose of this experiment is to examine the oscillatory motion of a
 mechanical torsion pendulum. A torsion pendulum consists of a disc that can
@@ -34,7 +12,7 @@ and external forces. By measuring the angle of the pendulum as a function of
 time, we can analyze its motion and compare it with the theoretical model of
 harmonic and damped oscillations.
 
-\section{Experimental setup}
+\subsection{Experimental setup}
 The experimental setup consists of a round metal disc mounted on a rotary
 motion sensor at the top of a stand. A spring is connected to each side of
 the disc by a string. The strings are wrapped around the disc so that the
@@ -43,7 +21,7 @@ the setup and pulls a string, causing the disc to rotate. The motor applies
 an external force to the system, allowing us to investigate the disc's
 oscillations. The rotation sensor measures the angle of the disc as a
 function of time and transfers the measurements to a computer for analysis.
-\section{Experimental procedure}
+\subsection{Experimental procedure}
 The experimental setup shown in Figures~\ref{fig:rlc-setup-overview}--\ref{fig:rlc-board-connections} was used to investigate both free and driven oscillations. During the measurements, one channel of the measurement unit recorded the amplified input voltage supplied to the circuit, while a second channel measured the voltage across a component, such as the resistor or capacitor, to observe the system's response. To examine driven oscillations, MATLAB was used to sweep through a range of driving frequencies. This made it possible to measure changes in amplitude and phase and to identify the resonant frequency. Additionally, the resistor, capacitor, and inductor values were changed to produce different damping regimes for comparison with the theoretical model.
 
 \begin{figure}[H]
@@ -432,6 +410,9 @@ to see whether the peak magnitude disappears when the damping ratio is above
     \label{fig:forced-response-r1000}
 \end{figure}
 For this measurement, we see that their is something wrong with the data, since the measured magnitude response still have a very high peak, even though the damping ratio are well above the threshold at \(\zeta=1/\sqrt{2}\), on the fitted model the magnitude response fits greater with a \(33,9 \Omega\) resistance. 
+
+
+
 \subsection{Measured frequency sweep}
 
 While determining the oscillating inhomogeneous response of the RCL circuit,

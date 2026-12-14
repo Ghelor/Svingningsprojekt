@@ -10,38 +10,55 @@ Sign & Definition & SI unit \\
 \endhead
 \(x\) & Generalized displacement; the general harmonic-oscillation coordinate & varies \\
 \(\theta\) & Angular displacement of the torsion pendulum & rad \\
+\(\theta_0\) & Initial angular displacement or driving-angle amplitude & rad \\
 \(\dot{\theta}\) & Angular velocity & rad/s \\
+\(\widetilde{\theta}_0\) & Amplitude of the driver's angular velocity & rad/s \\
 \(\ddot{\theta}\) & Angular acceleration & rad/s\(^{2}\) \\
 \(Q\) & Electric charge or Quality factor & C or unitless\\
-\(V_c\) & Voltage across the capacitor & V \\
+\(V_C\) & Voltage across the capacitor & V \\
 \(t\) & Time & s \\
+\(m\) & Mass of the torsion-pendulum disc & kg \\
+\(g\) & Acceleration due to gravity & m/s\(^{2}\) \\
+\(\Delta l\) & Extension of the linear spring & m \\
 \(\zeta\) & Damping ratio & --- \\
 \(\omega_0\) & Undamped natural angular frequency & rad/s \\
-\(\omega_{\mathrm d}\) & Damped angular frequency & rad/s \\
+\(\omega_{\mathrm d},\omega_d\) & Damped angular frequency & rad/s \\
 \(\omega_{\mathrm r}\) & Resonance angular frequency & rad/s \\
 \(\omega_{\mathrm{peak}}\) & Angular frequency of maximum response amplitude & rad/s \\
 \(\omega\) & Angular frequency of the driving force or voltage & rad/s \\
+\(f_n\) & Natural frequency & Hz \\
+\(f_{\mathrm{peak}}\) & Frequency of maximum response amplitude & Hz \\
 \(\varphi\) & Phase shift & rad \\
 \(f\) & Generalized forcing term & varies \\
-\(f_0\) & Amplitude of the generalized forcing term & varies \\
+\(f_0\) & Amplitude of the generalized forcing term; for the RCL circuit, \(V_0/(LC)\) & varies (V/s\(^{2}\) for RCL) \\
 \(V_0\) & Amplitude of the supply voltage & V \\
 \(Z_0\) & Complex response amplitude & varies \\
-\(r,r_1,r_2\) & Characteristic roots & s\(^{-1}\) \\
+\(A(\omega)\) & Complex amplitude of the forced capacitor-voltage response & V \\
+\(V_{C,h}\) & Homogeneous (transient) capacitor-voltage response & V \\
+\(r\) & Radius of the torsion-pendulum disc & m \\
+\(r_1,r_2\) & Characteristic roots of the RCL response & s\(^{-1}\) \\
 \(A,B,C_1,C_2\) & Constants determined by initial conditions & varies \\
 \(\tau\) & Net torque in the torsion pendulum & N\,m \\
 \(\tau_{\mathrm k}\) & Restoring torsion torque & N\,m \\
 \(\tau_{\mathrm D}\) & Damping torque & N\,m \\
 \(\tau_{\mathrm e}\) & Applied external torque & N\,m \\
 \(I\) & Moment of inertia or electric current, as indicated by the context & kg\,m\(^{2}\) or A \\
-\(k\) & Torsional spring constant & N\,m/rad \\
+\(k\) & Linear spring constant & N/m \\
+\(\kappa\) & Torsional spring constant of the pendulum system & N\,m/rad \\
 \(b\) & Mechanical damping coefficient & N\,m\,s/rad \\
-\(R\) & Resistance or radius, as indicated by the context & \(\Omega\) or m \\
+\(R\) & Resistance in the RCL circuit or sensor radius in the torsion-pendulum setup & \(\Omega\) or m \\
+\(R_{\mathrm{critical}}\) & Critical resistance for the RCL circuit & \(\Omega\) \\
+\(R_{\mathrm{model}}\) & Resistance used in the theoretical RCL model & \(\Omega\) \\
 \(V_s\) & Supply voltage & V \\
 \(V_R,V_L\) & Voltage across resistor and inductor & V \\
 \(L\) & Inductance & H \\
 \(C\) & Capacitance & F \\
-\(\alpha\) & Electrical damping factor \(R/(2L)\) & s\(^{-1}\) \\
+\(\alpha\) & RCL damping rate \(R/(2L)\) & s\(^{-1}\) \\
+\(\beta\) & Overdamped root offset \(\sqrt{\alpha^2-\omega_0^2}\) & s\(^{-1}\) \\
 \(\tau_{\mathrm d}\) & Damping time constant & s \\
+\(R^2\) & Coefficient of determination for a model fit & unitless \\
+\(\mathrm{NRMSE}\) & Normalized root-mean-square error & \% \\
+\(\mathrm{RMSE}\) & Root-mean-square error (phase response) & degrees \\
 \(\mathrm{i}\) & Imaginary unit & --- \\
 \bottomrule
 \end{longtable}
