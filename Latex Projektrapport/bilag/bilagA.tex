@@ -218,55 +218,31 @@ Sebastian wrote the theory chapter for the torsion pendulum, the results chapter
 \section*{Torsion pendulum}
 \lstinputlisting[
 language=Matlab,
-caption={Free torsion-pendulum analysis},
+caption={Free torsion-pendulum analysis and curve fitting},
 label={lst:torsion-pendulum}
-]{bilag/scripts/ProjektFrieSvingninger.m}
+]{\detokenize{../Målinger til svingningsprojektet/Torsionspendul/ProjektFrieSvingninger.m}}
+
+\lstinputlisting[
+language=Matlab,
+caption={Theoretical amplitude for driven torsion-pendulum oscillations},
+label={lst:torsion-amplitude}
+]{\detokenize{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalAmplitude.m}}
+
+\lstinputlisting[
+language=Matlab,
+caption={Theoretical phase angle for driven torsion-pendulum oscillations},
+label={lst:torsion-phase}
+]{\detokenize{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalPhaseangle.m}}
 
 \section*{RCL circuit}
 \lstinputlisting[
 language=Matlab,
-caption={Main RCL report plot script},
+caption={RCL experiment report figure generator},
 label={lst:rlc-main}
-]{bilag/scripts/Matlabscript.m}
+]{\detokenize{../Målinger til svingningsprojektet/RCL kredsløbet/scripts/RCLMethod2Figures.m}}
 
 \lstinputlisting[
 language=Matlab,
-caption={Forced-response plot script},
-label={lst:rlc-forced}
-]{bilag/scripts/Plot_RCL_Forced_Response.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={Network-analyzer theory plot script},
-label={lst:rlc-network}
-]{bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={Transient-response theory plot script},
+caption={Transient-response analysis helper used by the RCL report generator},
 label={lst:rlc-transient}
-]{bilag/scripts/Plot_RCL_Transient_Theory.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={Selected RCL CSV plot script},
-label={lst:rlc-selected-csv}
-]{bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={All RCL CSV plot script},
-label={lst:rlc-all-csv}
-]{bilag/scripts/Plot_all_RCL_CSV.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={All RCL CSV plot script without theory},
-label={lst:rlc-all-csv-no-theory}
-]{bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={Critical-damping plot script},
-label={lst:rlc-critical}
-]{bilag/scripts/Plot_critical_damping_136_8Ohm.m}
+]{\detokenize{../Målinger til svingningsprojektet/RCL kredsløbet/scripts/generateTransientResponseFigures.m}}

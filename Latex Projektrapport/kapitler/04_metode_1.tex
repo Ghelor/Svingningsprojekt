@@ -7,7 +7,7 @@ mechanical torsion pendulum. A torsion pendulum consists of a disc that can
 rotate around a fixed axis. A wire provides a restoring torque that opposes
 the disc's rotation. The experiment investigates the pendulum's oscillations
 and how they are affected by the damping.
-By measuring the angle of the pendulum as a function of time, we can analyse
+By measuring the angle of the pendulum as a function of time, we can analyze
 its motion and compare it with the theoretical model of driven and free
 oscillations.
 
@@ -22,11 +22,11 @@ oscillations. We had two sensors in the system, one at the top, measuring the ro
 and one at the bottom, measuring the driver. This data was processed in the software PASCO, which the two sensors was connected to. 
 
 \section{Experimental procedure}
-Our goal was to optain as wide a range as possible of different levels of damping.
+Our goal was to obtain as wide a range as possible of different levels of damping.
 Ideally, one would be able to produce an underdamped, overdamped and critically damped
-graph, however, we were limited by the strenght of our magnet, to only an underdamped setup. 
-Instead we measured three different positions for the magnet, one as far away as we could, one as close as possible, and one in the middle. 
-These were described as 6,5 mm, 5 mm and 3,5 mm respectively in our data analysis, although please note this was not the distance between the magnet and the disc. 
+graph, however, we were limited by the strength of our magnet, to only an underdamped setup. 
+Instead, we measured three different positions for the magnet, one as far away as we could, one as close as possible, and one in the middle. 
+These were described as 6.5 mm, 5 mm and 3.5 mm respectively in our data analysis, although please note this was not the distance between the magnet and the disc. 
 We made sure not to move the magnet between measuring free versus driven oscillations, so that our damping factor would be an exact match for later analysis. 
 When recording the free oscillations, we manually turned the disc to a specific position by hand, and let it go. We then recorded as the disc would  oscillate and slowly come to a stop. 
 We repeated this step three times for each damping, and calculated its average position to minimize the chance of a single rogue measurement impacting the results. 
@@ -45,7 +45,7 @@ Since the damping \(\zeta\) is the only variable we cannot calculate, we are fir
 using MatLab to determine the damping for the free oscillations, and then inserting those values for \(\zeta\) in the theoretical amplitude and phase angle. 
 \subsection{Free oscillations}
 \subsubsection{Natural Undamped Frequency and Initial Conditions}
-Since we know that the oscillations from the mechaniacal system were all underdamped, our solution, for the free oscillations comes at the form
+Since we know that the oscillations from the mechanical system were all underdamped, our solution, for the free oscillations comes at the form
 \[
 		x_{\mathrm h}(t)=e^{-\zeta\omega_0t}
 		\left(A\cos(\omega_{\mathrm d}t)+B\sin(\omega_{\mathrm d}t)\right).
@@ -244,7 +244,7 @@ B=\frac{\zeta A}{\sqrt{1-\zeta^2}}.
 \]
 
 \subsubsection{Curve fitted free oscillations}
-Using the values for \(\omega_0\) and initial conditions as described in the previous chapter, MatLab was used to fit the experimental data to the best value for \(\zeta\). 
+Using the values for \(\omega_0\) and initial conditions as described in the previous chapter, MATLAB was used to fit the experimental data to the best value for \(\zeta\). 
 
 \begin{figure}[H]
     \centering
@@ -260,7 +260,7 @@ As can be seen on XXX, the values for \(\zeta\) was the following
 
 6.5 mm | \(\zeta\) = 0.16
 
-These results sound believeable, given that the furtherst magnet placement had the lowest damping
+These results sound believable, given that the furthest magnet placement had the lowest damping
 and the closest had the highest. 
 From the data, it is also clearly visible that the damping is not linear in terms of magnet placement,
 given that the data and theory for 5 mm and 6.5 mm is much closer to each other, than between 5 mm and 3.5 mm, even though the difference in magnet placement is the same for both. 
