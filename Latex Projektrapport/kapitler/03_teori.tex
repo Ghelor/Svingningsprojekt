@@ -118,7 +118,7 @@ homogeneous solution to the second-order differential equation
 \end{equation}
 The constants \(A\) and \(B\) are determined by the initial conditions.
 
-\subsection{Forced Response}
+\subsection{Forced response}
 
 For a sinusoidal driving force, the equation of motion is
 \begin{equation}
@@ -193,7 +193,7 @@ Below are two graphs representing the amplitude and phase-angle as a function of
 	\label{fig:damping-response}
 \end{figure}
 
-As can be seen in Figure~\ref{theoretical-amplitude}, there is a single point where the amplitude is at its maximum. The corresponding frequency is the resonance frequency, \(\omega_r\). We can easily derive a formula for \(\omega_r\) by differentiating the equation for the amplitude with reference to \(\omega\), and setting it equal to zero. We can simplify by only differentiating the denominator, since the numerator is a constant. We get
+As can be seen in Figure~\ref{fig:theoretical-amplitude}, there is a single point where the amplitude is at its maximum. The corresponding frequency is the resonance frequency, \(\omega_r\). We can easily derive a formula for \(\omega_r\) by differentiating the equation for the amplitude with reference to \(\omega\), and setting it equal to zero. We can simplify by only differentiating the denominator, since the numerator is a constant. We get
 \begin{equation}
     \frac{d}{d\omega}\left((\omega_0^2-\omega^2)^2+(2\zeta\omega_0\omega)^2\right)=0
 \end{equation}
@@ -204,7 +204,7 @@ When evaluating the equation, we get
 This is our formula for the resonance frequency. 
 
 Please note, if \(\zeta<1/\sqrt{2}\), there will be no real solution. This also means that there exists no resonance frequency unless the system is significantly underdamped. 
-This is the reason why in Figure~\ref{theoretical-amplitude}, the resonance frequency decreases, as the damping decreases, eventually disappearing by \(zeta\) = 0.8. 
+This is the reason why in Figure~\ref{fig:theoretical-amplitude}, the resonance frequency decreases, as the damping decreases, eventually disappearing by \(zeta\) = 0.8. 
 Therefore, one is able to have an underdamped system without a real resonance frequency. 
 
 As an example, the general solution for an overdamped system is
