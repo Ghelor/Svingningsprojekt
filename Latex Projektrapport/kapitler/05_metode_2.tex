@@ -25,26 +25,12 @@ capacitance satisfy:
 \textbf{Overdamping}
 
 \section{Description of the experiment}
-The purpose of this experiment is to examine the oscillatory motion of a
-mechanical torsion pendulum. A torsion pendulum consists of a disc that can
-rotate around a fixed axis. A wire produces a restoring torque that opposes
-the rotation when the disc is turned. The experiment investigates the
-pendulum's oscillations and how they are affected by factors such as damping
-and external forces. By measuring the angle of the pendulum as a function of
-time, we can analyze its motion and compare it with the theoretical model of
-harmonic and damped oscillations.
+The purpose of this experiment is to examine the oscillatory behavior in an electrical second-order system, specifically a series RLC circuit consisting of a resistor (R), a capacitor (C), and an inductor (L). By applying an external driving voltage to the circuit and measuring the resulting electrical response, the dynamic behavior of the system can be analyzed in both the time and frequency domains. The experiment aims to investigate how the circuit responds to free and driven oscillations, and how changing the component parameters affects the resonant frequency, phase angle, and damping of the system, ranging from underdamped to critically damped and overdamped states.The purpose of this experiment is to examine the oscillatory behavior in an electrical second-order system, specifically a series RLC circuit consisting of a resistor (R), a capacitor (C), and an inductor (L). By applying an external driving voltage to the circuit and measuring the resulting electrical response, the dynamic behavior of the system can be analyzed in both the time and frequency domains. The experiment aims to investigate how the circuit responds to free and driven oscillations, and how changing the component parameters affects the resonant frequency, phase angle, and damping of the system, ranging from underdamped to critically damped and overdamped states.
 
 \section{Experimental setup}
-The experimental setup consists of a round metal disc mounted on a rotary
-motion sensor at the top of a stand. A spring is connected to each side of
-the disc by a string. The strings are wrapped around the disc so that the
-springs hang vertically on either side. A motor is mounted at the bottom of
-the setup and pulls a string, causing the disc to rotate. The motor applies
-an external force to the system, allowing us to investigate the disc's
-oscillations. The rotation sensor measures the angle of the disc as a
-function of time and transfers the measurements to a computer for analysis.
+The experimental setup consists of an RLC circuit connected to a custom power amplifier board and controlled via a Digilent Analog Discovery 2 usb measurement unit, as shown in figure x. The usb measurement device is connected to a computer running matlab scripts, which act as both a signal generator and a digital oscilloscope. Because the output current from the usb unit is limited, the generated voltage signal is routed directly into the attached amplifier board. This board amplifies the signal before sending it through the screw terminals to the series RLC components, ensuring a sufficiently strong driving signal for the measurements. 
 \section{Experimental procedure}
-The experimental setup shown in Figures~\ref{fig:rlc-setup-overview}--\ref{fig:rlc-board-connections} was used to investigate both free and driven oscillations. During the measurements, one channel of the measurement unit recorded the amplified input voltage supplied to the circuit, while a second channel measured the voltage across a component, such as the resistor or capacitor, to observe the system's response. To examine driven oscillations, MATLAB was used to sweep through a range of driving frequencies. This made it possible to measure changes in amplitude and phase and to identify the resonant frequency. Additionally, the resistor, capacitor, and inductor values were changed to produce different damping regimes for comparison with the theoretical model.
+The experimental setup shown in Figures~\ref{fig:rlc-setup-overview}--\ref{fig:rlc-board-connections} was used to investigate both free and driven oscillations. During the measurements, one channel of the measurement unit recorded the amplified input voltage supplied to the circuit, while a second channel measured the voltage across a specific component, such as the resistor or capacitor to observe the system's response. To examine driven oscillations, matlab was used to sweep through a range of driving frequencies, making it possible to measure how the amplitude and phase angle changed and to identify the resonant frequency. Additionally, by changing the values of the resistor, capacitor, and inductor in the circuit, different damping regimes could be realized and recorded for comparison with the theoretical model.
 
 \begin{figure}[H]
     \centering
