@@ -25,14 +25,14 @@
 \contentsline {subsubsection}{Phase Angle}{17}{subsubsection*.12}%
 \contentsline {chapter}{\numberline {4}Experiment 2: Series RCL Oscillations}{18}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Description of the experiment}{18}{section.4.1}%
-\contentsline {subsection}{\numberline {4.1.1}Experimental setup}{18}{subsection.4.1.1}%
-\contentsline {subsection}{\numberline {4.1.2}Experimental procedure}{18}{subsection.4.1.2}%
-\contentsline {section}{\numberline {4.2}Results}{19}{section.4.2}%
-\contentsline {subsection}{\numberline {4.2.1}Underdamped response}{19}{subsection.4.2.1}%
-\contentsline {subsection}{\numberline {4.2.2}Critical damping}{20}{subsection.4.2.2}%
-\contentsline {subsection}{\numberline {4.2.3}Overdamped response}{21}{subsection.4.2.3}%
-\contentsline {subsection}{\numberline {4.2.4}Forced-response frequency measurement}{22}{subsection.4.2.4}%
-\contentsline {subsection}{\numberline {4.2.5}Measured frequency sweep}{25}{subsection.4.2.5}%
+\contentsline {section}{\numberline {4.2}Experimental setup}{18}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Experimental procedure}{18}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Results}{19}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Underdamped response}{19}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Critical damping}{20}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}Overdamped response}{21}{subsection.4.4.3}%
+\contentsline {subsection}{\numberline {4.4.4}Forced-response frequency measurement}{22}{subsection.4.4.4}%
+\contentsline {subsection}{\numberline {4.4.5}Measured frequency sweep}{25}{subsection.4.4.5}%
 \contentsline {chapter}{\numberline {5}Analogies}{27}{chapter.5}%
 \contentsline {section}{\numberline {5.1}Analogy Between Physical Domains}{27}{section.5.1}%
 \contentsline {section}{\numberline {5.2}Comparison of the Two Physical Systems}{27}{section.5.2}%
