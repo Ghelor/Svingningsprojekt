@@ -22,35 +22,35 @@
 \contentsline {subsection}{\numberline {3.2.2}Driven oscillations}{16}{subsection.3.2.2}%
 \contentsline {subsubsection}{Calculating Frequency}{16}{subsubsection*.9}%
 \contentsline {subsubsection}{Amplitude}{17}{subsubsection*.11}%
-\contentsline {subsubsection}{Phase Angle}{17}{subsubsection*.12}%
-\contentsline {chapter}{\numberline {4}Experiment 2: Series RCL Oscillations}{18}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Description of the experiment}{18}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Experimental setup}{18}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Experimental procedure}{18}{section.4.3}%
-\contentsline {section}{\numberline {4.4}Results}{19}{section.4.4}%
-\contentsline {subsection}{\numberline {4.4.1}Underdamped response}{19}{subsection.4.4.1}%
-\contentsline {subsection}{\numberline {4.4.2}Critical damping}{20}{subsection.4.4.2}%
-\contentsline {subsection}{\numberline {4.4.3}Overdamped response}{21}{subsection.4.4.3}%
-\contentsline {subsection}{\numberline {4.4.4}Forced-response frequency measurement}{22}{subsection.4.4.4}%
-\contentsline {subsection}{\numberline {4.4.5}Measured frequency sweep}{25}{subsection.4.4.5}%
-\contentsline {chapter}{\numberline {5}Analogies}{27}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Analogy Between Physical Domains}{27}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Comparison of the Two Physical Systems}{27}{section.5.2}%
-\contentsline {subsection}{\numberline {5.2.1}Differences Between the Systems}{27}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.2.2}Similarities Between the Systems}{27}{subsection.5.2.2}%
-\contentsline {subsection}{\numberline {5.2.3}Comparison at Component Level}{28}{subsection.5.2.3}%
-\contentsline {section}{\numberline {5.3}Influence of the System Parameters}{28}{section.5.3}%
-\contentsline {subsection}{\numberline {5.3.1}Torsion Pendulum}{28}{subsection.5.3.1}%
-\contentsline {subsection}{\numberline {5.3.2}RCL Circuit}{28}{subsection.5.3.2}%
-\contentsline {section}{\numberline {5.4}Practical Control of Damped Second-Order Oscillations}{29}{section.5.4}%
-\contentsline {section}{\numberline {5.5}Comparison of Experimental and Theoretical Results}{29}{section.5.5}%
-\contentsline {subsection}{\numberline {5.5.1}Torsion Pendulum}{29}{subsection.5.5.1}%
-\contentsline {subsection}{\numberline {5.5.2}RCL Circuit}{30}{subsection.5.5.2}%
-\contentsline {section}{\numberline {5.6}Applications of Analogies in Physics}{30}{section.5.6}%
-\contentsline {chapter}{\numberline {6}Conclusion}{31}{chapter.6}%
-\contentsline {chapter}{\numberline {A}List of signs}{35}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Group contract}{37}{appendix.B}%
-\contentsline {chapter}{\numberline {C}Project schedule}{39}{appendix.C}%
-\contentsline {chapter}{\numberline {D}Declaration of the use of AI}{40}{appendix.D}%
-\contentsline {chapter}{\numberline {E}Author contribution list}{41}{appendix.E}%
-\contentsline {chapter}{\numberline {F}Matlab script code}{43}{appendix.F}%
+\contentsline {subsubsection}{Phase Angle}{18}{subsubsection*.12}%
+\contentsline {chapter}{\numberline {4}Experiment 2: Series RCL Oscillations}{19}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Description of the experiment}{19}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Experimental setup}{19}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Experimental procedure}{19}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Results}{20}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Underdamped response}{20}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Critical damping}{21}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}Overdamped response}{22}{subsection.4.4.3}%
+\contentsline {subsection}{\numberline {4.4.4}Forced-response frequency measurement}{23}{subsection.4.4.4}%
+\contentsline {subsection}{\numberline {4.4.5}Measured frequency sweep}{26}{subsection.4.4.5}%
+\contentsline {chapter}{\numberline {5}Analogies}{28}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Analogy Between Physical Domains}{28}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Comparison of the Two Physical Systems}{28}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Differences Between the Systems}{28}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Similarities Between the Systems}{28}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Comparison at Component Level}{29}{subsection.5.2.3}%
+\contentsline {section}{\numberline {5.3}Influence of the System Parameters}{29}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Torsion Pendulum}{29}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}RCL Circuit}{29}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}Practical Control of Damped Second-Order Oscillations}{30}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Comparison of Experimental and Theoretical Results}{30}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Torsion Pendulum}{30}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}RCL Circuit}{31}{subsection.5.5.2}%
+\contentsline {section}{\numberline {5.6}Applications of Analogies in Physics}{31}{section.5.6}%
+\contentsline {chapter}{\numberline {6}Conclusion}{32}{chapter.6}%
+\contentsline {chapter}{\numberline {A}List of signs}{36}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Group contract}{38}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Project schedule}{40}{appendix.C}%
+\contentsline {chapter}{\numberline {D}Declaration of the use of AI}{41}{appendix.D}%
+\contentsline {chapter}{\numberline {E}Author contribution list}{42}{appendix.E}%
+\contentsline {chapter}{\numberline {F}Matlab script code}{44}{appendix.F}%

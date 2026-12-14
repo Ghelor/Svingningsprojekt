@@ -305,7 +305,60 @@ script, as can be seen below.
 \end{figure}
 
 \subsubsection{Amplitude}
+When calculating the theoretical amplitude, we start by dividing our
+expression for the amplitude \(A(\omega)\) by \(A(0)\). This results in
+the curve being standardized by always starting at \((0,1)\), which
+makes comparison with the experimental data significantly easier.
 
+\[
+A(0)
+=
+\frac{f_0}
+{\sqrt{\left(-0^2+\omega_0^2\right)^2+\left(2\zeta\omega_0 i\cdot 0\right)^2}}
+=
+\frac{f_0}{\omega_0^2}
+\]
+
+Therefore,
+
+\[
+\frac{A(\omega)}{A(0)}
+=
+\frac{
+\dfrac{f_0}
+{\sqrt{\left(-\omega^2+\omega_0^2\right)^2+\left(2\zeta\omega_0 i\omega\right)^2}}
+}
+{\dfrac{f_0}{\omega_0^2}}
+=
+\frac{\omega_0^2}
+{\sqrt{\left(-\omega^2+\omega_0^2\right)^2+\left(2\zeta\omega_0 i\omega\right)^2}}.
+\]
+
+Dividing both the numerator and denominator by \(\omega_0^2\) gives
+
+\[
+\frac{A(\omega)}{A(0)}
+=
+\frac{1}
+{\sqrt{
+\left(
+1-\left(\frac{\omega}{\omega_0}\right)^2
+\right)^2
++
+\left(
+2\zeta\frac{\omega}{\omega_0}
+\right)^2
+}}.
+\]
+
+Below is the plotted function.
+
+As can be seen, the experimental plot matches the shape of the theoretical
+curve. However, there is still a significant deviation, especially for the
+\(5\,\mathrm{mm}\) and \(6.5\,\mathrm{mm}\) curves, where both the peak
+amplitude and resonance frequency differ from the experimental data. This
+indicates that the theoretical values of \(\zeta\) and \(\omega_0\) differ
+from their actual values in the physical system.
 
 
 \subsubsection{Phase Angle}
