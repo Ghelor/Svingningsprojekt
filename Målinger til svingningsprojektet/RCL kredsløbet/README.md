@@ -12,22 +12,25 @@ calculated from the resistance recorded for each measurement, using
 
 ## Recommended report workflow
 
-Run `scripts/Matlabscript.m` in MATLAB to generate the report figures. It is a
-self-contained entry point with clearly separated transient, network-analyzer,
-and forced-response sections; it does not depend on the other plotting scripts.
-Paths are resolved relative to the script, and the exported PDFs are written to
-`plots/`. The 136.8 Ohm CSV is read from `data/` when present, otherwise from
-the OneDrive measurement folder.
+Run `scripts/Matlabscript.m` in MATLAB to generate the report figures. It is the
+entry point for the transient, network-analyzer, and forced-response sections;
+transient plots use the shared `generateTransientResponseFigures.m` helper.
+Paths are resolved relative to the scripts, and the exported PDFs are written
+to `plots/`. The 136.8 Ohm CSV is read from `data/` when present, otherwise
+from the OneDrive measurement folder.
 
-The script generates transient plots 17–23, the network-analyzer comparison
+The script generates grouped transient-response PDFs for the underdamped,
+near-critical, and overdamped regimes, the network-analyzer comparison
 plots 06 and 12–14, the forced-response plots 10, 11, 15, and 16, and the
 measurement plots. The three R = 10 Ohm sweep plots overlay the nominal
 time-domain capacitor response driven by the measured input and are saved with
 the suffix `_with_theory.pdf`. The other measurement plots include
 `01_measured_sweep_signals_R10.pdf` and the network-analyzer measurement plot
-without a theoretical overlay. Transient plots show the measured input,
-measured capacitor voltage, and theoretical model together, with fit details
-below the graph. The forced-response plots use the channel marked `Relative: yes` directly as
+without a theoretical overlay. Each grouped transient PDF overlays all
+measured capacitor-voltage traces and theoretical fits for that damping regime
+on the same axes. Colors distinguish resistances, solid lines show measured
+data, dashed lines show fits, and the legend reports fit statistics. The
+forced-response plots use the channel marked `Relative: yes` directly as
 the measured transfer ratio. The R = 10 Ohm plot compares this with the
 capacitor-output particular solution. The measurement labelled R = 1000 Ohm
 uses the analytical inductor-output transfer function because the measured
@@ -43,7 +46,8 @@ conversion is applied. The PDF names and
 The component scripts can still be run on their own for inspection or
 one-off analyses:
 
-- `Plot_RCL_Transient_Theory.m` generates the measured transient-response fits.
+- `Plot_RCL_Transient_Theory.m` generates the grouped measured
+  transient-response PDFs.
 - `Plot_RCL_NetworkAnalyzer_Theory.m` generates supplementary network-analyzer
   comparisons for R = 10 and 0 Ohm.
 - `Plot_RCL_Forced_Response.m` generates the R = 10 Ohm capacitor-response
@@ -54,7 +58,7 @@ one-off analyses:
   response when the circuit values can be identified from the filename.
 - `Plot_all_RCL_CSV_Without_Theory.m` plots all CSV measurements without theory.
 - `Plot_Selected_RCL_CSV_Without_Theory.m` plots a selected subset without theory.
-- `Plot_critical_damping_136_8Ohm.m` independently regenerates the near-critical
-  136.8 Ohm transient plot.
+- `Plot_critical_damping_136_8Ohm.m` regenerates the grouped near-critical
+  transient-response PDF.
 - `Grafer for målinger men nu i python.py` contains a Python version of the
   exploratory R = 10 Ohm plots.

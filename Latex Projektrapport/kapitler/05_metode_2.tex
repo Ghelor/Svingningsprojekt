@@ -14,7 +14,7 @@ For an underdamped system, characterized by \(R^2 \ll 4L/C\), the
 oscillations decay gradually, and their amplitude decreases over time.
 
 \textbf{Critical damping}
-Under critical damping, as shown in Figure~\ref{fig:dampingfigur}, the
+Under critical damping, as shown in Figure~\ref{fig:damping-response}, the
 response decays without oscillating. This occurs when the resistance and
 capacitance satisfy:
 \begin{equation}
@@ -71,7 +71,7 @@ The experimental setup shown in Figures~\ref{fig:rlc-setup-overview}--\ref{fig:r
 % TODO: Add the electrical components used in the experiment.
 
 \section{Results}
-We measured and collected data for the RLC circuit's different damping
+We measured and collected data for the RCL circuit's different damping
 regimes and transient responses. For the initial measurements, we kept the
 capacitance and inductance constant at \(C = 1\,\mathrm{\mu F}\) and
 \(L = 4.7\,\mathrm{mH}\), and changed only the resistance to produce the
@@ -126,7 +126,6 @@ these component values as:
             \left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)\)} \\
         \bottomrule
     \end{tabular}
-    \label{tab:underdamped-parameters}
 \end{table}
 
 \begin{table}[H]
@@ -151,19 +150,9 @@ these component values as:
 
 \begin{figure}[H]
     \centering
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf}
-        \caption{Underdamped response for \(R=10\,\Omega\),
-        \(R^2=0.654\), and \(\mathrm{NRMSE}=7.32\%\).}
-    \end{subfigure}\hfill
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf}
-        \caption{Underdamped response for \(R=100\,\Omega\),
-        \(R^2=0.985\), and \(\mathrm{NRMSE}=0.84\%\).}
-    \end{subfigure}
-    \caption{Underdamped transient responses.}
+    \includegraphics[width=0.95\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf}
+    \caption{Underdamped transient responses for \(R=10\,\Omega\) and
+    \(R=100\,\Omega\), with measured and theoretical responses shown together.}
 \end{figure}
 
 \subsection{Critical damping}
@@ -191,19 +180,9 @@ these component values as:
 
 \begin{figure}[H]
     \centering
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf}
-        \caption{Underdamped response for \(R=130\,\Omega\),
-        \(R^2=0.992\), and \(\mathrm{NRMSE}=0.62\%\).}
-    \end{subfigure}\hfill
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf}
-        \caption{Near-critical response for \(R=136.8\,\Omega\),
-        \(R^2=0.992\), and \(\mathrm{NRMSE}=1.40\%\).}
-    \end{subfigure}
-    \caption{Responses near critical damping.}
+    \includegraphics[width=0.95\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf}
+    \caption{Measured and theoretical transient responses near critical
+    damping for \(R=130\,\Omega\) and \(R=136.8\,\Omega\).}
 \end{figure}
 
 \subsection{Overdamped response}
@@ -231,27 +210,10 @@ these component values as:
 
 \begin{figure}[H]
     \centering
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf}
-        \caption{Overdamped response for \(R=1000\,\Omega\),
-        \(R^2=0.992\), and \(\mathrm{NRMSE}=0.89\%\).}
-    \end{subfigure}\hfill
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf}
-        \caption{Overdamped response for \(R=150\,\Omega\),
-        \(R^2=0.992\), and \(\mathrm{NRMSE}=1.37\%\).}
-    \end{subfigure}
-
-    \vspace{0.5em}
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf}
-        \caption{Overdamped response for \(R=200\,\Omega\),
-        \(R^2=0.995\), and \(\mathrm{NRMSE}=0.39\%\).}
-    \end{subfigure}
-    \caption{Overdamped transient responses.}
+    \includegraphics[width=0.95\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_overdamped.pdf}
+    \caption{Overdamped transient responses for \(R=150\,\Omega\),
+    \(R=200\,\Omega\), and \(R=1000\,\Omega\), with measured and theoretical
+    responses shown together.}
 \end{figure}
 
 
@@ -392,9 +354,9 @@ For the first measurement, we tried to measure and compare the inhomogeneous wav
     \end{subfigure}
     \caption{Bode analysis for the \(R=10\,\Omega\) forced response.
     The analytical model using \(R=10\,\Omega\) has \(R^2=-1.219\) and
-    \(\mathrm{NRMSE}=44.35\%\) for the magnitude response. For the phase
+    \ensuremath{\mathrm{NRMSE}=44.35\%} for the magnitude response. For the phase
     response, the same model has \(R^2=0.899\) and
-    \(\mathrm{NRMSE}=13.30\%\).}
+    \ensuremath{\mathrm{NRMSE}=13.30\%}.}
     \label{fig:forced-response-r10}
 \end{figure}
 
@@ -465,22 +427,22 @@ to see whether the peak magnitude disappears when the damping ratio is above
     \end{subfigure}
     \caption{Bode analysis of the overdamped \(R=1000\,\Omega\) response.
     The analytical model using \(R=1000\,\Omega\) has \(R^2=-1.682\) and
-    \(\mathrm{NRMSE}=45.27\%\) for the magnitude response and
-    \(\mathrm{RMSE}=55.54^\circ\) for the phase response.}
+    \ensuremath{\mathrm{NRMSE}=45.27\%} for the magnitude response and
+    \ensuremath{\mathrm{RMSE}=55.54^\circ} for the phase response.}
     \label{fig:forced-response-r1000}
 \end{figure}
-For this measurement, we that something is wrong with the data, since the measured magnitude response still have a very high peak, even though the damping ratio are well above the threshold at \(\zeta=1/\sqrt{2}\), on the fitted model the magnitude response fits greater with a \(33,9 \Omega\) resistance. 
+For this measurement, we see that their is something wrong with the data, since the measured magnitude response still have a very high peak, even though the damping ratio are well above the threshold at \(\zeta=1/\sqrt{2}\), on the fitted model the magnitude response fits greater with a \(33,9 \Omega\) resistance. 
 \subsection{Measured frequency sweep}
 
 While determining the oscillating inhomogeneous response of the RCL circuit,
-the frequency of the sinusoidal forcing was increased and the capacitor
+the frequency of the sinusoidal forced oscillation was increased and the capacitor
 voltage was recorded. This sweep shows how the circuit responded as the
 forcing frequency changed.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz_R10_measured.pdf}
-    \caption{Measured frequency sweep up to 10\,kHz of the \(R=10\,\Omega\) RCL circuit. With vertical lines marking the natural frequency \(f_n\) and the peak frequency \(f_{\mathrm{peak}}\).}
+    \caption{Measured frequency sweep up to 10\,kHz of the \(R=10\,\Omega\) RCL circuit. With vertical lines marking the natural frequency \(f_n\) and the peak frequency \ensuremath{f_{\mathrm{peak}}}.}
     \label{fig:forced-response-sweep}
 \end{figure}
 

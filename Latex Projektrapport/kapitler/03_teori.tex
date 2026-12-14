@@ -94,6 +94,7 @@ solution. To find the particular solution, the real driving force is
 represented by the complex function
 \begin{equation}
 	f(t)=f_0e^{i\omega t}.
+    \label{drivingfunction}
 \end{equation}
 The corresponding complex particular solution is assumed to have the form
 \begin{equation}
@@ -142,7 +143,7 @@ Below are two graphs representing the amplitude and phase-angle as a function of
 		\centering
 		\includegraphics[height=5cm,width=\linewidth,keepaspectratio]{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalAmplitude.pdf}
 		\caption{Amplitude response.}
-		\label{fig:dampingfigur}
+		\label{fig:theoretical-amplitude}
 	\end{subfigure}\hfill
 	\begin{subfigure}[t]{0.5\linewidth}
 		\centering
@@ -152,7 +153,7 @@ Below are two graphs representing the amplitude and phase-angle as a function of
 	\end{subfigure}
 	\caption{Graph showing the behavior of the damped harmonic oscillation
 		for each damping ratio\protect\footcite{encyclopedia_harmonic_response}}
-	\label{fig:dampingfigur}
+	\label{fig:damping-response}
 \end{figure}
 
 As can be seen in Figure~\ref{theoretical-amplitude}, there is a single point where the amplitude is at its maximum. The corresponding frequency is the resonance frequency, \(\omega_r\). We can easily derive a formula for \(\omega_r\) by differentiating the equation for the amplitude with reference to \(\omega\), and setting it equal to zero. We can simplify by only differentiating the denominator, since the numerator is a constant. We get
@@ -303,7 +304,7 @@ we know that all previous equations, such as for the amplitude, phaseangle and r
 \section{Electrical Harmonic Oscillation in an RCL Circuit}
 
 An RCL circuit consists of three components, as shown in
-Figure~\ref{fig:screenshot002}:
+Figure~     \ref{fig:screenshot002}:
 \begin{figure} [H]
 	\centering
 	\includegraphics[width=0.7\linewidth]{Figurer/screenshot002}
@@ -365,7 +366,7 @@ When a voltage source supplies the circuit, Kirchhoff's voltage law gives
 Rearranging the terms gives:
 
 \begin{equation}
-	V_s=	L \frac{di}{dt} + RI+ \frac{1}{C}Q =0
+	V_s=	L \frac{di}{dt} + RI+ \frac{1}{C}Q
 \end{equation}
 
 For the circuit, substituting \(I=\frac{dQ}{dt}\) gives:
@@ -403,7 +404,7 @@ We can use the quadratic formula to find the roots:
 
 
 The motion of an RCL circuit can be classified into three types of
-oscillation, depending on the system's damping. These types are determined
+oscillation, depending on the system's damping\footcite{electrical_engineering_transient}. These types are determined
 by the roots of the characteristic equation and the values of the
 parameters\footcite{physicsbootcamp_damping_resistance}:
 \begin{equation}
@@ -413,7 +414,7 @@ parameters\footcite{physicsbootcamp_damping_resistance}:
 and
 \begin{equation}
 	\omega_0 = \frac{1}{\sqrt{LC}}
-\end{equation}\footcite{electrical_engineering_transient}
+\end{equation}
 \subsection{Underdamped Oscillation}
 
 
@@ -441,7 +442,7 @@ whereas \(\tau_{\mathrm d}\) is the time for the envelope to fall to
 
 \subsection{Critical damping}
 With critical damping, the response of the RCL circuit decays
-exponentially, as shown in Figure~\ref{fig:dampingfigur}.
+exponentially, as shown in Figure~\ref{fig:damping-response}.
 
 
 At the critical damping point, \(\alpha=\omega_0\) and \(\zeta=1\). The
@@ -478,7 +479,7 @@ voltage source. For a DC signal, \(V_s\) is constant in time. Since the
 inhomogeneous term is then a polynomial of degree zero, the particular
 solution is also a constant, \(V_p=A\).
 
-For the driven oscillation in the RLC circuit, we use the equation derived
+For the driven oscillation in the RCL circuit, we use the equation derived
 earlier in Equation~\eqref{eq:rigtigandenordens}:
 \begin{equation}
 	\frac{d^2 V_c}{dt^2}+2\zeta\omega_0\frac{dV_c}{dt}+\omega_0^2V_c
@@ -516,7 +517,7 @@ derivative equal to zero:
 \begin{equation}
 	\frac{d\lvert A\rvert}{d\omega}=0.
 \end{equation}
-This gives the resonance frequency
+This gives the peak resonance frequency
 \begin{equation}
 	\omega_{\mathrm{peak}}=\omega_0\sqrt{1-2\zeta^2}
 \end{equation}
