@@ -54,34 +54,71 @@ Using the product rule of square roots, and factoring \(\omega_0\), we get
 \[
     r=\omega_0\left(-\zeta\pm\sqrt{\zeta^2-1}\right)
 \]
-The roots of the equation are thereby determined by the damping ratio, since \(\omega_0\) is a constant. The general solution for each damping regime is:
-\begin{itemize}
-	\item If \(\zeta<1\), the system is underdamped, and the roots and solution are
-	\[
-		r_{1,2}=-\zeta\omega_0\pm i\omega_{\mathrm d},
-		\qquad
-		\omega_{\mathrm d}=\omega_0\sqrt{1-\zeta^2},
-	\]
-	\[
-		x_{\mathrm h}(t)=e^{-\zeta\omega_0t}
-		\left(A\cos(\omega_{\mathrm d}t)+B\sin(\omega_{\mathrm d}t)\right).
-	\]
-	\item If \(\zeta=1\), the system is critically damped, and there is a repeated root
-	\(r_1=r_2=-\omega_0\), giving
-	\[
-		x_{\mathrm h}(t)=(A+Bt)e^{-\omega_0t}.
-	\]
-	\item If \(\zeta>1\), the system is overdamped, and the roots are real and
-	distinct:
-	\[
-		r_{1,2}=-\zeta\omega_0\pm\omega_0\sqrt{\zeta^2-1},
-		\qquad
-		x_{\mathrm h}(t)=Ae^{r_1t}+Be^{r_2t}.
-	\]
-\end{itemize}
+
+\subsection{Damped Oscillation}
+The motion of an RCL circuit can be classified into three types of
+oscillation, depending on the system's damping\footcite{electrical_engineering_transient}. These types are determined
+by the roots of the characteristic equation and the values of the
+parameters\footcite{physicsbootcamp_damping_resistance}:
+\begin{equation}
+	\alpha = \frac{R}{2L}
+\end{equation}
+
+and
+\begin{equation}
+	\omega_0 = \frac{1}{\sqrt{LC}}
+\end{equation}
+
+\subsection{Underdamped Oscillation}
+The roots of the second-order equation describe the system's response. The
+system is underdamped when \(\alpha < \omega_0\), corresponding to a damping
+ratio of:
+\begin{equation}
+	\zeta=\frac{\alpha}{\omega_0}<1
+\end{equation}
+Under these conditions, the general solution to the homogeneous equation is
+given by the complex-conjugate roots of Equation~\eqref{eq:Andengrads}:
+\begin{equation}
+	V_c(t)=e^{-\alpha t}\left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)
+\end{equation}
+where \(\omega_d = \sqrt{\omega_0 ^2 - \alpha^2}\)
+\footcite{halliday_damped_rlc}.
+The oscillation envelope decays with time constant
+\(\tau_{\mathrm d}=1/\alpha=2L/R\), since
+\(e^{-\alpha t}=e^{-t/\tau_{\mathrm d}}\). Here \(t\) is elapsed time,
+whereas \(\tau_{\mathrm d}\) is the time for the envelope to fall to
+\(1/e\) of its initial value.
+
+\subsection{Critical damping}
+With critical damping, the response of the RCL circuit decays
+exponentially, as shown in Figure~\ref{fig:damping-response}.
+
+
+At the critical damping point, \(\alpha=\omega_0\) and \(\zeta=1\). The
+characteristic equation~\eqref{eq:Andengrads} therefore has a repeated
+root:
+\begin{equation}
+	r_1=r_2=-\alpha
+\end{equation}
+The general solution to Equation~\eqref{eq:Andengrads} is:
+\begin{equation}
+		V_c(t)=Ae^{-\alpha t}+Bte^{-\alpha t}
+\end{equation}
+\subsection{Overdamping}
+
+When a system is overdamped, the circuit's resistance is sufficiently high
+that the response no longer oscillates as it approaches equilibrium. It
+takes longer to return to equilibrium than it does under critical damping.
+For an overdamped system, the damping ratio is \(\zeta>1\), and the
+homogeneous solution to the second-order differential equation
+\eqref{eq:andenordens} has real roots:
+\(r_{1,2}=-\alpha \pm \sqrt{\alpha^2-\omega_0^2}\)
+\begin{equation}
+	V_c(t)=Ae^{r_1 t} + Be^{r_2 t}
+\end{equation}
 The constants \(A\) and \(B\) are determined by the initial conditions.
 
-\subsection{Particular solution}
+\subsection{Forced Response}
 
 For a sinusoidal driving force, the equation of motion is
 \begin{equation}
@@ -400,129 +437,58 @@ We can use the quadratic formula to find the roots:
 	r = \frac{-\frac{R}{L}\pm \sqrt{(\frac{R}{L})^2-4/LC}}{2}
 \end{equation}
 
-\subsection{Damped Oscillation}
 
+%\subsection{Forced response}  \label{sec:forced_response}
 
-The motion of an RCL circuit can be classified into three types of
-oscillation, depending on the system's damping\footcite{electrical_engineering_transient}. These types are determined
-by the roots of the characteristic equation and the values of the
-parameters\footcite{physicsbootcamp_damping_resistance}:
-\begin{equation}
-	\alpha = \frac{R}{2L}
-\end{equation}
+%The particular solution depends on the driving signal supplied by the
+%voltage source. For a DC signal, \(V_s\) is constant in time. Since the
+%inhomogeneous term is then a polynomial of degree zero, the particular
+%solution is also a constant, \(V_p=A\).
 
-and
-\begin{equation}
-	\omega_0 = \frac{1}{\sqrt{LC}}
-\end{equation}
-\subsection{Underdamped Oscillation}
+%For the driven oscillation in the RCL circuit, we use the equation derived
+%earlier in Equation~\eqref{eq:rigtigandenordens}:
+%\begin{equation}
+%	\frac{d^2 V_c}{dt^2}+2\zeta\omega_0\frac{dV_c}{dt}+\omega_0^2V_c
+%	=\frac{V_0}{LC}\sin(\omega t).
+%\end{equation}
 
+%The particular solution can be found by using the complex exponential
+%representation of the driving signal\footcite{mit_second_order}. We therefore
+%assume a solution of the form
+%\begin{equation}
+%	V_c(t)=A e^{i\omega t},
+%\end{equation}
+%where \(A\) is the complex amplitude. Substitution in the differential
+%equation gives
+%\begin{equation}
+%	A\left(\omega_0^2-\omega^2+2i\zeta\omega_0\omega\right)
+%	=\frac{V_0}{LC}.
+%\end{equation}
+%The particular solution is consequently
+%\begin{equation}
+%	A=\frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega},
+%	\qquad f_0=\frac{V_0}{LC},
+%\end{equation}
+%where \(f_0\) is the amplitude of the forcing term.
 
-The roots of the second-order equation describe the system's response. The
-system is underdamped when \(\alpha < \omega_0\), corresponding to a damping
-ratio of:
-\begin{equation}
-	\zeta=\frac{\alpha}{\omega_0}<1
-\end{equation}
-Under these conditions, the general solution to the homogeneous equation is
-given by the complex-conjugate roots of Equation~\eqref{eq:Andengrads}:
-\begin{equation}
-	V_c(t)=e^{-\alpha t}\left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)
-\end{equation}
-where \(\omega_d = \sqrt{\omega_0 ^2 - \alpha^2}\)
-\footcite{halliday_damped_rlc}.
-The oscillation envelope decays with time constant
-\(\tau_{\mathrm d}=1/\alpha=2L/R\), since
-\(e^{-\alpha t}=e^{-t/\tau_{\mathrm d}}\). Here \(t\) is elapsed time,
-whereas \(\tau_{\mathrm d}\) is the time for the envelope to fall to
-\(1/e\) of its initial value.
-
-
-
-
-\subsection{Critical damping}
-With critical damping, the response of the RCL circuit decays
-exponentially, as shown in Figure~\ref{fig:damping-response}.
-
-
-At the critical damping point, \(\alpha=\omega_0\) and \(\zeta=1\). The
-characteristic equation~\eqref{eq:Andengrads} therefore has a repeated
-root:
-\begin{equation}
-	r_1=r_2=-\alpha
-\end{equation}
-The general solution to Equation~\eqref{eq:Andengrads} is:
-\begin{equation}
-		V_c(t)=Ae^{-\alpha t}+Bte^{-\alpha t}
-\end{equation}
-
-\subsection{Overdamping}
-
-When a system is overdamped, the circuit's resistance is sufficiently high
-that the response no longer oscillates as it approaches equilibrium. It
-takes longer to return to equilibrium than it does under critical damping.
-For an overdamped system, the damping ratio is \(\zeta>1\), and the
-homogeneous solution to the second-order differential equation
-\eqref{eq:andenordens} has real roots:
-\(r_{1,2}=-\alpha \pm \sqrt{\alpha^2-\omega_0^2}\)
-\begin{equation}
-	V_c(t)=Ae^{r_1 t} + Be^{r_2 t}
-\end{equation}
-
-
-
-
-\subsection{Forced response}  \label{sec:forced_response}
-
-The particular solution depends on the driving signal supplied by the
-voltage source. For a DC signal, \(V_s\) is constant in time. Since the
-inhomogeneous term is then a polynomial of degree zero, the particular
-solution is also a constant, \(V_p=A\).
-
-For the driven oscillation in the RCL circuit, we use the equation derived
-earlier in Equation~\eqref{eq:rigtigandenordens}:
-\begin{equation}
-	\frac{d^2 V_c}{dt^2}+2\zeta\omega_0\frac{dV_c}{dt}+\omega_0^2V_c
-	=\frac{V_0}{LC}\sin(\omega t).
-\end{equation}
-
-The particular solution can be found by using the complex exponential
-representation of the driving signal\footcite{mit_second_order}. We therefore
-assume a solution of the form
-\begin{equation}
-	V_c(t)=A e^{i\omega t},
-\end{equation}
-where \(A\) is the complex amplitude. Substitution in the differential
-equation gives
-\begin{equation}
-	A\left(\omega_0^2-\omega^2+2i\zeta\omega_0\omega\right)
-	=\frac{V_0}{LC}.
-\end{equation}
-The particular solution is consequently
-\begin{equation}
-	A=\frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega},
-	\qquad f_0=\frac{V_0}{LC},
-\end{equation}
-where \(f_0\) is the amplitude of the forcing term.
-
-The magnitude of the complex amplitude is
-\begin{equation}
-	\lvert A\rvert
-	=\frac{f_0}{\sqrt{\left(\omega_0^2-\omega^2\right)^2
-	+\left(2\zeta\omega_0\omega\right)^2}}.
-\end{equation}
-To find the angular frequency at which the response has its highest peak,
-we differentiate the amplitude with respect to \(\omega\) and set the
-derivative equal to zero:
-\begin{equation}
-	\frac{d\lvert A\rvert}{d\omega}=0.
-\end{equation}
-This gives the peak resonance frequency
-\begin{equation}
-	\omega_{\mathrm{peak}}=\omega_0\sqrt{1-2\zeta^2}
-\end{equation}
-for an underdamped system with \(\zeta<1/\sqrt{2}\). For larger damping
-ratios, the amplitude decreases monotonically with increasing angular
-frequency and there is no resonance peak.
+%The magnitude of the complex amplitude is
+%\begin{equation}
+%	\lvert A\rvert
+%	=\frac{f_0}{\sqrt{\left(\omega_0^2-\omega^2\right)^2
+%	+\left(2\zeta\omega_0\omega\right)^2}}.
+%\end{equation}
+%To find the angular frequency at which the response has its highest peak,
+%we differentiate the amplitude with respect to \(\omega\) and set the
+%derivative equal to zero:
+%\begin{equation}
+%	\frac{d\lvert A\rvert}{d\omega}=0.
+%\end{equation}
+%This gives the peak resonance frequency
+%\begin{equation}
+%	\omega_{\mathrm{peak}}=\omega_0\sqrt{1-2\zeta^2}
+%\end{equation}
+%for an underdamped system with \(\zeta<1/\sqrt{2}\). For larger damping
+%ratios, the amplitude decreases monotonically with increasing angular
+%frequency and there is no resonance peak.
 
 
