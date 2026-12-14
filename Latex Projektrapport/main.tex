@@ -166,13 +166,14 @@ boxrule=0.5pt
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \usepackage[hyperfootnotes=false]{hyperref}
+\usepackage{subfiles}
 
 \hypersetup{
 colorlinks=true,
 linkcolor=linkblue,
 citecolor=linkblue,
 urlcolor=linkblue,
-pdftitle={Harmonic Oscillation first semester project},
+pdftitle={Harmonic Oscillations: First-Semester Project Report},
 pdfauthor={Sebastian, Liv, Nicole \& Holger}
 }
 
@@ -272,7 +273,14 @@ hyperref=false
 % RESUME
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-% Add the abstract once its text has been written.
+\begin{abstract}
+
+\begin{center}
+  We proved that the harmonic oscillation takes place both in the oscillating damped torsion pendulum and in a RCL circuit under both transient and steady 
+state oscilation described by the homogenous and inhomogeneous second order differential equation.
+\end{center}
+
+\end{abstract}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % INDHOLDSFORTEGNELSE
@@ -300,41 +308,19 @@ hyperref=false
 
 \include{kapitler/07_konklusion}
 
-
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % REFERENCER
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-\clearpage
-
-\printbibliography[title={References}]
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% BILAG
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-\appendix
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% FIGURER
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \listoffigures
 
 \clearpage
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% TABELLER
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 \listoftables
 
 \clearpage
 
-\include{bilag/bilagA}
-
-
+\printbibliography[title={References}]
 
 
 \end{document}

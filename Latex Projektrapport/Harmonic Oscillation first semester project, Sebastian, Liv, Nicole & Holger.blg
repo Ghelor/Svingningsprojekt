@@ -1,15 +1,15 @@
-[0] Config.pm:329> INFO - This is Biber 2.22
-[0] Config.pm:332> INFO - Logfile is 'Harmonic Oscillation first semester project, Sebastian, Liv, Nicole & Holger.blg'
-[134] biber-MSWIN64:342> INFO - === 
-[186] Biber.pm:421> INFO - Reading 'Harmonic Oscillation first semester project, Sebastian, Liv, Nicole & Holger.bcf'
-[327] Biber.pm:1002> INFO - Found 10 citekeys in bib section 0
-[344] Biber.pm:4487> INFO - Processing section 0
-[356] Biber.pm:4680> INFO - Looking for bibtex file 'references.bib' for section 0
-[415] bibtex.pm:1713> INFO - LaTeX decoding ...
-[435] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
-[526] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[526] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[526] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
-[526] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[543] bbl.pm:676> INFO - Writing 'Harmonic Oscillation first semester project, Sebastian, Liv, Nicole & Holger.bbl' with encoding 'UTF-8'
-[548] bbl.pm:779> INFO - Output to Harmonic Oscillation first semester project, Sebastian, Liv, Nicole & Holger.bbl
+[0] Config.pm:344> INFO - This is Biber 2.24
+[0] Config.pm:347> INFO - Logfile is 'Harmonic Oscillation first semester project, Sebastian, Liv, Nicole & Holger.blg'
+[185] biber-MSWIN64:357> INFO - === 
+[274] Biber.pm:434> INFO - Reading 'Harmonic Oscillation first semester project, Sebastian, Liv, Nicole & Holger.bcf'
+[638] Biber.pm:1017> INFO - Found 10 citekeys in bib section 0
+[682] Biber.pm:4507> INFO - Processing section 0
+[720] Biber.pm:4700> INFO - Looking for bibtex file 'references.bib' for section 0
+[877] bibtex.pm:1752> INFO - LaTeX decoding ...
+[921] bibtex.pm:1558> INFO - Found BibTeX data source 'references.bib'
+[1128] UCollate.pm:95> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1128] UCollate.pm:95> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1128] Biber.pm:4336> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
+[1128] Biber.pm:4342> INFO - No sort tailoring available for locale 'en-US'
+[1178] bbl.pm:707> INFO - Writing 'Harmonic Oscillation first semester project, Sebastian, Liv, Nicole & Holger.bbl' with encoding 'UTF-8'
+[1194] bbl.pm:810> INFO - Output to Harmonic Oscillation first semester project, Sebastian, Liv, Nicole & Holger.bbl
