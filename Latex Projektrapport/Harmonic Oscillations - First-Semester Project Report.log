@@ -1863,29 +1863,22 @@ L3 programming layer <2020/03/25>
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
 Package rerunfilecheck Info: File `"Harmonic Oscillations - First-Semester Project Report".out' has not changed.
 (rerunfilecheck)             Checksum: 48D79C8562B5C1B8B04601D7556E459C;7806.
-
-Package biblatex Warning: Please rerun LaTeX.
-(biblatex)                Page breaks have changed.
-
 Package logreq Info: Writing requests to '"Harmonic Oscillations - First-Semester Project Report".run.xml'.
 \openout1 = `"Harmonic Oscillations - First-Semester Project Report.run.xml"'.
 
  ) 
 Here is how much of TeX's memory you used:
- 62188 strings out of 466879
- 1425161 string characters out of 5405524
- 2366242 words of memory out of 5000000
- 90452 multiletter control sequences out of 15000+600000
+ 62210 strings out of 466879
+ 1425419 string characters out of 5405524
+ 2366715 words of memory out of 5000000
+ 90474 multiletter control sequences out of 15000+600000
  745286 words of font info for 264 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  107i,13n,131p,1057b,3656s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI5.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txexs.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txsys.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on "Harmonic Oscillations - First-Semester Project Report.pdf" (38 pages, 11956754 bytes).
+Output written on "Harmonic Oscillations - First-Semester Project Report.pdf" (38 pages, 11956753 bytes).
 PDF statistics:
  1217 PDF objects out of 1440 (max. 8388607)
  926 compressed objects within 10 object streams
