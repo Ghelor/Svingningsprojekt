@@ -1,0 +1,8 @@
+[0] Config.pm:344> INFO - This is Biber 2.24
+[0] Config.pm:347> INFO - Logfile is 'Harmonic Oscillations - First-Semester Project Report.blg'
+[128] biber-MSWIN64:357> INFO - === 
+[178] Biber.pm:434> INFO - Reading 'Harmonic Oscillations - First-Semester Project Report.bcf'
+[352] Biber.pm:1017> INFO - Found 10 citekeys in bib section 0
+[374] Biber.pm:4507> INFO - Processing section 0
+[393] Biber.pm:4700> INFO - Looking for bibtex file 'references.bib' for section 0
+[468] bibtex.pm:1752> INFO - LaTeX decoding ...

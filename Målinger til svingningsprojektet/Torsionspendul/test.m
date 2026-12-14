@@ -2,10 +2,6 @@ clear;
 clc;
 close all;
 
-clear;
-clc;
-close all;
-
 set(groot, ...
     'DefaultFigureColor', 'w', ...
     'DefaultAxesColor', 'w', ...
@@ -18,15 +14,22 @@ set(groot, ...
     'DefaultLineLineWidth', 1.5);
 
 %% 1. Import Data
-opts = detectImportOptions('Capstone Data drevne.csv', 'DecimalSeparator', ',');
+scriptDir = fileparts(mfilename('fullpath'));
+dataFile = fullfile(scriptDir, 'Capstone Data drevne.csv');
+opts = detectImportOptions(dataFile, 'DecimalSeparator', ',');
 opts.VariableNamingRule = "preserve";
-T = readtable('Capstone Data drevne.csv', opts);
+T = readtable(dataFile, opts);
 
 % Shared peak/smoothing settings
 prom_v = 2.0;
 win_v  = 500;
 prom1  = 0.05;
 prom2  = 0.05;
+driveAngleAmplitude = 2.47; % assumed drive angle amplitude [rad]
+omega0 = 4.57; % rad/s
+zeta5 = 0.18;
+zeta35 = 0.425;
+zeta65 = 0.16;
 
 %% ========================================================================
 %% 2. 5 mm Dataset
@@ -46,7 +49,7 @@ Angle25 = Angle25(valid_5);
 max_idx_v5 = islocalmax(VelocityDriven5, 'MinProminence', prom_v);
 env_upper_v5 = interp1(t5(max_idx_v5), VelocityDriven5(max_idx_v5), t5, 'pchip', 'extrap');
 env_upper_v5 = smoothdata(env_upper_v5, 'gaussian', win_v);
-Frequency_5 = env_upper_v5 ./ 2.47;
+Frequency_5 = env_upper_v5 ./ driveAngleAmplitude;
 
 % Extrema of Angle15 and Angle25
 max1_mask_5 = islocalmax(Angle15, 'SamplePoints', t5, 'MinProminence', prom1);
@@ -63,27 +66,21 @@ period_from_peaks_5 = diff(t_max1_5);
 period_from_troughs_5 = diff(t_min1_5);
 mean_period_15 = mean([period_from_peaks_5; period_from_troughs_5]);
 
-% Phase shift vs. Frequency
-n_peaks_5 = min(numel(t_max1_5), numel(t_max2_5));
-t_peaks_5 = t_max1_5(1:n_peaks_5);
-dt_peaks_5 = t_max2_5(1:n_peaks_5) - t_peaks_5;
-
-n_cycles_5 = min(n_peaks_5, numel(period_from_peaks_5));
-phase_rad_5 = 2 * pi * (dt_peaks_5(1:n_cycles_5) ./ period_from_peaks_5(1:n_cycles_5));
-freq_at_peaks_5 = interp1(t5, Frequency_5, t_peaks_5(1:n_cycles_5), 'linear', 'extrap');
+% Match each reference peak to the closest response peak and wrap by one cycle.
+[t_peaks_5, phase_rad_5, freq_at_peaks_5] = calculatePhaseResponse( ...
+    t_max1_5, t_max2_5, t5, Frequency_5);
 
 figure;
 plot(freq_at_peaks_5, phase_rad_5, 'mo-', 'LineWidth', 1.2);
 xlabel('Frequency [rad/s]');
-ylabel('Phase (rad) = 2\pi \cdot \Delta t / T');
+ylabel('Phase lag magnitude [rad] = |2\pi \cdot \Delta t / T|');
 title('Phase Shift vs. Frequency (5 mm)');
 xlim([0 12]);
 grid on;
 
-%Theoretical curve 5 mm
-w = 4.57;
-z = 0.18;
-theta5 = atan2(2*z*w*freq_at_peaks_5, w^2 - freq_at_peaks_5.^2);
+% Theoretical phase response for the 5 mm dataset
+theta5 = atan2(2*zeta5*omega0*freq_at_peaks_5, ...
+    omega0^2 - freq_at_peaks_5.^2);
 
 figure
 hold on
@@ -91,7 +88,7 @@ plot(freq_at_peaks_5, phase_rad_5, 'bx', 'LineWidth', 1.2);
 plot(freq_at_peaks_5,theta5,'r','LineWidth',1.2)
 xlabel('Frequency [Rad/s]')
 ylabel('Phaseangle \phi [Rad]')
-title("Experimental versus Theoretical Phaseangle \phi (\zeta = 0.19)")
+title("Experimental versus Theoretical Phaseangle \phi (\zeta = 0.18)")
 hold off
 fig = gcf;
 fig.Color = 'w';
@@ -122,7 +119,7 @@ Angle235 = Angle235(valid_35);
 max_idx_v35 = islocalmax(VelocityDriven35, 'MinProminence', prom_v);
 env_upper_v35 = interp1(t35(max_idx_v35), VelocityDriven35(max_idx_v35), t35, 'pchip', 'extrap');
 env_upper_v35 = smoothdata(env_upper_v35, 'gaussian', win_v);
-Frequency_35 = env_upper_v35 ./ 2.47;
+Frequency_35 = env_upper_v35 ./ driveAngleAmplitude;
 
 % Extrema of Angle135 and Angle235
 % Extrema of Angle135 and Angle235
@@ -141,28 +138,22 @@ period_from_peaks_35 = diff(t_max1_35);
 period_from_troughs_35 = diff(t_min1_35);
 mean_period_135 = mean([period_from_peaks_35; period_from_troughs_35]);
 
-% Phase shift vs. Frequency
-n_peaks_35 = min(numel(t_max1_35), numel(t_max2_35));
-t_peaks_35 = t_max1_35(1:n_peaks_35);
-dt_peaks_35 = t_max2_35(1:n_peaks_35) - t_peaks_35;
-
-n_cycles_35 = min(n_peaks_35, numel(period_from_peaks_35));
-phase_rad_35 = 2 * pi * (dt_peaks_35(1:n_cycles_35) ./ period_from_peaks_35(1:n_cycles_35));
-freq_at_peaks_35 = interp1(t35, Frequency_35, t_peaks_35(1:n_cycles_35), 'linear', 'extrap');
+% Match each reference peak to the closest response peak and wrap by one cycle.
+[t_peaks_35, phase_rad_35, freq_at_peaks_35] = calculatePhaseResponse( ...
+    t_max1_35, t_max2_35, t35, Frequency_35);
 
 figure;
 plot(freq_at_peaks_35, phase_rad_35, 'bo-', 'LineWidth', 1.2);
 xlabel('Frequency (rad/s)');
-ylabel('Phase (rad) = 2\pi \cdot \Delta t / T');
+ylabel('Phase lag magnitude [rad] = |2\pi \cdot \Delta t / T|');
 title('Phase Shift vs. Frequency (3.5 mm)');
 xlim([0 12]);
 grid on;
 
 
-%Theoretical curve 3.5 mm
-w = 4.57;
-z = 0.425;
-theta35 = atan2(2*z*w*freq_at_peaks_35, w^2 - freq_at_peaks_35.^2);
+% Theoretical phase response for the 3.5 mm dataset
+theta35 = atan2(2*zeta35*omega0*freq_at_peaks_35, ...
+    omega0^2 - freq_at_peaks_35.^2);
 
 figure
 hold on
@@ -204,7 +195,7 @@ Angle265 = Angle265(valid_65);
 max_idx_v65 = islocalmax(VelocityDriven65, 'MinProminence', prom_v);
 env_upper_v65 = interp1(t65(max_idx_v65), VelocityDriven65(max_idx_v65), t65, 'pchip', 'extrap');
 env_upper_v65 = smoothdata(env_upper_v65, 'gaussian', win_v);
-Frequency_65 = env_upper_v65 ./ 2.47;
+Frequency_65 = env_upper_v65 ./ driveAngleAmplitude;
 
 % Extrema of Angle165 and Angle265
 % Extrema of Angle165 and Angle265
@@ -223,36 +214,21 @@ period_from_peaks_65 = diff(t_max1_65);
 period_from_troughs_65 = diff(t_min1_65);
 mean_period_165 = mean([period_from_peaks_65; period_from_troughs_65]);
 
-% Match each peak in Angle165 to the closest peak in Angle265 (avoids 2*pi index shift)
-n_cycles_65 = numel(period_from_peaks_65);
-t_peaks_65 = t_max1_65(1:n_cycles_65);
-dt_peaks_65 = zeros(n_cycles_65, 1);
-
-for k = 1:n_cycles_65
-    [~, closest_idx] = min(abs(t_max2_65 - t_peaks_65(k)));
-    dt_peaks_65(k) = t_max2_65(closest_idx) - t_peaks_65(k);
-end
-
-phase_rad_65 = 2 * pi * (dt_peaks_65 ./ period_from_peaks_65);
-
-% Keep phase wrapped cleanly into [0, 2*pi) (or use mod(phase_rad_65 + pi, 2*pi) - pi for [-pi, pi])
-% If dt is slightly negative at low frequency (near 0), wrap small negative noise near 0 instead of 2*pi:
-phase_rad_65 = mod(phase_rad_65 + pi/2, 2*pi) - pi/2;
-
-freq_at_peaks_65 = interp1(t65, Frequency_65, t_peaks_65, 'linear', 'extrap');
+% Match each reference peak to the closest response peak and wrap by one cycle.
+[t_peaks_65, phase_rad_65, freq_at_peaks_65] = calculatePhaseResponse( ...
+    t_max1_65, t_max2_65, t65, Frequency_65);
 
 figure;
 plot(freq_at_peaks_65, phase_rad_65, 'go-', 'LineWidth', 1.2);
 xlabel('Frequency (rad/s)');
-ylabel('Phase (rad) = 2\pi \cdot \Delta t / T');
+ylabel('Phase lag magnitude [rad] = |2\pi \cdot \Delta t / T|');
 title('Phase Shift vs. Frequency (6.5 mm)');
 xlim([0 12]);
 grid on;
 
-%Theoretical curve 6.5 mm
-w = 4.57;
-z = 0.16;
-theta65 = atan2(2*z*w*freq_at_peaks_65, w^2 - freq_at_peaks_65.^2);
+% Theoretical phase response for the 6.5 mm dataset
+theta65 = atan2(2*zeta65*omega0*freq_at_peaks_65, ...
+    omega0^2 - freq_at_peaks_65.^2);
 
 figure
 hold on
@@ -274,69 +250,97 @@ ax.GridLineStyle = '-';
 grid(ax, 'on');
 
 %% ========================================================================
-%% 5. Combined Comparison Plot (All Three Datasets)
+%% 5. Combined Phase Comparison (All Three Datasets)
 %% ========================================================================
-%% 65. Resonancefrequency
-
-[maxA35, idxA35] = max(env_upper_v35);
-
-[maxA5, idxA5] = max(env_upper_v5);
-
-[maxA65, idxA65] = max(env_upper_v65);
-
-% Pool all three experimental datasets into (Frequency, Amplitude) pairs
-freq_all = [Frequency_35(:); Frequency_5(:); Frequency_65(:)];
-amp_all = [env_upper_v35(:); env_upper_v5(:); env_upper_v65(:)];
-
-% Remove any NaN/Inf values before binning
-valid = isfinite(freq_all) & isfinite(amp_all);
-freq_all = freq_all(valid);
-amp_all  = amp_all(valid);
-
-% Define 2D bin edges (adjust ranges/bin counts to match your data)
-x_edges = linspace(0, 12, 81);   % 80 frequency bins from 0 to 12 rad/s
-y_edges = linspace(0, max(amp_all) * 1.05, 81);
-
-% Compute 2D point counts per bin
-[counts, x_ed, y_ed] = histcounts2(freq_all, amp_all, x_edges, y_edges);
-x_centers = 0.5 * (x_ed(1:end-1) + x_ed(2:end));
-y_centers = 0.5 * (y_ed(1:end-1) + y_ed(2:end));
-
-% Optional: set zero-count bins to NaN so empty areas stay clean white
-counts_plot = counts';
-counts_plot(counts_plot == 0) = NaN;
+omegaData = {freq_at_peaks_35, freq_at_peaks_5, freq_at_peaks_65};
+phaseData = {phase_rad_35, phase_rad_5, phase_rad_65};
+datasetNames = {'3.5 mm', '5 mm', '6.5 mm'};
+datasetZeta = [zeta35, zeta5, zeta65];
+datasetColors = [0.00 0.45 0.74; 0.85 0.33 0.10; 0.47 0.67 0.19];
+omegaGrid = linspace(0, 12, 500);
+omegaEdges = 0:0.15:12;
+phaseEdges = linspace(0, pi, 51);
+curveBandRad = 0.35;
 
 figure;
-hold on;
+ax = axes;
+hold(ax, 'on');
 
-% Draw 2D density heatmap (darker shade = more points)
-h_hm = imagesc(x_centers, y_centers, counts_plot, 'AlphaData', ~isnan(counts_plot));
-set(gca, 'YDir', 'normal');
+for datasetIdx = 1:numel(datasetNames)
+    omega = omegaData{datasetIdx}(:);
+    phase = phaseData{datasetIdx}(:);
+    zeta = datasetZeta(datasetIdx);
+    color = datasetColors(datasetIdx, :);
+    modelAtData = atan2(2*zeta*omega0*omega, omega0^2 - omega.^2);
+    valid = isfinite(omega) & isfinite(phase) & ...
+        omega >= omegaEdges(1) & omega <= omegaEdges(end) & ...
+        phase >= 0 & phase <= pi;
+    followsCurve = valid & abs(phase - modelAtData) <= curveBandRad;
+    outsideFitBand = valid & ~followsCurve;
 
-% Custom light-to-dark blue colormap so higher point density is darker
-n_shades = 256;
-dark_blue  = [0.05 0.15 0.45];
-light_blue = [0.85 0.92 1.00];
-cmap = [linspace(light_blue(1), dark_blue(1), n_shades)', ...
-        linspace(light_blue(2), dark_blue(2), n_shades)', ...
-        linspace(light_blue(3), dark_blue(3), n_shades)'];
-colormap(gca, cmap);
+    % Keep off-curve measurements visible but faint; aggregate only in-band points.
+    scatter(ax, omega(outsideFitBand), phase(outsideFitBand), 8, color, ...
+        'filled', 'MarkerFaceAlpha', 0.10, 'MarkerEdgeAlpha', 0.10, ...
+        'HandleVisibility', 'off');
 
-cb = colorbar;
-cb.Label.String = 'Point Density (Count per Bin)';
+    binCounts = histcounts2(omega(followsCurve), phase(followsCurve), ...
+        omegaEdges, phaseEdges);
+    [frequencyBin, phaseBin] = find(binCounts > 0);
+    pointCounts = binCounts(binCounts > 0);
+    omegaCenters = (omegaEdges(1:end-1) + omegaEdges(2:end)) / 2;
+    phaseCenters = (phaseEdges(1:end-1) + phaseEdges(2:end)) / 2;
+    markerSizes = min(90, 14 + 12 * sqrt(pointCounts));
 
-% Overlay theoretical curves
-h235 = plot(freq_at_peaks_35, theta35, 'r', 'LineWidth', 2, 'DisplayName', 'Theory 3.5 mm');
-h235 = plot(freq_at_peaks_5, theta5, 'r', 'LineWidth', 2, 'DisplayName', 'Theory 5 mm');
-h265 = plot(freq_at_peaks_65, theta65, 'r', 'LineWidth', 2, 'DisplayName', 'Theory 6.5 mm');
+    scatter(ax, omegaCenters(frequencyBin), phaseCenters(phaseBin), ...
+        markerSizes, repmat(color, numel(pointCounts), 1), 'filled', ...
+        'MarkerFaceAlpha', 0.72, 'MarkerEdgeColor', color, ...
+        'DisplayName', [datasetNames{datasetIdx} ' measurements']);
 
+    theoryPhase = atan2(2*zeta*omega0*omegaGrid, omega0^2 - omegaGrid.^2);
+    plot(ax, omegaGrid, theoryPhase, '-', 'Color', color, 'LineWidth', 2.2, ...
+        'DisplayName', sprintf('%s theory (\\omega_0 = %.2f, \\zeta = %.3f)', ...
+        datasetNames{datasetIdx}, omega0, zeta));
+end
 
-xlim([x_edges(1) x_edges(end)]);
-ylim([y_edges(1) y_edges(end)]);
-xlabel('Frequency [Rad/s]');
-ylabel('Amplitude [Rad]');
-title('Measured Point Density Heatmap & Theoretical Curves');
-grid on;
-%box on;
-%legend([h235 h25 h265], 'Location', 'best');
-hold off;
+xlim(ax, [omegaEdges(1) omegaEdges(end)]);
+ylim(ax, [0 pi]);
+xlabel(ax, 'Angular frequency \omega [rad/s]');
+ylabel(ax, 'Phase lag magnitude [rad]');
+title(ax, {'Combined phase response and theoretical curves', ...
+    'Larger markers group more in-band measurements; off-band points are faint'});
+legend(ax, 'Location', 'best');
+grid(ax, 'on');
+box(ax, 'on');
+hold(ax, 'off');
+fig = gcf;
+fig.Color = 'w';
+ax.Color = 'w';
+ax.XColor = [0.2 0.2 0.2];
+ax.YColor = [0.2 0.2 0.2];
+ax.GridColor = [0.7 0.7 0.7];
+exportgraphics(fig, fullfile(scriptDir, 'CombinedPhaseResponse.pdf'), 'ContentType', 'vector');
+
+function [tPeaks, phaseRad, frequencyAtPeaks] = calculatePhaseResponse( ...
+    referencePeaks, responsePeaks, time, frequency)
+referencePeaks = referencePeaks(:);
+responsePeaks = responsePeaks(:);
+if numel(referencePeaks) < 2 || isempty(responsePeaks)
+    error('PhaseResponse:InsufficientPeaks', ...
+        'At least two reference peaks and one response peak are required.');
+end
+
+nCycles = numel(referencePeaks) - 1;
+tPeaks = referencePeaks(1:nCycles);
+period = diff(referencePeaks);
+phaseRad = zeros(nCycles, 1);
+
+for cycleIdx = 1:nCycles
+    [~, closestIdx] = min(abs(responsePeaks - tPeaks(cycleIdx)));
+    deltaTime = responsePeaks(closestIdx) - tPeaks(cycleIdx);
+    deltaTime = mod(deltaTime + period(cycleIdx)/2, period(cycleIdx)) ...
+        - period(cycleIdx)/2;
+    phaseRad(cycleIdx) = min(abs(2*pi*deltaTime/period(cycleIdx)), pi);
+end
+
+frequencyAtPeaks = interp1(time, frequency, tPeaks, 'linear', 'extrap');
+end
