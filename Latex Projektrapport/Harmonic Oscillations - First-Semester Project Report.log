@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.9)  14 DEC 2026 14:32
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.9)  14 DEC 2026 14:49
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1729,13 +1729,13 @@ File: ../Målinger til svingningsprojektet/Torsionspendul/angularvelocity.pdf Gr
 <use ../Målinger til svingningsprojektet/Torsionspendul/angularvelocity.pdf>
 Package pdftex.def Info: ../Målinger til svingningsprojektet/Torsionspendul/angularvelocity.pdf  used on input line 302.
 (pdftex.def)             Requested size: 426.79135pt x 285.56078pt.
- [16]
-<../Målinger til svingningsprojektet/Torsionspendul/CombinedPhaseResponse.pdf, id=533, 854.19125pt x 572.1375pt>
+ [16] [17 <../Målinger til svingningsprojektet/Torsionspendul/angularvelocity.pdf>]
+<../Målinger til svingningsprojektet/Torsionspendul/CombinedPhaseResponse.pdf, id=558, 854.19125pt x 572.1375pt>
 File: ../Målinger til svingningsprojektet/Torsionspendul/CombinedPhaseResponse.pdf Graphic file (type pdf)
 <use ../Målinger til svingningsprojektet/Torsionspendul/CombinedPhaseResponse.pdf>
-Package pdftex.def Info: ../Målinger til svingningsprojektet/Torsionspendul/CombinedPhaseResponse.pdf  used on input line 315.
+Package pdftex.def Info: ../Målinger til svingningsprojektet/Torsionspendul/CombinedPhaseResponse.pdf  used on input line 368.
 (pdftex.def)             Requested size: 426.79135pt x 285.85852pt.
- [17 <../Målinger til svingningsprojektet/Torsionspendul/angularvelocity.pdf>]) [18 <../Målinger til svingningsprojektet/Torsionspendul/CombinedPhaseResponse.pdf>]
+) [18 <../Målinger til svingningsprojektet/Torsionspendul/CombinedPhaseResponse.pdf>]
 \openout2 = `kapitler/05_metode_2.aux'.
 
  (./kapitler/05_metode_2.tex
@@ -1884,7 +1884,7 @@ Here is how much of TeX's memory you used:
  1141 hyphenation exceptions out of 8191
  107i,13n,131p,1057b,3656s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI5.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txexs.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txsys.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on "Harmonic Oscillations - First-Semester Project Report.pdf" (39 pages, 11957076 bytes).
+Output written on "Harmonic Oscillations - First-Semester Project Report.pdf" (39 pages, 11959324 bytes).
 PDF statistics:
  1220 PDF objects out of 1440 (max. 8388607)
  928 compressed objects within 10 object streams

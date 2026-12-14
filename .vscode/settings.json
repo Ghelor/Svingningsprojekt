@@ -7,7 +7,6 @@
     },
     "github.copilot.enable": {
         "*": true,
-        "latex": false,
         "tex": false
     }
 }

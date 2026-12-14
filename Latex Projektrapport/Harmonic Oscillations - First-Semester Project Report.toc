@@ -21,7 +21,7 @@
 \contentsline {subsubsection}{Curve fitted free oscillations}{15}{subsubsection*.7}%
 \contentsline {subsection}{\numberline {3.2.2}Driven oscillations}{16}{subsection.3.2.2}%
 \contentsline {subsubsection}{Calculating Frequency}{16}{subsubsection*.9}%
-\contentsline {subsubsection}{Amplitude}{18}{subsubsection*.11}%
+\contentsline {subsubsection}{Amplitude}{17}{subsubsection*.11}%
 \contentsline {subsubsection}{Phase Angle}{18}{subsubsection*.12}%
 \contentsline {chapter}{\numberline {4}Experiment 2: Series RCL Oscillations}{19}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Description of the experiment}{19}{section.4.1}%
