@@ -668,18 +668,23 @@ INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Bo
 INPUT C:\Users\sebas\AppData\Local\MiKTeX\fonts\map\pdftex\pdftex.map
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\newtx\ntx-ec-tlf-pc.enc
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\newtx\ntx-ec-tlf.enc
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Bold-tlf-t1.tfm
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\tex\latex\newtx\ts1ntxtlf.fd
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\tex\latex\newtx\ts1ntxtlf.fd
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\tex\latex\newtx\ts1ntxtlf.fd
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\tex-gyre\ts1-qtmr.tfm
 INPUT .\Harmonic Oscillations - First-Semester Project Report.toc
 INPUT .\Harmonic Oscillations - First-Semester Project Report.toc
 INPUT Harmonic Oscillations - First-Semester Project Report.toc
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Italic-tlf-t1.tfm
+INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\tex-gyre\q-ts1.enc
 OUTPUT Harmonic Oscillations - First-Semester Project Report.toc
 INPUT .\kapitler\01_indledning.tex
 INPUT .\kapitler\01_indledning.tex
 INPUT .\kapitler\01_indledning.tex
 INPUT .\kapitler\01_indledning.tex
 INPUT kapitler\01_indledning.tex
-INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Bold-tlf-t1.tfm
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-t1.tfm
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\ntx-Regular-tlf-ot1.tfm
@@ -729,11 +734,6 @@ INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\txsys.
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\txex-bar.tfm
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\vf\public\newtx\ntxmia.vf
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\txmiaSTbb.tfm
-INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\tex\latex\newtx\ts1ntxtlf.fd
-INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\tex\latex\newtx\ts1ntxtlf.fd
-INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\tex\latex\newtx\ts1ntxtlf.fd
-INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\tex-gyre\ts1-qtmr.tfm
-INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\tex-gyre\q-ts1.enc
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\vf\public\newtx\ntxmi7.vf
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\NewTXMI7.tfm
 INPUT C:\Users\sebas\AppData\Local\Programs\MiKTeX\fonts\tfm\public\newtx\stxscr.tfm

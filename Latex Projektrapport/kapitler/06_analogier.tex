@@ -48,8 +48,8 @@ For example, the moment of inertia of the disc has a similar role to the inducta
 It is therefore possible to compare the analogy down to component level, since the individual components have similar functions in the mathematical models, even though they work in different physical ways.
 
 \section{Influence of the System Parameters}
-\subsection{Torsion Pendulum}
-The three main parameters that affect the torsion pendulum are the moment of inertia, the stiffness of the springs and the damping.
+\subsection{Mechanical System}
+The three main parameters that affect the mechanical system are the moment of inertia, the stiffness of the springs and the damping.
 The moment of inertia \(I\) describes how much the disc resists changes in its rotational motion. If the moment of inertia increases, the natural frequency decreases, causing the disc to oscillate more slowly.
 The stiffness of the springs \(\kappa\) determines the restoring torque acting on the disc. Stiffer springs create a greater restoring torque, which increases the natural frequency. Less stiff springs result in slower oscillations.
 The damping (b) describes how much energy the system loses during oscillations. Greater damping causes the amplitude to decrease faster and generally reduces the resonance amplitude. With less damping, the oscillations continue for a longer time.
@@ -59,13 +59,15 @@ The inductance (L) describes the coil's ability to resist changes in current. In
 The capacitance (C) describes the capacitor's ability to store electrical charge. A larger capacitance results in a lower natural frequency, while a smaller capacitance increases it.
 The resistance (R) determines how much electrical energy is converted into heat. Increasing the resistance increases the damping, causing the oscillations to disappear faster. Greater resistance also generally reduces the resonance amplitude.
 \section{Practical Control of Damped Second-Order Oscillations}
-Both the torsion pendulum and the RCL circuit can be described as damped second-order oscillating systems. However, there are differences in how easily their parameters can be controlled.
-In the torsion pendulum, the oscillations depend on the moment of inertia, the stiffness of the springs and the damping. The damping can be difficult to control precisely because it depends on physical conditions such as mechanical friction and the position of the magnet. Small changes in the position or tension of the springs can also affect the oscillations.
+Both the mechanical system and the RCL circuit can be described as damped second-order oscillating systems. However, there are differences in how easily their parameters can be controlled.
+In the mechanical system, the oscillations depend on the moment of inertia, the stiffness of the springs and the damping. The damping can be difficult to control precisely because it depends on physical conditions such as mechanical friction and the position of the magnet. Small changes in the position or tension of the springs can also affect the oscillations.
 In the RCL circuit, the parameters are easier to change because the resistor, capacitor and coil are separate components. For example, replacing the resistor changes the damping. A higher resistance increases the damping, while a lower resistance decreases it. This makes it easier to investigate underdamped, critically damped and overdamped oscillations.
 The main difference is therefore that the RCL circuit allows more direct control of its parameters, while the torsion pendulum is more affected by the physical conditions of the setup. However, the RCL circuit also has limitations, such as the internal resistance of the coil and component tolerances.
 \section{Comparison of Experimental and Theoretical Results}
-\subsection{Torsion Pendulum}
-The experimental results for the torsion pendulum generally showed the expected behaviour of an underdamped system. The three measurements had damping ratios of 0.18, 0.425 and 0.16, which are all below 1. This agrees with the theoretical model, where the amplitude decreases over time while the disc continues to oscillate.
+\label{sec:comparison-results}
+\subsection{Mechanical System}
+\label{sec:comparison-mechanical}
+The experimental results for the mechanical system generally showed the expected behaviour of an underdamped system. The three measurements had damping ratios of 0.18, 0.425 and 0.16, which are all below 1. This agrees with the theoretical model, where the amplitude decreases over time while the disc continues to oscillate.
 However, differences were observed between the experimental data and the fitted curves. For damping ratios of 0.18 and 0.425, there were differences in amplitude and timing, especially during the first oscillations. At a damping ratio of 0.16, the fitted curve followed the experimental data more closely. This shows that the mathematical model describes the general behaviour of the system, but does not fully account for all physical effects.
 One of the main sources of error was that the disc was slightly tilted. This caused the distance between the disc and the magnet to vary during the oscillations. Since magnetic damping depends on this distance, the damping may not have been constant. The theoretical model assumes a constant damping coefficient, which means that these variations are not included. This may explain some of the differences between the measured data and the fitted curves.
 Another possible source of error is that the disc was not perfectly uniform. The theoretical moment of inertia was calculated by assuming a uniform mass distribution. However, small differences in the shape or mass distribution may affect the actual moment of inertia and therefore the natural frequency.
