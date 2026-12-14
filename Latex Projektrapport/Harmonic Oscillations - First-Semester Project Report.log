@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.9)  14 DEC 2026 16:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.9)  14 DEC 2026 16:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1813,7 +1813,7 @@ LaTeX2e <2026-11-01>
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `"Harmonic Oscillations - First-Semester Project Report".out' has not changed.
-(rerunfilecheck)             Checksum: 48D79C8562B5C1B8B04601D7556E459C;7806.
+(rerunfilecheck)             Checksum: 66200604838A877809488C664875DE17;7786.
 Package logreq Info: Writing requests to '"Harmonic Oscillations - First-Semester Project Report".run.xml'.
 \openout1 = `"Harmonic Oscillations - First-Semester Project Report.run.xml"'.
 
@@ -1821,13 +1821,13 @@ Package logreq Info: Writing requests to '"Harmonic Oscillations - First-Semeste
 Here is how much of TeX's memory you used:
  62114 strings out of 466879
  1422113 string characters out of 5405524
- 2347344 words of memory out of 5000000
+ 2347340 words of memory out of 5000000
  90408 multiletter control sequences out of 15000+600000
  745286 words of font info for 264 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  107i,13n,131p,1057b,3859s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI5.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txexs.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txmiaX.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/txsys.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on "Harmonic Oscillations - First-Semester Project Report.pdf" (36 pages, 12567634 bytes).
+Output written on "Harmonic Oscillations - First-Semester Project Report.pdf" (36 pages, 12567611 bytes).
 PDF statistics:
  1215 PDF objects out of 1440 (max. 8388607)
  922 compressed objects within 10 object streams
