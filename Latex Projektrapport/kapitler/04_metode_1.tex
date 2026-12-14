@@ -6,26 +6,306 @@ The purpose of this experiment is to examine the oscillatory motion of a
 mechanical torsion pendulum. A torsion pendulum consists of a disc that can
 rotate around a fixed axis. A wire provides a restoring torque that opposes
 the disc's rotation. The experiment investigates the pendulum's oscillations
-and how they are affected by factors such as damping and external forces.
-By measuring the angle of the pendulum as a function of time, we can analyse
-its motion and compare it with the theoretical model of harmonic and damped
+and how they are affected by the damping.
+By measuring the angle of the pendulum as a function of time, we can analyze
+its motion and compare it with the theoretical model of driven and free
 oscillations.
 
-\section{Experimental setup}
+\subsection{Experimental setup}
 The experimental setup consists of a round metal disc mounted on a rotary
 motion sensor at the top of a stand. A spring is connected to each side of
 the disc by a string. The strings are wrapped around the disc so that the
 springs hang vertically on either side. A motor is mounted at the bottom of
 the setup and pulls a string, causing the disc to rotate. The motor applies
 an external force to the system, allowing us to investigate the disc's
-oscillations. The rotation sensor measures the angle of the disc as a
-function of time and transfers the measurements to a computer for analysis.
+oscillations. We had two sensors in the system, one at the top, measuring the rotation of the disc, 
+and one at the bottom, measuring the driver. This data was processed in the software PASCO, which the two sensors was connected to. 
 
-\section{Experimental procedure}
-The experimental setup used for both the free and driven oscillations is
-described below.
-When investigating the free oscillations, the motor was first turned on to set the disc in motion using the string. The motor was allowed to run for a period of time and was then turned off. After this, the disc could continue to oscillate without the periodic influence from the motor. The rotation sensor recorded the angle of the disc as a function of time, making it possible to investigate the period and damping of the oscillations.
-When investigating the driven oscillations, the motor was used to influence the disc through the string. The motor created a periodic external force, which caused the disc to oscillate. During the experiment, the driving frequency was continuously changed by slowly lowering the voltage supplied to the motor. This made it possible to observe and measure how the oscillations of the disc responded across a range of frequencies. It was especially relevant to investigate how the amplitude of the oscillations changed with the frequency, and whether resonance occurred, where the amplitude became particularly large.
+\subsection{Experimental procedure}
+Our goal was to obtain as wide a range as possible of different levels of damping.
+Ideally, one would be able to produce an underdamped, overdamped and critically damped
+graph, however, we were limited by the strength of our magnet, to only an underdamped setup. 
+Instead, we measured three different positions for the magnet, one as far away as we could, one as close as possible, and one in the middle. 
+These were described as 6.5 mm, 5 mm and 3.5 mm respectively in our data analysis, although please note this was not the distance between the magnet and the disc. 
+We made sure not to move the magnet between measuring free versus driven oscillations, so that our damping factor would be an exact match for later analysis. 
+When recording the free oscillations, we manually turned the disc to a specific position by hand, and let it go. We then recorded as the disc would  oscillate and slowly come to a stop. 
+We repeated this step three times for each damping, and calculated its average position to minimize the chance of a single rogue measurement impacting the results. 
+
+When investigating the driven oscillations, the motor was used to influence the
+disc through the string. Using PASCO, we performed a reverse sweep of the motor, meaning 
+we would slowly increase the voltage of the motor, and thereby the frequency of the motor. 
+Ideally, to allow the motor to settle, the sweep would be carried out over a long time. 
+Our setup ran for about 1000 s, which would imply a frequency change of 0,001 Hz, which was the lowest PASCO could run. 
+
+%%The motor created a periodic external force, which caused the disc to oscillate. During the experiment, the driving frequency was continuously changed by slowly lowering the voltage supplied to the motor.  This made it possible to observe and measure how the oscillations of the disc responded across a range of frequencies. It was especially relevant to  investigate how the amplitude of the oscillations changed with the frequency,  and whether resonance occurred, where the amplitude became particularly large.
+
+\section{Results}
+In this chapter, we will compare our data with the theory we derived last chapter. 
+Since the damping \(\zeta\) is the only variable we cannot calculate, we are first
+using MatLab to determine the damping for the free oscillations, and then inserting those values for \(\zeta\) in the theoretical amplitude and phase angle. 
+\subsection{Free oscillations}
+\subsubsection{Natural Undamped Frequency and Initial Conditions}
+Since we know that the oscillations from the mechanical system were all underdamped, our solution, for the free oscillations comes at the form
+\[
+		x_{\mathrm h}(t)=e^{-\zeta\omega_0t}
+		\left(A\cos(\omega_{\mathrm d}t)+B\sin(\omega_{\mathrm d}t)\right).
+	\]
+Where \(\omega_0\) depends on the inertia of the disc, and the spring constant \(\kappa\).
+We can easily calculate the inertia by assuming the disc' inertia is given by the formula
+\[
+I=\frac{1}{2}mr^2
+\]
+
+This is merely an approximation, as our disc is not a completely smooth,
+homogenous disc. This is because there are a few holes designed to attach
+the disc to the sensor disc. This is not taken into account, so in practice
+the disc's inertia will be smaller than our calculated value.
+
+We measured the mass of the disc to be \(122.5\,\mathrm{g}\), and its diameter
+to \(9.3\,\mathrm{cm}\).
+
+\[
+I=\frac{1}{2}\cdot 0.1225\,\mathrm{kg}\cdot (0.0465\,\mathrm{m})^2
+=1.324\times10^{-4}\,\mathrm{kg\,m^2}
+\]
+
+Next, we determine the angular spring constant \(\kappa\), which is given by
+
+\[
+\kappa = 2kR^2
+\]
+
+Please note this is not the radius of the disc, but the radius of the sensor
+disc, which we found was \(2.6\,\mathrm{cm}\).
+
+We determine the spring constant \(k\) by hanging a known weight on the spring
+and measuring the extension of the spring. In equilibrium, the gravitational
+force of the weight will be equal to the spring force, obeying Hooke's law:
+
+\[
+mg = k\,\Delta l
+\]
+
+\[
+\Downarrow
+\]
+
+\[
+k=\frac{mg}{\Delta l}
+\]
+
+Here we just used the disc as the weight and found
+
+\[
+k=
+\frac{0.1225\,\mathrm{kg}\cdot 9.82\,\mathrm{m/s^2}}
+{0.64\,\mathrm{m}-0.054\,\mathrm{m}}
+\approx 2.05\,\mathrm{N/m}
+\]
+
+We insert this in our formula for \(\kappa\)
+
+\[
+\kappa=
+2\cdot 2.05\,\mathrm{N/m}\cdot (0.026\,\mathrm{m})^2
+=0.00277\,\mathrm{N\,m}
+\]
+
+Now to find \(\omega_0\)
+
+\[
+\omega_0
+=
+\sqrt{\frac{\kappa}{I}}
+=
+\sqrt{
+\frac{0.00277\,\mathrm{N\,m}}
+     {1.324\times10^{-4}\,\mathrm{kg\,m^2}}
+}
+=
+4.574\,\mathrm{rad/s}
+\]
+
+We also have to find our initial conditions, $A$ and $B$. We know that these two
+constants are determined by the initial conditions. The two most obvious conditions
+for determining the constants are the angle and angular velocity at $t=0$.
+
+Based on the equation
+
+\[
+\theta(t)=e^{-\zeta\omega_0 t}
+\left(
+A\cos(\omega_d t)+B\sin(\omega_d t)
+\right),
+\]
+
+we have
+
+\[
+\theta(0)
+=
+e^{-\zeta\omega_0\cdot 0}
+\left(
+A\cos(\omega_d\cdot 0)
++
+B\sin(\omega_d\cdot 0)
+\right)
+=
+A.
+\]
+
+Thereby, $A$ will always be the angle at $t=0$, or $\theta_0$. In our case, this was
+
+\[
+A=\theta_0=2.55\,\mathrm{rad}.
+\]
+
+To find the angular velocity, we differentiate:
+
+\[
+\theta(t)
+=
+e^{-\zeta\omega_0 t}
+\left(
+A\cos(\omega_d t)
++
+B\sin(\omega_d t)
+\right).
+\]
+
+Applying the product rule gives
+
+\[
+\frac{d\theta}{dt}
+=
+e^{-\zeta\omega_0 t}
+\left[
+-\zeta\omega_0
+\left(
+A\cos(\omega_d t)
++
+B\sin(\omega_d t)
+\right)
++
+\omega_d
+\left(
+-A\sin(\omega_d t)
++
+B\cos(\omega_d t)
+\right)
+\right].
+\]
+
+When setting $t=0$, and using the initial condition
+$\dot{\theta}(0)=0$, we obtain
+
+\[
+0
+=
+-\zeta\omega_0 A
++
+\omega_d B.
+\]
+
+Solving for $B$ yields
+
+\[
+B
+=
+\frac{\zeta\omega_0 A}{\omega_d}.
+\]
+
+Remembering that
+
+\[
+\omega_d
+=
+\omega_0\sqrt{1-\zeta^2},
+\]
+
+we find
+
+\[
+B
+=
+\frac{\zeta\omega_0 A}
+{\omega_0\sqrt{1-\zeta^2}}
+=
+\frac{\zeta A}
+{\sqrt{1-\zeta^2}}.
+\]
+
+Thereby, we have our initial conditions
+
+\[
+A=\theta_0,
+\qquad
+B=\frac{\zeta A}{\sqrt{1-\zeta^2}}.
+\]
+
+\subsubsection{Curve fitted free oscillations}
+Using the values for \(\omega_0\) and initial conditions as described in the previous chapter, MATLAB was used to fit the experimental data to the best value for \(\zeta\). 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/Torsionspendul/freeoscillations.pdf}
+    \caption{Curve fit of the experimental free oscillations.}
+    \label{fig:free-oscillations-curve-fit}
+\end{figure}
+As can be seen on XXX, the values for \(\zeta\) was the following
+
+3.5 mm | \(\zeta\) = 0,425
+
+5 mm | \(\zeta\) = 0.18
+
+6.5 mm | \(\zeta\) = 0.16
+
+These results sound believable, given that the furthest magnet placement had the lowest damping
+and the closest had the highest. 
+From the data, it is also clearly visible that the damping is not linear in terms of magnet placement,
+given that the data and theory for 5 mm and 6.5 mm is much closer to each other, than between 5 mm and 3.5 mm, even though the difference in magnet placement is the same for both. 
+It is important to note however, that none of the datasets fit perfectly with the theory, there is especially deviation between the theory and experimental data in terms of the 5 mm experiments. 
+The potential sources of error are described in DISCUSSION CHAPTER. For now, we can simply conclude that the theory fits the general shape of the experimental data. 
+
+\subsection{Driven oscillations}
+\subsubsection{Calculating Frequency}
+For the driven oscillations, we are interested in finding the phase angle and amplitude
+as a function of the frequency. To find the frequency, we look at the angular velocity of
+the driver. The driver sends a signal of
+
+\[
+\theta(t)=\theta_0\cos(\omega t),
+\qquad
+\theta'(t)=-\theta_0\,\omega\,\sin(\omega t)
+\]
+
+where \(\omega\) is the angular frequency, \(\theta_0\) is the amplitude of the angle,
+whilst \(\theta_0\omega\) must be the amplitude of the angular velocity, which we denote by
+\(\widetilde{\theta}_0\). To find the frequency, we simply divide the amplitude of the
+angular velocity by the amplitude of the angle:
+
+\[
+\omega=\frac{\widetilde{\theta}_0}{\theta_0}.
+\]
+
+This becomes rather simple to do with our PASCO data, where we found
+
+\[
+\theta_0 \approx 2.47\,\mathrm{rad}.
+\]
+
+We can find \(\widetilde{\theta}_0\) by using the \texttt{envelope} function in a MATLAB
+script, as can be seen below.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/Torsionspendul/angularvelocity.pdf}
+    \caption{Angular velocity measured using PASCO.}
+    \label{fig:angular-velocity}
+\end{figure}
+
+\subsubsection{Amplitude}
 
 
 
+\subsubsection{Phase Angle}

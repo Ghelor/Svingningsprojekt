@@ -1,0 +1,13 @@
+{
+    "[latex]": {
+        "editor.inlineSuggest.enabled": false
+    },
+    "[tex]": {
+        "editor.inlineSuggest.enabled": false
+    },
+    "github.copilot.enable": {
+        "*": true,
+        "latex": false,
+        "tex": false
+    }
+}

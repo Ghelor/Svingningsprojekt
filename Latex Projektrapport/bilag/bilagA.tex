@@ -1,5 +1,4 @@
 \chapter{List of signs}
-\section*{Mechanical system}
 \begin{longtable}{@{}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.56\textwidth}>{\centering\arraybackslash}p{0.20\textwidth}@{}}
 \toprule
 Sign & Definition & SI unit \\
@@ -9,71 +8,57 @@ Sign & Definition & SI unit \\
 Sign & Definition & SI unit \\
 \midrule
 \endhead
-\(\theta\) & Angular displacement & rad \\
+\(x\) & Generalized displacement; the general harmonic-oscillation coordinate & varies \\
+\(\theta\) & Angular displacement of the torsion pendulum & rad \\
+\(\theta_0\) & Initial angular displacement or driving-angle amplitude & rad \\
 \(\dot{\theta}\) & Angular velocity & rad/s \\
+\(\widetilde{\theta}_0\) & Amplitude of the driver's angular velocity & rad/s \\
 \(\ddot{\theta}\) & Angular acceleration & rad/s\(^{2}\) \\
-\(\tau\) & Torque & N\,m \\
-\(\tau_{\mathrm{k}}\) & Restoring torsion torque & N\,m \\
-\(\tau_{\mathrm{d}}\) & Damping torque & N\,m \\
-\(\tau_{\mathrm{motor}}\) & Applied motor torque & N\,m \\
-\(T_0\) & Amplitude of the applied motor torque & N\,m \\
-\(I\) & Moment of inertia & kg\,m\(^{2}\) \\
-\(k\) & Torsional spring constant & N\,m/rad \\
-\(b\) & Mechanical damping coefficient & N\,m\,s/rad \\
-\(R\) & Radius of the torsion-pendulum setup & m \\
-\(T_1,T_2\) & Spring tensions & N \\
-\(x\) & General displacement & m \\
+\(Q\) & Electric charge or Quality factor & C or unitless\\
+\(V_C\) & Voltage across the capacitor & V \\
 \(t\) & Time & s \\
-\(f\) & General forcing function & varies \\
-\(f_0\) & Amplitude of the forcing function & varies \\
-\(Z_0\) & Complex response amplitude & varies \\
+\(m\) & Mass of the torsion-pendulum disc & kg \\
+\(g\) & Acceleration due to gravity & m/s\(^{2}\) \\
+\(\Delta l\) & Extension of the linear spring & m \\
 \(\zeta\) & Damping ratio & --- \\
 \(\omega_0\) & Undamped natural angular frequency & rad/s \\
-\(\omega_{\mathrm d}\) & Damped angular frequency & rad/s \\
+\(\omega_{\mathrm d},\omega_d\) & Damped angular frequency & rad/s \\
 \(\omega_{\mathrm r}\) & Resonance angular frequency & rad/s \\
-\(\omega\) & Angular driving frequency & rad/s \\
+\(\omega_{\mathrm{peak}}\) & Angular frequency of maximum response amplitude & rad/s \\
+\(\omega\) & Angular frequency of the driving force or voltage & rad/s \\
+\(f_n\) & Natural frequency & Hz \\
+\(f_{\mathrm{peak}}\) & Frequency of maximum response amplitude & Hz \\
 \(\varphi\) & Phase shift & rad \\
-\(r,r_1,r_2\) & Characteristic roots & s\(^{-1}\) \\
-\(A,B,C_1,C_2\) & Constants determined by initial conditions & varies \\
-\(\mathrm{i}\) & Imaginary unit & --- \\
-\bottomrule
-\end{longtable}
-
-\section*{Electrical system}
-\begin{longtable}{@{}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.56\textwidth}>{\centering\arraybackslash}p{0.20\textwidth}@{}}
-\toprule
-Sign & Definition & SI unit \\
-\midrule
-\endfirsthead
-\toprule
-Sign & Definition & SI unit \\
-\midrule
-\endhead
-\(V_s\) & Supply voltage & V \\
-\(V_R,V_L,V_C\) & Voltage across resistor, inductor, and capacitor & V \\
+\(f\) & Generalized forcing term & varies \\
+\(f_0\) & Amplitude of the generalized forcing term; for the RCL circuit, \(V_0/(LC)\) & varies (V/s\(^{2}\) for RCL) \\
 \(V_0\) & Amplitude of the supply voltage & V \\
-\(V_p\) & Constant particular solution & V \\
-\(I\) & Electric current & A \\
-\(Q\) & Electric charge & C \\
-\(Q_0\) & Initial electric charge & C \\
-\(R\) & Resistance & \(\Omega\) \\
+\(Z_0\) & Complex response amplitude & varies \\
+\(A(\omega)\) & Complex amplitude of the forced capacitor-voltage response & V \\
+\(V_{C,h}\) & Homogeneous (transient) capacitor-voltage response & V \\
+\(r\) & Radius of the torsion-pendulum disc & m \\
+\(r_1,r_2\) & Characteristic roots of the RCL response & s\(^{-1}\) \\
+\(A,B,C_1,C_2\) & Constants determined by initial conditions & varies \\
+\(\tau\) & Net torque in the torsion pendulum & N\,m \\
+\(\tau_{\mathrm k}\) & Restoring torsion torque & N\,m \\
+\(\tau_{\mathrm D}\) & Damping torque & N\,m \\
+\(\tau_{\mathrm e}\) & Applied external torque & N\,m \\
+\(I\) & Moment of inertia or electric current, as indicated by the context & kg\,m\(^{2}\) or A \\
+\(k\) & Linear spring constant & N/m \\
+\(\kappa\) & Torsional spring constant of the pendulum system & N\,m/rad \\
+\(b\) & Mechanical damping coefficient & N\,m\,s/rad \\
+\(R\) & Resistance in the RCL circuit or sensor radius in the torsion-pendulum setup & \(\Omega\) or m \\
+\(R_{\mathrm{critical}}\) & Critical resistance for the RCL circuit & \(\Omega\) \\
+\(R_{\mathrm{model}}\) & Resistance used in the theoretical RCL model & \(\Omega\) \\
+\(V_s\) & Supply voltage & V \\
+\(V_R,V_L\) & Voltage across resistor and inductor & V \\
 \(L\) & Inductance & H \\
 \(C\) & Capacitance & F \\
-\(\alpha\) & Damping factor \(R/(2L)\) & s\(^{-1}\) \\
-\(\omega_0\) & Natural angular frequency & rad/s \\
-\(\omega_{\mathrm d}\) & Damped angular frequency & rad/s \\
-\(\omega\) & Angular driving frequency & rad/s \\
-\(\omega_{\mathrm{peak}}\) & Angular frequency of maximum gain & rad/s \\
-\(f_0\) & Natural frequency & Hz \\
-\(f_{\mathrm{peak}}\) & Frequency of maximum gain & Hz \\
-\(\zeta\) & Damping ratio & --- \\
-\(Z\) & Impedance magnitude & \(\Omega\) \\
-\(H_c\) & Capacitor-output transfer function & --- \\
-\(\varphi\) & Phase shift & rad \\
+\(\alpha\) & RCL damping rate \(R/(2L)\) & s\(^{-1}\) \\
+\(\beta\) & Overdamped root offset \(\sqrt{\alpha^2-\omega_0^2}\) & s\(^{-1}\) \\
 \(\tau_{\mathrm d}\) & Damping time constant & s \\
-\(r,r_1,r_2\) & Characteristic roots & s\(^{-1}\) \\
-\(A,B\) & Constants determined by initial conditions & varies \\
-\(t\) & Time & s \\
+\(R^2\) & Coefficient of determination for a model fit & unitless \\
+\(\mathrm{NRMSE}\) & Normalized root-mean-square error & \% \\
+\(\mathrm{RMSE}\) & Root-mean-square error (phase response) & degrees \\
 \(\mathrm{i}\) & Imaginary unit & --- \\
 \bottomrule
 \end{longtable}
@@ -243,62 +228,38 @@ Nicole wrote the analogies chapter and the experimental setup for the torsion pe
 
 Holger wrote the front page, introduction, general theory, theory for the RCL circuit, the results chapter for the RCL circuit, and the appendix chapters: project schedule, AI declaration, and contribution list.
 
-Sebastian wrote the theory chapter for the torsion pendulum.
+Sebastian wrote the theory chapter for the torsion pendulum, the results chapter for Torsion pendulum and General Theory.
 
 \clearpage
 \chapter{Matlab script code}
 \section*{Torsion pendulum}
 \lstinputlisting[
 language=Matlab,
-caption={Free torsion-pendulum analysis},
+caption={Free torsion-pendulum analysis and curve fitting},
 label={lst:torsion-pendulum}
-]{bilag/scripts/ProjektFrieSvingninger.m}
+]{\detokenize{../Målinger til svingningsprojektet/Torsionspendul/ProjektFrieSvingninger.m}}
+
+\lstinputlisting[
+language=Matlab,
+caption={Theoretical amplitude for driven torsion-pendulum oscillations},
+label={lst:torsion-amplitude}
+]{\detokenize{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalAmplitude.m}}
+
+\lstinputlisting[
+language=Matlab,
+caption={Theoretical phase angle for driven torsion-pendulum oscillations},
+label={lst:torsion-phase}
+]{\detokenize{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalPhaseangle.m}}
 
 \section*{RCL circuit}
 \lstinputlisting[
 language=Matlab,
-caption={Main RCL report plot script},
+caption={RCL experiment report figure generator},
 label={lst:rlc-main}
-]{bilag/scripts/Matlabscript.m}
+]{\detokenize{../Målinger til svingningsprojektet/RCL kredsløbet/scripts/RCLMethod2Figures.m}}
 
 \lstinputlisting[
 language=Matlab,
-caption={Forced-response plot script},
-label={lst:rlc-forced}
-]{bilag/scripts/Plot_RCL_Forced_Response.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={Network-analyzer theory plot script},
-label={lst:rlc-network}
-]{bilag/scripts/Plot_RCL_NetworkAnalyzer_Theory.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={Transient-response theory plot script},
+caption={Transient-response analysis helper used by the RCL report generator},
 label={lst:rlc-transient}
-]{bilag/scripts/Plot_RCL_Transient_Theory.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={Selected RCL CSV plot script},
-label={lst:rlc-selected-csv}
-]{bilag/scripts/Plot_Selected_RCL_CSV_Without_Theory.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={All RCL CSV plot script},
-label={lst:rlc-all-csv}
-]{bilag/scripts/Plot_all_RCL_CSV.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={All RCL CSV plot script without theory},
-label={lst:rlc-all-csv-no-theory}
-]{bilag/scripts/Plot_all_RCL_CSV_Without_Theory.m}
-
-\lstinputlisting[
-language=Matlab,
-caption={Critical-damping plot script},
-label={lst:rlc-critical}
-]{bilag/scripts/Plot_critical_damping_136_8Ohm.m}
+]{\detokenize{../Målinger til svingningsprojektet/RCL kredsløbet/scripts/generateTransientResponseFigures.m}}

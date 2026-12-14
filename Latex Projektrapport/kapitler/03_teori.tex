@@ -13,7 +13,7 @@ second-order differential equation relating the different types of motion
 \end{equation}
 
 Here, \(\zeta\) is the damping ratio of the system, and \(\omega_0\) is its
-natural frequency\footcite{teacher_lecture}.
+natural frequency\footcite{teacher_lecture}. The differential equation will be equal to f, which is the driving force, which we will discuss later. 
 
 The damping ratio determines whether the oscillation is:
 \begin{itemize}
@@ -22,22 +22,20 @@ The damping ratio determines whether the oscillation is:
 	\item overdamped, \(\zeta > 1\).
 \end{itemize}
 
-\begin{figure}[H]
-	\centering
-	\includegraphics[width=0.7\linewidth]{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalAmplitude.pdf}
-	\caption{Graph showing the behavior of the damped harmonic oscillation
-	for each damping ratio\protect\footcite{encyclopedia_harmonic_response}}
-	\label{fig:dampingfigur}
-\end{figure}
-
 Solving the second-order differential equation gives different solutions,
 depending on the system's damping and on the forcing function \(f\) in
 Equation~\eqref{eq:generalsecond}.
 
 To find the general solution, first determine the homogeneous solution by
-setting Equation~\eqref{eq:generalsecond} equal to zero. Then determine the
+setting Equation~\eqref{eq:generalsecond} equal to zero. The solution to a second order homogeneous differential equation with constant coefficients is 
+\begin{equation}
+	x = e^{rt}
+	\label{eq:generalsecod}
+\end{equation}
+Then determine the
 roots of the second-order polynomial associated with
-Equation~\eqref{eq:generalsecond}.
+Equation
+By insterting the solution in~\eqref{eq:generalsecond}. We get
 
 \begin{equation}
 	\begin{gathered}
@@ -47,10 +45,18 @@ Equation~\eqref{eq:generalsecond}.
 	\end{gathered}
 \end{equation}
 
-The roots of the characteristic equation determine the homogeneous
-response. The general solution for each damping regime is:
+To find the solution, one must find the roots, which can be found using the quadratic formula:
+\[
+    r=\frac{-2\zeta\omega_0\pm
+    \sqrt{\left(2\zeta\omega_0\right)^2-4\omega_0^2}}{2}
+\]
+Using the product rule of square roots, and factoring \(\omega_0\), we get
+\[
+    r=\omega_0\left(-\zeta\pm\sqrt{\zeta^2-1}\right)
+\]
+The roots of the equation are thereby determined by the damping ratio, since \(\omega_0\) is a constant. The general solution for each damping regime is:
 \begin{itemize}
-	\item For an underdamped system, \(\zeta<1\), the roots and solution are
+	\item If \(\zeta<1\), the system is underdamped, and the roots and solution are
 	\[
 		r_{1,2}=-\zeta\omega_0\pm i\omega_{\mathrm d},
 		\qquad
@@ -60,12 +66,12 @@ response. The general solution for each damping regime is:
 		x_{\mathrm h}(t)=e^{-\zeta\omega_0t}
 		\left(A\cos(\omega_{\mathrm d}t)+B\sin(\omega_{\mathrm d}t)\right).
 	\]
-	\item For critical damping, \(\zeta=1\), there is a repeated root
+	\item If \(\zeta=1\), the system is critically damped, and there is a repeated root
 	\(r_1=r_2=-\omega_0\), giving
 	\[
 		x_{\mathrm h}(t)=(A+Bt)e^{-\omega_0t}.
 	\]
-	\item For an overdamped system, \(\zeta>1\), the roots are real and
+	\item If \(\zeta>1\), the system is overdamped, and the roots are real and
 	distinct:
 	\[
 		r_{1,2}=-\zeta\omega_0\pm\omega_0\sqrt{\zeta^2-1},
@@ -77,237 +83,229 @@ The constants \(A\) and \(B\) are determined by the initial conditions.
 
 \subsection{Particular solution}
 
-When a system is driven, its response consists of a transient response and
-a steady-state response. The transient response decays over time, while the
-steady-state response is sustained by the driving force. The frequency and
-phase of the driving force affect the resulting oscillation.
-
-For a sinusoidal driving force, the second-order differential equation is:
-
+For a sinusoidal driving force, the equation of motion is
 \begin{equation}
-    \frac{d^2x}{dt^2}+2\zeta \omega_0 \frac{dx}{dt} + \omega_0^2 x = f_0*cos(\omega t )
+	\frac{d^2x}{dt^2}+2\zeta\omega_0\frac{dx}{dt}+\omega_0^2x
+	=f_0\cos(\omega t).
 \end{equation}
-The particular solution can be expressed as:
 
+The response consists of a transient solution and a steady-state particular
+solution. To find the particular solution, the real driving force is
+represented by the complex function
 \begin{equation}
-    f(t)=f_0 e^{i\omega t}
+	f(t)=f_0e^{i\omega t}.
+    \label{drivingfunction}
 \end{equation}
-After rearranging the terms and making a substitution, the particular
-solution to the second-order differential equation can be written as:
-
+The corresponding complex particular solution is assumed to have the form
 \begin{equation}
-    Z_0 = \frac{f_0}{\omega_0^2-\omega^2 + 2i\zeta\omega_0\omega}
+	z(t)=Z_0e^{i\omega t},
 \end{equation}
-Here, \(Z_0=|Z_0|e^{i\varphi}\), where \(\varphi\) is the phase shift of
-the driven oscillation.
+where \(Z_0\) is a complex amplitude. Differentiation gives
+\begin{equation}
+	\dot{z}(t)=i\omega Z_0e^{i\omega t},
+	\qquad
+	\ddot{z}(t)=-\omega^2Z_0e^{i\omega t}.
+\end{equation}
+Substitution into the differential equation gives
+\begin{equation}
+	\left(\omega_0^2-\omega^2+2i\zeta\omega_0\omega\right)Z_0e^{i\omega t}
+	=f_0e^{i\omega t},
+\end{equation}
+and hence
+\begin{equation}
+	Z_0=\frac{f_0}{\omega_0^2-\omega^2
+		+2i\zeta\omega_0\omega}.
+\end{equation}
 
-
-We can find \(\varphi\) by taking the argument:
-\(\varphi=\arg(Z_0)\).
-
-The particular solution depends on the phase \(\varphi\) and the driving
-frequency \(\Omega\).
-
-The particular solution depends on the damping factor, as well as the
-amplitude (\(A\)) and phase (\(\varphi\)) of the driven oscillation.
-
-The phase can be found from
-\[
-	\varphi=\tan^{-1}\left(
-	\frac{2\omega\omega_0\zeta}{\omega_0^2-\omega^2}
+Writing the complex amplitude as
+\begin{equation}
+	Z_0=|Z_0|e^{i\varphi},
+\end{equation}
+We define the amplitude and phase shift as
+\begin{equation}
+	A =|Z_0|=\frac{f_0}{\sqrt{(\omega_0^2-\omega^2)^2
+		+(2\zeta\omega_0\omega)^2}}
+\end{equation}
+and
+\begin{equation}
+	\varphi=\arg(Z_0)=\tan^{-1}\left(
+	\frac{2\zeta\omega_0\omega}{\omega_0^2-\omega^2}
 	\right).
-\]
-
-One important frequency for a driven oscillating system is the resonance
-frequency\footcite{wikipedia_resonance}. In this model it is
+\end{equation}
+The real particular solution is therefore
 \begin{equation}
-	\omega_r=\omega_0\sqrt{1-2\zeta^2}.
+	z_{\mathrm{p}}(t)=|Z_0|\cos(\omega t+\varphi).
+\end{equation}
+Below are two graphs representing the amplitude and phase-angle as a function of the driving frequency, where the 
+\begin{figure}[H]
+	\centering
+	\begin{subfigure}[t]{0.5\linewidth}
+		\centering
+		\includegraphics[height=5cm,width=\linewidth,keepaspectratio]{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalAmplitude.pdf}
+		\caption{Amplitude response.}
+		\label{fig:theoretical-amplitude}
+	\end{subfigure}\hfill
+	\begin{subfigure}[t]{0.5\linewidth}
+		\centering
+		\includegraphics[height=5cm,width=\linewidth,keepaspectratio]{../Målinger til svingningsprojektet/Torsionspendul/TheoreticalPhaseangle.pdf}
+		\caption{Phase-angle response.}
+		\label{fig:theoretical-phase-angle}
+	\end{subfigure}
+	\caption{Graph showing the behavior of the damped harmonic oscillation
+		for each damping ratio\protect\footcite{encyclopedia_harmonic_response}}
+	\label{fig:damping-response}
+\end{figure}
+
+As can be seen in Figure~\ref{theoretical-amplitude}, there is a single point where the amplitude is at its maximum. The corresponding frequency is the resonance frequency, \(\omega_r\). We can easily derive a formula for \(\omega_r\) by differentiating the equation for the amplitude with reference to \(\omega\), and setting it equal to zero. We can simplify by only differentiating the denominator, since the numerator is a constant. We get
+\begin{equation}
+    \frac{d}{d\omega}\left((\omega_0^2-\omega^2)^2+(2\zeta\omega_0\omega)^2\right)=0
+\end{equation}
+When evaluating the equation, we get
+\begin{equation}
+	\omega_r=\omega_0\sqrt{1-2\zeta^2},
+\end{equation}
+This is our formula for the resonance frequency. 
+
+Please note, if \(\zeta<1/\sqrt{2}\), there will be no real solution. This also means that there exists no resonance frequency unless the system is significantly underdamped. 
+This is the reason why in Figure~\ref{theoretical-amplitude}, the resonance frequency decreases, as the damping decreases, eventually disappearing by \(zeta\) = 0.8. 
+Therefore, one is able to have an underdamped system without a real resonance frequency. 
+
+As an example, the general solution for an overdamped system is
+\begin{equation}
+	x(t)=C_1e^{r_1t}+C_2e^{r_2t}
+	+|Z_0|\cos(\omega t+\varphi).
 \end{equation}
 
-Using the formula for the particular solution, the general solution to the
-differential equation is:
-
+\subsubsection{Phase angle}
+The phase angle or phase shift, which we denote \(varphi\) can be described as an offset between two waves. In the mechanical system, we measure the phaseangle as the angular difference between the disk and the driver. See Figure~\ref{fig:phaseangleexample}.
+As can be seen, the waves are not alligned, but displaced with a small time interval \(Delta\)t. We calculate the phaseangle using the following formula
 \begin{equation}
-    A(t)=A_0 \frac{1}{\Omega}
+\varphi = \frac{2\pi\,\Delta t}{T}
 \end{equation}
 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{../Målinger til svingningsprojektet/Torsionspendul/phaseangleexample.png}
+    \caption{Graphical definition of phaseangle}
+    \label{fig:phaseangleexample}
+\end{figure}
+
+
+%\footcite{wikipedia_resonance}
 
 \section{Harmonic oscillation in a torsion pendulum}
+In this section we will show that the forces acting on the pendulum can be described using the differential equation in Equation~\eqref{eq:generalsecond}
+We know from Newton's Second Law of Rotation
 
-From Newton's second law for rotation, the net torque acting on the disc is
 \[
-    \sum \tau = I\ddot{\theta},
-\]
-where \(I\) is the moment of inertia and \(\ddot{\theta}\) is the angular
-acceleration. The restoring torque from the springs follows Hooke's law for
-torsion:
-\[
-    \tau_{\mathrm{k}}=-k\theta,
-\]
-where \(k\) is the torsional spring constant and \(\theta\) is the angular
-displacement from equilibrium. The damping torque is
-\[
-    \tau_{\mathrm{d}}=-b\dot{\theta},
-\]
-where \(b\) is the damping coefficient. An applied motor torque is denoted by
-\(\tau_{\mathrm{motor}}(t)\). The sum of the torques is therefore
-\[
-    I\ddot{\theta}
-    =-k\theta-b\dot{\theta}+\tau_{\mathrm{motor}}(t).
-\]
-With the motor switched off, \(\tau_{\mathrm{motor}}=0\), so the equation of
-motion is
-\[
-    I\ddot{\theta}+b\dot{\theta}+k\theta=0.
-\]
-Dividing by \(I\) gives the standard second-order equation
-\[
-    \ddot{\theta}+2\zeta\omega_0\dot{\theta}+\omega_0^2\theta=0,
-\]
-where
-\[
-    2\zeta\omega_0=\frac{b}{I},
-    \qquad
-    \omega_0^2=\frac{k}{I},
-    \qquad
-    \zeta=\frac{b}{2\sqrt{Ik}}.
-\]
-Here \(\omega_0\) is the undamped natural angular frequency and \(\zeta\) is
-the damping ratio.
-
-To find the free response, we seek a solution of the form
-\(\theta(t)=C\e^{rt}\). Substitution into the differential equation gives
-the characteristic equation
-\[
-    r^2+2\zeta\omega_0r+\omega_0^2=0,
-\]
-whose roots are
-\[
-    r=-\zeta\omega_0\pm\omega_0\sqrt{\zeta^2-1}
-    =-\frac{b}{2I}\pm
-    \sqrt{\left(\frac{b}{2I}\right)^2-\frac{k}{I}}.
+\tau_{net} = I \cdot \alpha
 \]
 
-The form of the free response depends on the damping:
+Where $\tau_{net}$ is the net torque. From our mechanical system, we know that there are three torques acting on the system.
+
 \begin{itemize}
-    \item For an underdamped system, \(\zeta<1\), define the damped angular
-    frequency
-    \[
-        \omega_{\mathrm d}
-        =\omega_0\sqrt{1-\zeta^2}
-        =\sqrt{\frac{k}{I}-\left(\frac{b}{2I}\right)^2}.
-    \]
-    The solution can then be written as
-    \[
-        \theta(t)=\e^{-\zeta\omega_0t}
-        \left(C_1\cos(\omega_{\mathrm d}t)
-        +C_2\sin(\omega_{\mathrm d}t)\right)
-        =A\e^{-\zeta\omega_0t}
-        \cos(\omega_{\mathrm d}t+\varphi).
-    \]
-    For initial conditions \(\theta(0)=\theta_0\) and
-    \(\dot{\theta}(0)=\dot{\theta}_0\), the constants are
-    \[
-        C_1=\theta_0,
-        \qquad
-        C_2=\frac{\dot{\theta}_0+\zeta\omega_0\theta_0}
-        {\omega_{\mathrm d}}.
-    \]
-    Thus \(A=\sqrt{C_1^2+C_2^2}\) and
-    \(\varphi=\operatorname{atan2}(-C_2,C_1)\).
-
-    \item For critical damping, \(\zeta=1\), the repeated root is
-    \(r=-\omega_0\), giving
-    \[
-        \theta(t)=(C_1+C_2t)\e^{-\omega_0t}.
-    \]
-
-    \item For an overdamped system, \(\zeta>1\), both roots are real and
-    distinct, giving
-    \[
-        \theta(t)=C_1\e^{r_1t}+C_2\e^{r_2t},
-        \qquad
-        r_{1,2}=-\zeta\omega_0
-        \pm\omega_0\sqrt{\zeta^2-1}.
-    \]
+    \item $\tau_K$, which originates from the springs.
+    \item $\tau_D$, which is the damping, originating from the magnet.
+    \item $\tau_E$, is the torque originating from the motor.
 \end{itemize}
-In the underdamped case, the amplitude and phase are set by the initial
-conditions, and the exponential factor describes the decay of the motion.
 
-\subsection*{Forced oscillations}
+The sum of these three torques is equal to the net torque.
 
-When the motor is on, the pendulum is driven by an external torque and its
-equation of motion becomes
 \[
-    I\ddot{\theta}+b\dot{\theta}+k\theta
-    =\tau_{\mathrm{motor}}(t).
-\]
-For a sinusoidal driving torque
-\(\tau_{\mathrm{motor}}(t)=T_0\cos(\omega t)\), use the complex
-representation \(T_0\e^{\ii\omega t}\) and seek a particular solution
-\(\theta_{\mathrm p}(t)=C\e^{\ii\omega t}\). Substituting this trial solution
-into the equation gives
-\[
-    C=\frac{T_0}{k-I\omega^2+\ii b\omega}.
-\]
-The denominator has magnitude
-\[
-    Z=\sqrt{(k-I\omega^2)^2+(b\omega)^2}
-\]
-and phase
-\[
-    \varphi=\operatorname{atan2}(b\omega,k-I\omega^2).
-\]
-Taking the real part of the complex solution gives the steady-state angular
-displacement
-\[
-    \theta_{\mathrm p}(t)
-    =\frac{T_0}{Z}\cos(\omega t-\varphi).
-\]
-The complete response is the sum of this particular solution and the free
-response. For a damped system, the free response decays, leaving the
-steady-state oscillation.
-
-\subsection*{Resonance frequency}
-
-The steady-state amplitude is largest when \(Z\) is smallest. Writing
-\(x=\omega^2\), we have
-\[
-    Z^2=(k-Ix)^2+b^2x.
-\]
-Differentiating with respect to \(x\) and setting the derivative to zero
-gives
-\[
-    \begin{aligned}
-        -2I(k-Ix)+b^2&=0,\\
-        x_{\mathrm r}
-        &=\frac{k}{I}-\frac{b^2}{2I^2},\\
-        \omega_{\mathrm r}^2
-        &=x_{\mathrm r}
-        =\frac{k}{I}-\frac{b^2}{2I^2}
-        =\omega_0^2-\left(\frac{b}{2I}\right)^2.
-    \end{aligned}
-\]
-Therefore, when this quantity is positive, the resonance angular frequency
-is
-\[
-    \omega_{\mathrm r}
-    =\sqrt{\omega_0^2-\left(\frac{b}{2I}\right)^2}.
+\tau_{net} = \tau_K + \tau_D + \tau_E
 \]
 
-\subsection*{Torsion-pendulum setup}
+The final torque, $\tau_E$, is only acting on the system when the oscillations are driven. In that case, we assume it will act on the system with a cosine wave, assuming the oscillations are natural harmonic.
 
-The two springs act on the disc at a radius \(R\), with tensions \(T_1\) and
-\(T_2\). Their combined torque, including damping, is
+In the project manual, we are given that the damping torque $\tau_D$ acts in the opposite direction of the disk when it rotates. The size of $\tau_D$ is dependent on the damping factor, $b$. Meaning
+
 \[
-    (T_1-T_2)R-b\dot{\theta}=I\ddot{\theta}.
+\tau_D = -b \cdot \omega
 \]
+
+As for the spring torque, $\tau_K$, it is a little bit more complicated. In our setup we have two springs connected to the disk, where one is connected to the other disk, which is connected to the motor, which we will denote S1. The other, goes directly to the ground which we will denote S2. The two disks rotate with two different angles. We will denote the angle of the top disk $\theta$, and the angle of the other $\phi$.
+
+When none of the strings are extended, at $\theta = \phi = 0$, both strings have a length, $l_0$, which we are assuming is the same for both springs.
+
+When we retract S1 with a specific length $\Delta l_1$, we protract S2 with another length $\Delta l_2$
+
+\[
+\Delta l_1 = l_0 + \phi R - \theta R
+\]
+
+\[
+\Delta l_2 = l_0 + \theta r
+\]
+
+We know that both springs follow Hooke's Law, so therefore
+
+\[
+\tau_1 = \Delta l_1 \cdot k = k(l_0 + \phi R - \theta R)
+\]
+
+\[
+\tau_2 = \Delta l_2 \cdot k = k(l_0 + \theta r)
+\]
+
+The torque $\tau_K$ acting on the disk is the difference between $\tau_1$ and $\tau_2$
+
+\[
+\begin{aligned}
+\tau_K &= \tau_1 - \tau_2 \\
+&= kR(\Delta l_1 - \Delta l_2) \\
+&= kR\left((\Delta l_0 + \phi R - \theta r)
+- (\Delta l_0 + \theta r)\right) \\
+&= -kR(\phi R + 2\theta R)
+\end{aligned}
+\]
+We can now insert this in our differential equation
+
+\[
+I \cdot \theta'' = -kR(\phi R + 2\theta R) - b \cdot \theta'
+\]
+
+This can be rewritten to
+
+\[
+I \cdot \theta'' + b \cdot \theta' + 2kR^2\theta
+= -k\phi R^2
+\]
+
+Finally, we divide by the inertia to obtain
+
+\[
+\theta'' + \frac{b}{I}\theta'
++ \frac{2kR^2}{I}\theta
+= -\frac{k\phi R^2}{I}
+\]
+
+We rewrite this equation to the standard form
+
+\[
+\theta'' + 2\zeta\omega_0\theta'
++ \omega_0^2\theta = f
+\]
+
+Where
+
+\[
+\omega_0 = \sqrt{\frac{2kR^2}{I}}
+= \sqrt{\frac{\kappa}{I}},
+\qquad
+\zeta = \frac{b}{2I\omega_0},
+\qquad
+f = -\frac{1}{2}\frac{k\phi R^2}{I}
+\]
+
+Now that we have shown that we can describe the forces acting on the disc in the standard differential equation form, 
+we know that all previous equations, such as for the amplitude, phaseangle and resonance frequency all still apply. 
 
 \section{Electrical Harmonic Oscillation in an RCL Circuit}
 
 An RCL circuit consists of three components, as shown in
-Figure~\ref{fig:screenshot002}:
-\begin{figure}
+Figure~     \ref{fig:screenshot002}:
+\begin{figure} [H]
 	\centering
 	\includegraphics[width=0.7\linewidth]{Figurer/screenshot002}
 	\caption{https://www.electronics-tutorials.ws/accircuits/series-circuit.html}
@@ -368,7 +366,7 @@ When a voltage source supplies the circuit, Kirchhoff's voltage law gives
 Rearranging the terms gives:
 
 \begin{equation}
-	V_s=	L \frac{di}{dt} + RI+ \frac{1}{C}Q =0
+	V_s=	L \frac{di}{dt} + RI+ \frac{1}{C}Q
 \end{equation}
 
 For the circuit, substituting \(I=\frac{dQ}{dt}\) gives:
@@ -402,11 +400,11 @@ We can use the quadratic formula to find the roots:
 	r = \frac{-\frac{R}{L}\pm \sqrt{(\frac{R}{L})^2-4/LC}}{2}
 \end{equation}
 
-\section{Damped Oscillation}
+\subsection{Damped Oscillation}
 
 
 The motion of an RCL circuit can be classified into three types of
-oscillation, depending on the system's damping. These types are determined
+oscillation, depending on the system's damping\footcite{electrical_engineering_transient}. These types are determined
 by the roots of the characteristic equation and the values of the
 parameters\footcite{physicsbootcamp_damping_resistance}:
 \begin{equation}
@@ -416,7 +414,7 @@ parameters\footcite{physicsbootcamp_damping_resistance}:
 and
 \begin{equation}
 	\omega_0 = \frac{1}{\sqrt{LC}}
-\end{equation}\footcite{electrical_engineering_transient}
+\end{equation}
 \subsection{Underdamped Oscillation}
 
 
@@ -444,7 +442,7 @@ whereas \(\tau_{\mathrm d}\) is the time for the envelope to fall to
 
 \subsection{Critical damping}
 With critical damping, the response of the RCL circuit decays
-exponentially, as shown in Figure~\ref{fig:dampingfigur}.
+exponentially, as shown in Figure~\ref{fig:damping-response}.
 
 
 At the critical damping point, \(\alpha=\omega_0\) and \(\zeta=1\). The
@@ -474,9 +472,7 @@ homogeneous solution to the second-order differential equation
 
 
 
-\section{Forced response}  \label{sec:forced_response}
-
-
+\subsection{Forced response}  \label{sec:forced_response}
 
 The particular solution depends on the driving signal supplied by the
 voltage source. For a DC signal, \(V_s\) is constant in time. Since the
@@ -486,45 +482,47 @@ solution is also a constant, \(V_p=A\).
 For the driven oscillation in the RCL circuit, we use the equation derived
 earlier in Equation~\eqref{eq:rigtigandenordens}:
 \begin{equation}
-	\frac{V_s}{LC} = \frac{d^2 V_c}{dt^2} + \frac{R}{L} \frac{dV_c}{dt}+\frac{V_c}{LC}
+	\frac{d^2 V_c}{dt^2}+2\zeta\omega_0\frac{dV_c}{dt}+\omega_0^2V_c
+	=\frac{V_0}{LC}\sin(\omega t).
 \end{equation}
 
-If the voltage source provides a sinusoidal driving signal, then:
+The particular solution can be found by using the complex exponential
+representation of the driving signal\footcite{mit_second_order}. We therefore
+assume a solution of the form
 \begin{equation}
-	V_s(t)=V_0 \sin(\omega t)
+	V_c(t)=A e^{i\omega t},
 \end{equation}
-The second-order differential equation becomes:
-
+where \(A\) is the complex amplitude. Substitution in the differential
+equation gives
 \begin{equation}
-	\frac{d^2 V_c}{dt^2} + 2\zeta \omega_0 \frac{d V_c}{dt}+\omega_0^2 V_c = \frac{V_0}{LC}\cos(\omega t)
+	A\left(\omega_0^2-\omega^2+2i\zeta\omega_0\omega\right)
+	=\frac{V_0}{LC}.
 \end{equation}
-
-Here having a sinusoidal driving signal means that the particular solution to the second order differential equation can be expressed as the complex exponential expression\footcite{mit_second_order}:
-
-
+The particular solution is consequently
 \begin{equation}
-    V_c(t)=V_0 e^{i\omega t}
+	A=\frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega},
+	\qquad f_0=\frac{V_0}{LC},
 \end{equation}
-When making the substitution \(V_c(t)=Z_0 e^{i\omega t}\), we see that the resulting particular solution is given by:
+where \(f_0\) is the amplitude of the forcing term.
+
+The magnitude of the complex amplitude is
 \begin{equation}
-    H_c(i\omega)=\frac{V_c}{V_s}=\frac{\omega_0^2}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}
+	\lvert A\rvert
+	=\frac{f_0}{\sqrt{\left(\omega_0^2-\omega^2\right)^2
+	+\left(2\zeta\omega_0\omega\right)^2}}.
 \end{equation}
-
+To find the angular frequency at which the response has its highest peak,
+we differentiate the amplitude with respect to \(\omega\) and set the
+derivative equal to zero:
 \begin{equation}
-    V_C(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
+	\frac{d\lvert A\rvert}{d\omega}=0.
 \end{equation}
-where the impedance and phase are
+This gives the peak resonance frequency
 \begin{equation}
-    Z=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2},
-    \qquad
-    \varphi=\tan^{-1}\left(\frac{R}{\omega L-\frac{1}{\omega C}}\right)+n\pi.
+	\omega_{\mathrm{peak}}=\omega_0\sqrt{1-2\zeta^2}
 \end{equation}
-
-
-
-
-
-
-
+for an underdamped system with \(\zeta<1/\sqrt{2}\). For larger damping
+ratios, the amplitude decreases monotonically with increasing angular
+frequency and there is no resonance peak.
 
 

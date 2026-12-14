@@ -2,35 +2,13 @@
 
 
 
-\section{Damping}
-
-The oscillations of an RCL circuit can be divided into three main groups,
-depending on the damping.
-
-
-
-\textbf{Underdamping}
-For an underdamped system, characterized by \(R^2 \ll 4L/C\), the
-oscillations decay gradually, and their amplitude decreases over time.
-
-\textbf{Critical damping}
-Under critical damping, as shown in Figure~\ref{fig:dampingfigur}, the
-response decays without oscillating. This occurs when the resistance and
-capacitance satisfy:
-\begin{equation}
-	R^2 =4L/C
-\end{equation}
-
-
-\textbf{Overdamping}
-
 \section{Description of the experiment}
-The purpose of this experiment is to examine the oscillatory behavior in an electrical second-order system, specifically a series RLC circuit consisting of a resistor (R), a capacitor (C), and an inductor (L). By applying an external driving voltage to the circuit and measuring the resulting electrical response, the dynamic behavior of the system can be analyzed in both the time and frequency domains. The experiment aims to investigate how the circuit responds to free and driven oscillations, and how changing the component parameters affects the resonant frequency, phase angle, and damping of the system, ranging from underdamped to critically damped and overdamped states.The purpose of this experiment is to examine the oscillatory behavior in an electrical second-order system, specifically a series RLC circuit consisting of a resistor (R), a capacitor (C), and an inductor (L). By applying an external driving voltage to the circuit and measuring the resulting electrical response, the dynamic behavior of the system can be analyzed in both the time and frequency domains. The experiment aims to investigate how the circuit responds to free and driven oscillations, and how changing the component parameters affects the resonant frequency, phase angle, and damping of the system, ranging from underdamped to critically damped and overdamped states.
+The purpose of this experiment is to examine the oscillatory behavior in an electrical second-order system, specifically a series RCL circuit consisting of a resistor (R), a capacitor (C), and an inductor (L). By applying an external driving voltage to the circuit and measuring the resulting electrical response, the dynamic behavior of the system can be analyzed in both the time and frequency domains. The experiment aims to investigate how the circuit responds to free and driven oscillations, and how changing the component parameters affects the resonant frequency, phase angle, and damping of the system, ranging from underdamped to critically damped and overdamped states.
 
 \section{Experimental setup}
-The experimental setup consists of an RLC circuit connected to a custom power amplifier board and controlled via a Digilent Analog Discovery 2 usb measurement unit, as shown in figure x. The usb measurement device is connected to a computer running matlab scripts, which act as both a signal generator and a digital oscilloscope. Because the output current from the usb unit is limited, the generated voltage signal is routed directly into the attached amplifier board. This board amplifies the signal before sending it through the screw terminals to the series RLC components, ensuring a sufficiently strong driving signal for the measurements. 
+The experimental setup consists of an RCL circuit connected to a custom power amplifier board and controlled via a Digilent Analog Discovery 2 USB measurement unit. The USB measurement device is connected to a computer running MATLAB scripts, which act as both a signal generator and a digital oscilloscope. Because the output current from the USB unit is limited, the generated voltage signal is routed directly into the attached amplifier board. This board amplifies the signal before sending it through the screw terminals to the series RCL components, ensuring a sufficiently strong driving signal for the measurements.
 \section{Experimental procedure}
-The experimental setup shown in Figures~\ref{fig:rlc-setup-overview}--\ref{fig:rlc-board-connections} was used to investigate both free and driven oscillations. During the measurements, one channel of the measurement unit recorded the amplified input voltage supplied to the circuit, while a second channel measured the voltage across a specific component, such as the resistor or capacitor to observe the system's response. To examine driven oscillations, matlab was used to sweep through a range of driving frequencies, making it possible to measure how the amplitude and phase angle changed and to identify the resonant frequency. Additionally, by changing the values of the resistor, capacitor, and inductor in the circuit, different damping regimes could be realized and recorded for comparison with the theoretical model.
+The experimental setup shown in Figures~\ref{fig:rlc-setup-overview}--\ref{fig:rlc-board-connections} was used to investigate both free and driven oscillations. During the measurements, one channel of the measurement unit recorded the amplified input voltage supplied to the circuit, while a second channel measured the voltage across a specific component, such as the resistor or capacitor, to observe the system's response. To examine driven oscillations, MATLAB was used to sweep through a range of driving frequencies, making it possible to measure how the amplitude and phase angle changed and to identify the resonant frequency. Additionally, by changing the values of the resistor, capacitor, and inductor in the circuit, different damping regimes could be realized and recorded for comparison with the theoretical model.
 
 \begin{figure}[H]
     \centering
@@ -112,7 +90,6 @@ these component values as:
             \left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)\)} \\
         \bottomrule
     \end{tabular}
-    \label{tab:underdamped-parameters}
 \end{table}
 
 \begin{table}[H]
@@ -137,19 +114,9 @@ these component values as:
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/22_transient_response_R10.pdf}
-    \caption{Underdamped response
-    \(V_C(t)=e^{-\alpha t}(A\cos(\omega_dt)+B\sin(\omega_dt))\),
-    with \(R=10\,\Omega\), \(R^2=0.654\), and
-    \(\mathrm{NRMSE}=7.32\%\).}
-\end{figure}
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/20_transient_response_R100.pdf}
-    \caption{Underdamped response
-    \(V_C(t)=e^{-\alpha t}(A\cos(\omega_dt)+B\sin(\omega_dt))\),
-    with \(R=100\,\Omega\), \(R^2=0.985\), and
-    \(\mathrm{NRMSE}=0.84\%\).}
+    \includegraphics[width=0.95\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_underdamped.pdf}
+    \caption{Underdamped transient responses for \(R=10\,\Omega\) and
+    \(R=100\,\Omega\), with measured and theoretical responses shown together.}
 \end{figure}
 
 \subsection{Critical damping}
@@ -177,19 +144,9 @@ these component values as:
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/21_transient_response_R130.pdf}
-    \caption{Underdamped response
-    \(V_C(t)=e^{-\alpha t}(A\cos(\omega_dt)+B\sin(\omega_dt))\),
-    with \(R=130\,\Omega\), \(R^2=0.992\), and
-    \(\mathrm{NRMSE}=0.62\%\).}
-\end{figure}
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/23_transient_response_R136_8.pdf}
-    \caption{Near-critical response
-    \(V_C(t)=e^{-\alpha t}(A\cos(\omega_dt)+B\sin(\omega_dt))\),
-    with \(R=136.8\,\Omega\), \(R^2=0.992\), and
-    \(\mathrm{NRMSE}=1.40\%\).}
+    \includegraphics[width=0.95\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_near_critical.pdf}
+    \caption{Measured and theoretical transient responses near critical
+    damping for \(R=130\,\Omega\) and \(R=136.8\,\Omega\).}
 \end{figure}
 
 \subsection{Overdamped response}
@@ -201,304 +158,259 @@ these component values as:
         \(R\)  & \(\alpha\;(\mathrm{s^{-1}})\) &
         \(\zeta\) & Theoretical \(V_C(t)\) \\
         \hline
-        \(150\,\mathrm{\Omega}\) & \(19893.62\) & \(1.364\) &
-        \(A\mathrm{e}^{-6366.24t}+B\mathrm{e}^{-33421.00t}\) \\
+        \(150\,\mathrm{\Omega}\) & \(15957.45\) & \(1.094\) &
+        \(A\mathrm{e}^{-9486.42t}+B\mathrm{e}^{-22428.47t}\) \\
         \hline
-        \(200\,\mathrm{\Omega}\) & \(19148.94\) & \(1.313\) &
-        \(A\mathrm{e}^{-6742.66t}+B\mathrm{e}^{-31555.22t}\) \\
+        \(200\,\mathrm{\Omega}\) & \(21276.60\) & \(1.459\) &
+        \(A\mathrm{e}^{-5787.00t}+B\mathrm{e}^{-36766.19t}\) \\
         \hline
-        \(1000\,\mathrm{\Omega}\) & \(109574.47\) & \(7.512\) &
-        \(A\mathrm{e}^{-975.21t}+B\mathrm{e}^{-218173.72t}\) \\
+        \(1000\,\mathrm{\Omega}\) & \(106382.98\) & \(7.293\) &
+        \(A\mathrm{e}^{-1004.74t}+B\mathrm{e}^{-211761.21t}\) \\
         \hline
     \end{tabular}
-    \caption{Overdamped parameters for transient responses in RCL circuits}
+    \caption{Overdamped parameters calculated using the measured resistance for each transient response}
     \label{tab:overdamped}
 \end{table}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/17_transient_response_R1000.pdf}
-    \caption{Overdamped response
-    \(V_C(t)=Ae^{s_1t}+Be^{s_2t}\), with \(R=1000\,\Omega\),
-    \(R^2=0.993\), and \(\mathrm{NRMSE}=0.82\%\).}
-\end{figure}
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/18_transient_response_R150.pdf}
-    \caption{Overdamped response
-    \(V_C(t)=Ae^{s_1t}+Be^{s_2t}\), with \(R=150\,\Omega\),
-    \(R^2=0.997\), and \(\mathrm{NRMSE}=0.84\%\).}
-\end{figure}
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.92\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/19_transient_response_R200.pdf}
-    \caption{Overdamped response
-    \(V_C(t)=Ae^{s_1t}+Be^{s_2t}\), with \(R=200\,\Omega\),
-    \(R^2=0.987\), and \(\mathrm{NRMSE}=0.63\%\).}
+    \includegraphics[width=0.95\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/transient_responses_overdamped.pdf}
+    \caption{Overdamped transient responses for \(R=150\,\Omega\),
+    \(R=200\,\Omega\), and \(R=1000\,\Omega\), with measured and theoretical
+    responses shown together.}
 \end{figure}
 
 
 \subsection{Forced-response frequency measurement}
 
-For the forced response, the steady-state voltage across the capacitor is
+
+The natural angular frequency is \(\omega_0\), while the corresponding
+natural frequency in hertz is \(f_n\):
 \begin{equation}
-    V_C(t)=\frac{V_0}{\omega C Z}\cos(\omega t+\varphi),
-\end{equation}
-where the impedance and phase are
-\begin{equation}
-    Z=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2},
+    \omega_0=\frac{1}{\sqrt{LC}},
     \qquad
-    \varphi=\tan^{-1}\left(\frac{R}{\omega L-\frac{1}{\omega C}}\right)+n\pi.
+    f_n=\frac{\omega_0}{2\pi}
+    =\frac{1}{2\pi\sqrt{LC}}.
+\end{equation}
+In the forced-response equation, \(f_0\) denotes the amplitude of the
+driving oscillation. With this notation, the
+complex response amplitude is
+\begin{equation}
+    A(\omega)=\frac{f_0}{
+    \omega_0^2-\omega^2+2i\zeta\omega_0\omega}.
+\end{equation}
+Its magnitude is
+\begin{equation}
+    \lvert A(\omega)\rvert
+    =\frac{f_0}{
+    \sqrt{\left(\omega_0^2-\omega^2\right)^2
+    +\left(2\zeta\omega_0\omega\right)^2}}.
 \end{equation}
 
-\begin{table}
-    \centering
-    \begin{tabular}{|l|l|}
-        \hline
-        Calculated quantity & Value \\
-        \hline
-            Resistance \(R\) & \(10\,\mathrm{\Omega}\) \\
-            Natural frequency \(f_0\) & \(2321.51\,\mathrm{Hz}\) \\
-            Angular frequency \(\omega_0\) & \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
-            Damping ratio \(\zeta\) & \(0.07293\) \\
-        \hline
-    \end{tabular}
-    \caption{Forced-response values for the \(10\,\Omega\) RCL circuit}
-    \label{tab:forced-response-theoretical}
-\end{table}
+
+%For the series RCL circuit, the magnitude is given by:
+%\begin{equation}
+ %   |Z(\omega)|
+  %  =\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2}.
+%\end{equation}
+The real particular solution is consequently
+\begin{equation}
+    V_C(t,\omega)
+    =\lvert A(\omega)\rvert
+    \cos\left(\omega t+\arg A(\omega)\right).
+\end{equation}
+
+
+
+
+At the natural frequency, the impedance magnitude is equal to \(R\). For
+\(R=10\,\Omega\), \(C=1\,\mathrm{\mu F}\), and
+\(L=4.7\,\mathrm{mH}\), the natural frequency is
+\(f_n=2321.51\,\mathrm{Hz}\).
+
+When solving for the peak frequency, we get
+\begin{equation}
+    \frac{\mathrm{d}|A|}{\mathrm{d}\omega}=0.
+\end{equation}
+The peak frequency is therefore
+\begin{equation}
+    \omega_{\mathrm{peak}}
+    =\omega_0\sqrt{1-2\zeta^2},
+    \qquad
+    f_{\mathrm{peak}}
+    =\frac{\omega_0}{2\pi}\sqrt{1-2\zeta^2},
+    \qquad \zeta<\frac{1}{\sqrt{2}}.
+\end{equation}
+
+The forced-response voltage is
+\(V_C(t)=|A(\omega)|\cos(\omega t+\varphi)\). In a Bode analysis, the
+phase is
+\begin{equation}
+    \varphi=\operatorname{atan2}\left(
+    2\zeta\omega_0\omega,\omega_0^2-\omega^2\right).
+\end{equation}
+
+
+When analyzing the behavior of the forced response, inhomogeneous oscillations, we use the Bode analysis method, where we change the frequency of the forced response sinusoidal wave signal, and measure the amplitude and phase of the response. At this type of measurement
+the value of \(f_0\) as described in the theories section are equal to \(V_0/(LC)\), where \(V_0\) is the given input voltage for the forced response.
+
+For the first measurement, we tried to measure and compare the inhomogeneous wave response for our RCL circuit with the complex solution for the amplitude and phase for the particular solution for the forced response at a nominal resistance of \(R=10\,\Omega\), since the oscillations enters a steady state oscillation very quickly, we dont use the general solution for our measurement:
+
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{@{}lcc@{}}
+    \begin{tabular}{@{}lp{11.2cm}@{}}
         \toprule
-        Quantity & Magnitude response & Phase response \\
+            Quantity & Value \\
         \midrule
-        Nominal resistance & \(10\,\Omega\) & \(10\,\Omega\) \\
-        Fitted resistance & \(29.12\,\Omega\) & \(34.84\,\Omega\) \\
-        Fitted gain & \(0.994\) & -- \\
-        Fitted phase offset & -- & \(-9.96^\circ\) \\
-        Nominal-model error & \(R^2=-1.219,\ \mathrm{NRMSE}=44.35\%\) &
-        \(R^2=0.899,\ \mathrm{NRMSE}=13.30\%\) \\
-        Fitted-model error & \(R^2=0.946,\ \mathrm{NRMSE}=6.89\%\) &
-        \(\mathrm{RMSE}=5.34^\circ\) \\
+            Resistance \(R\) & \(10\,\Omega\) \\
+            Natural frequency \(f_n\) & \(2321.51\,\mathrm{Hz}\) \\
+            Natural angular frequency \(\omega_0\) &
+            \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
+            Measured resistance & \(R=10\,\Omega\) \\
+            Component values & \(L=4.7\,\mathrm{mH}\),
+            \(C=1\,\mathrm{\mu F}\) \\
+            Damping ratio & \(\zeta=0.07293\) \\
+            Forcing amplitude & \(f_0=V_0/(LC)\) \\
+            Complex amplitude &
+            \(\displaystyle A(\omega)=
+            \frac{f_0}{\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) \\
+            Particular solution &
+            \(\displaystyle V_C(t,\omega)=
+            |A(\omega)|\cos(\omega t+\varphi)\) \\
+            Underdamped parameters &
+            \ensuremath{\displaystyle \alpha=\frac{R}{2L}=1063.83\,
+            \mathrm{rad/s},\quad
+            \omega_d=\sqrt{\omega_0^2-\alpha^2}
+            =14547.65\,\mathrm{rad/s}} \\
+            Homogeneous solution &
+            \(\displaystyle V_{C,h}(t)=e^{-\alpha t}
+            \left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)\) \\
+            General solution &
+            \(\displaystyle V_C(t)=V_{C,h}(t)+
+            |A(\omega)|\cos(\omega t+\varphi)\) \\
+            Magnitude error &
+            \(R^2=-1.219,\ \mathrm{NRMSE}=44.35\%\) \\
+            Phase error &
+            \(R^2=0.899,\ \mathrm{NRMSE}=13.30\%\) \\
         \bottomrule
     \end{tabular}
-    \caption{Nominal and fitted response parameters for the
+    \caption{Measured-resistance response parameters for the
     \(R=10\,\Omega\) network-analyzer measurement.}
     \label{tab:forced-response-fit-r10}
 \end{table}
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_channel_comparison.pdf}
-    \caption{Measured capacitor-voltage magnitude, nominal
-    \(R=10\,\Omega\) theory, and fitted response. The nominal model has
-    \(R^2=-1.219\) and \(\mathrm{NRMSE}=44.35\%\); the fitted model has
-    \(R_{\mathrm{fit}}=29.12\,\Omega\), gain \(0.994\),
-    \(R^2=0.946\), and \(\mathrm{NRMSE}=6.89\%\).}
-\end{figure}
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_with_theory.pdf}
-    \caption{Measured phase, nominal \(R=10\,\Omega\) phase theory, and
-    fitted phase response. The nominal model has \(R^2=0.899\) and
-    \(\mathrm{NRMSE}=13.30\%\); the fitted model has
-    \(R_{\mathrm{fit}}=34.84\,\Omega\), phase offset
-    \(-9.96^\circ\), and \(\mathrm{RMSE}=5.34^\circ\).}
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/10_bode_magnitude_R10_measured_resistance.pdf}
+        \caption{Measured magnitude with the analytical particular solution.
+        Vertical lines mark \(f_n\) and
+        \(f_{\mathrm{peak}}\).}
+        \label{fig:forced-response-r10-magnitude}
+    \end{subfigure}\hfill
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/11_phase_response_R10_measured_resistance.pdf}
+        \caption{Measured phase with the analytical particular solution.
+        Vertical lines mark \(f_n\) and \(f_{\mathrm{peak}}\).}
+        \label{fig:forced-response-r10-phase}
+    \end{subfigure}
+    \caption{Bode analysis for the \(R=10\,\Omega\) forced response.
+    The analytical model using \(R=10\,\Omega\) has \(R^2=-1.219\) and
+    \ensuremath{\mathrm{NRMSE}=44.35\%} for the magnitude response. For the phase
+    response, the same model has \(R^2=0.899\) and
+    \ensuremath{\mathrm{NRMSE}=13.30\%}.}
+    \label{fig:forced-response-r10}
 \end{figure}
 
-For the measurement labelled \(R=1000\,\Omega\), Channel 1 is relative and
-Channel 2 is absolute. The measured response therefore represents the
-inductor voltage relative to the input, not the capacitor-output transfer
-function. The corresponding series-RCL transfer function is
-\begin{equation}
-    H_L(s)=\frac{V_L(s)}{V_{\mathrm{in}}(s)}
-    =\frac{LCs^2}{LCs^2+RCs+1},
-\end{equation}
-and
-\begin{equation}
-    |H_L(j\omega)|=
-    \frac{\omega^2LC}
-    {\sqrt{(1-\omega^2LC)^2+(\omega RC)^2}},
-    \qquad
-    \arg H_L(j\omega)=
-    \operatorname{atan2}\left(\omega RC,-(1-\omega^2LC)\right).
-\end{equation}
-The fitted model uses \(R_{\mathrm{eff}}\) and a gain factor; these are
-empirical calibration parameters and not measurements of the installed
-resistor.
+We also wanted to measure how the circuit responds at higher resistance values,
+to see whether the peak magnitude disappears when the damping ratio is above
+\(\zeta=1/\sqrt{2}\). We therefore repeated the Bode analysis with a
+\(1000\,\Omega\) resistance.
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{@{}lll@{}}
+    \begin{tabular}{@{}lp{11.2cm}@{}}
         \toprule
-        Quantity & Nominal theory & Fitted model \\
+            Quantity & Value \\
         \midrule
-        Resistance & \(1000\,\Omega\) & \(R_{\mathrm{eff}}=36.9\,\Omega\) \\
-        Gain & \(1.000\) & \(1.085\) \\
-        Phase offset & \(0^\circ\) & \(-10.09^\circ\) \\
-        Magnitude error &
-        \(R^2=-2.260,\ \mathrm{NRMSE}=49.92\%\) &
-        \(R^2=0.968,\ \mathrm{NRMSE}=4.98\%\) \\
-        Phase error & \(\mathrm{RMSE}=55.54^\circ\) &
-        \(\mathrm{RMSE}=11.41^\circ\) \\
+            Resistance \(R\) & \(1000\,\Omega\) \\
+            Natural frequency \(f_n\) & \(2321.51\,\mathrm{Hz}\) \\
+            Natural angular frequency \(\omega_0\) &
+            \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
+            Measured resistance & \(R=1000\,\Omega\) \\
+            Component values & \(L=4.7\,\mathrm{mH}\),
+            \(C=1\,\mathrm{\mu F}\) \\
+            Damping ratio & \(\zeta=7.293\) \\
+            Forcing amplitude & \(f_0=V_0/(LC)\) \\
+            Complex amplitude &
+            \(\displaystyle A_C(\omega)=
+            \frac{f_0}
+            {\omega_0^2-\omega^2+2i\zeta\omega_0\omega}\) \\
+            Particular solution &
+            \(\displaystyle V_C(t,\omega)=
+            |A_C(\omega)|\cos(\omega t+\arg A_C(\omega))\) \\
+            Overdamped parameters &
+            \ensuremath{\displaystyle \alpha=\frac{R}{2L}=106382.98\,
+            \mathrm{rad/s},\quad
+            \beta=\sqrt{\alpha^2-\omega_0^2}
+            =105378.24\,\mathrm{rad/s},\quad
+            r_{1,2}=-\alpha\pm\beta} \\
+            Homogeneous solution &
+            \(\displaystyle V_{C,h}(t)=
+            A e^{r_1t}+B e^{r_2t}\) \\
+            General solution &
+            \(\displaystyle V_C(t)=V_{C,h}(t)+
+            |A_C(\omega)|\cos(\omega t+\arg A_C(\omega))\) \\
+              Magnitude error &
+            \(R^2=-1.682,\ \mathrm{NRMSE}=45.27\%\) \\
+            Phase error &
+            \(\mathrm{RMSE}=55.54^\circ\) \\
         \bottomrule
     \end{tabular}
-    \caption{Nominal and fitted inductor-output response parameters for the
-    measurement labelled \(R=1000\,\Omega\).}
+    \caption{Measured-resistance model parameters for the
+    \(1000\,\Omega\) capacitor-output measurement.}
     \label{tab:forced-response-theoretical-r1000}
 \end{table}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_channel_comparison.pdf}
-    \caption{Measured inductor-output magnitude, nominal
-    \(R=1000\,\Omega\) theory, and fitted model. The nominal model has
-    \(R^2=-2.260\) and \(\mathrm{NRMSE}=49.92\%\); the fitted model has
-    \(R_{\mathrm{eff}}=36.9\,\Omega\), gain \(1.085\),
-    \(R^2=0.968\), and \(\mathrm{NRMSE}=4.98\%\).}
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_measured_resistance.pdf}
+        \caption{Measured magnitude with the analytical particular solution.
+        The vertical line marks \(f_n\).}
+        \label{fig:forced-response-r1000-magnitude}
+    \end{subfigure}\hfill
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_measured_resistance.pdf}
+        \caption{Measured phase with the analytical particular solution.
+        The vertical line marks \(f_n\).}
+        \label{fig:forced-response-r1000-phase}
+    \end{subfigure}
+    \caption{Bode analysis of the overdamped \(R=1000\,\Omega\) response.
+    The analytical model using \(R=1000\,\Omega\) has \(R^2=-1.682\) and
+    \ensuremath{\mathrm{NRMSE}=45.27\%} for the magnitude response and
+    \ensuremath{\mathrm{RMSE}=55.54^\circ} for the phase response.}
     \label{fig:forced-response-r1000}
 \end{figure}
+For this measurement, we see that their is something wrong with the data, since the measured magnitude response still have a very high peak, even though the damping ratio are well above the threshold at \(\zeta=1/\sqrt{2}\), on the fitted model the magnitude response fits greater with a \(33,9 \Omega\) resistance.
+
+
+
+\subsection{Measured frequency sweep}
+
+While determining the oscillating inhomogeneous response of the RCL circuit,
+the frequency of the sinusoidal forced oscillation was increased and the capacitor
+voltage was recorded. This sweep shows how the circuit responded as the
+forcing frequency changed.
+
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_channel_comparison.pdf}
-    \caption{Measured inductor-output phase, nominal \(R=1000\,\Omega\)
-    theory, and fitted model. The nominal phase RMSE is
-    \(55.54^\circ\); the fitted model uses a \(-10.09^\circ\) offset and has
-    \(\mathrm{RMSE}=11.41^\circ\).}
-    \label{fig:forced-response-phase-r1000}
+    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz_R10_measured.pdf}
+    \caption{Measured frequency sweep up to 10\,kHz of the \(R=10\,\Omega\) RCL circuit. The vertical lines mark the theoretical natural frequency \(f_n\) and peak frequency \ensuremath{f_{\mathrm{peak}}}.}
+    \label{fig:forced-response-sweep}
 \end{figure}
 
-\subsection{Theoretical response to the measured frequency sweeps}
-The three sweep records are driven by sine waves swept from \(10\,\mathrm{Hz}\)
-to \(2.5\,\mathrm{kHz}\), \(5\,\mathrm{kHz}\), and \(10\,\mathrm{kHz}\),
-respectively. Channel 2 is used as the measured input
-\(V_{\mathrm{in}}(t)\), and Channel 1 as the capacitor voltage \(V_C(t)\).
-For \(R=10\,\Omega\), \(L=4.7\,\mathrm{mH}\), and
-\(C=1\,\mathrm{\mu F}\), the theoretical capacitor response follows
-\begin{equation}
-    LC\frac{d^2V_C}{dt^2}+RC\frac{dV_C}{dt}+V_C=V_{\mathrm{in}}(t),
-\end{equation}
-Which is equivalent to the transfer function
-\begin{equation}
-    H_C(s)=\frac{V_C(s)}{V_{\mathrm{in}}(s)}
-    =\frac{1}{LCs^2+RCs+1},
-    \qquad
-    H_C(j\omega)=\frac{1}{1-\omega^2LC+j\omega RC}.
-\end{equation}
-The nominal theoretical time trace is calculated by numerically integrating
-this differential equation using the measured input, with linear
-interpolation between samples. Its initial state is estimated from the first
-\(5\%\) of the measured capacitor-voltage samples. The fitted model uses the
-same equation and initial-state procedure, but its resistance is optimized in
-the physically relevant interval \(5\leq R\leq50\,\Omega\). The corresponding
-steady-state magnitude is
-\begin{equation}
-    |H_C(j\omega)|
-    =\frac{1}{\sqrt{(1-\omega^2LC)^2+(\omega RC)^2}}.
-\end{equation}
-The theoretical values for all three sweeps are:
-\begin{table}[H]
-    \centering
-    \small
-    \begin{tabular}{@{}lccc@{}}
-        \toprule
-        Quantity & \(10\,\mathrm{Hz}\)--\(2.5\,\mathrm{kHz}\) &
-        \(10\,\mathrm{Hz}\)--\(5\,\mathrm{kHz}\) &
-        \(10\,\mathrm{Hz}\)--\(10\,\mathrm{kHz}\) \\
-        \midrule
-        Resistance \(R\) & \(10\,\Omega\) & \(10\,\Omega\) & \(10\,\Omega\) \\
-        Inductance \(L\) & \(4.7\,\mathrm{mH}\) & \(4.7\,\mathrm{mH}\) &
-        \(4.7\,\mathrm{mH}\) \\
-        Capacitance \(C\) & \(1\,\mathrm{\mu F}\) & \(1\,\mathrm{\mu F}\) &
-        \(1\,\mathrm{\mu F}\) \\
-        Natural frequency \(f_0=1/(2\pi\sqrt{LC})\) &
-        \(2321.51\,\mathrm{Hz}\) & \(2321.51\,\mathrm{Hz}\) &
-        \(2321.51\,\mathrm{Hz}\) \\
-        Capacitor-voltage peak frequency
-        \(f_{\mathrm{peak}}=\frac{1}{2\pi}
-        \sqrt{\frac{1}{LC}-\frac{R^2}{2L^2}}\) &
-        \(2309.13\,\mathrm{Hz}\) & \(2309.13\,\mathrm{Hz}\) &
-        \(2309.13\,\mathrm{Hz}\) \\
-        Maximum capacitor gain \(|H_C|_{\max}\) &
-        \(6.874\,\mathrm{V/V}\) & \(6.874\,\mathrm{V/V}\) &
-        \(6.874\,\mathrm{V/V}\) \\
-        Damping ratio \(\zeta=\frac{R}{2}\sqrt{\frac{C}{L}}\) &
-        \(0.07293\) (underdamped) & \(0.07293\) (underdamped) &
-        \(0.07293\) (underdamped) \\
-        \bottomrule
-    \end{tabular}
-    \caption{Nominal theoretical values for the three measured frequency sweeps.}
-    \label{tab:forced-sweep-theory}
-\end{table}
-The model agreement is quantified by
-\begin{equation}
-    R^2=1-\frac{\sum_{k=1}^{N}(V_{C,\mathrm{meas},k}
-    -V_{C,\mathrm{theory},k})^2}
-    {\sum_{k=1}^{N}(V_{C,\mathrm{meas},k}
-    -\overline{V}_{C,\mathrm{meas}})^2},
-    \qquad
-    \mathrm{NRMSE}=100\frac{
-    \sqrt{\frac{1}{N}\sum_{k=1}^{N}
-    (V_{C,\mathrm{meas},k}-V_{C,\mathrm{theory},k})^2}}
-    {\max(V_{C,\mathrm{meas}})-\min(V_{C,\mathrm{meas}})}.
-\end{equation}
-\begin{table}[H]
-    \centering
-    \small
-    \begin{tabular}{@{}lccccc@{}}
-        \toprule
-            Measurement & Nominal \(R^2\) & Nominal NRMSE &
-            Fitted \(R\) & Fitted \(R^2\) & Fitted NRMSE \\
-        \midrule
-        \(10\,\mathrm{Hz}\)--\(2.5\,\mathrm{kHz}\) sweep &
-            \(-13.167\) & \(56.69\%\) & \(49.95\,\Omega\) &
-            \(-3.198\) & \(30.86\%\) \\
-        \(10\,\mathrm{Hz}\)--\(5\,\mathrm{kHz}\) sweep &
-            \(-4.734\) & \(40.70\%\) & \(49.95\,\Omega\) &
-            \(-1.697\) & \(27.92\%\) \\
-        \(10\,\mathrm{Hz}\)--\(10\,\mathrm{kHz}\) sweep &
-            \(0.489\) & \(10.25\%\) & \(27.90\,\Omega\) &
-            \(0.820\) & \(6.08\%\) \\
-        \bottomrule
-    \end{tabular}
-    \caption{Agreement between the measured capacitor voltage and the
-    nominal and fitted time-domain models.}
-    \label{tab:forced-sweep-fit}
-\end{table}
-The nominal model does not reproduce the two shorter sweeps closely. The
-resistance fit improves the comparison, but the negative fitted \(R^2\) values
-show that those records are still not described well by a single linear
-series-RCL model. The 10 kHz sweep agrees substantially better with the
-nominal model and gives a good fitted-model agreement.
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_2_5kHz_R10_with_theory.pdf}
-    \caption{Measured input and capacitor voltage, nominal
-    \(R=10\,\Omega\) theory, and fitted response for the
-    \(10\,\mathrm{Hz}\)--\(2.5\,\mathrm{kHz}\) sweep. The nominal model has
-    \(R^2=-13.167\) and \(\mathrm{NRMSE}=56.69\%\); the fitted model has
-    \(R_{\mathrm{fit}}=49.95\,\Omega\), \(R^2=-3.198\), and
-    \(\mathrm{NRMSE}=30.86\%\).}
-    \label{fig:forced-sweep-2500}
-\end{figure}
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_5kHz_R10_with_theory.pdf}
-    \caption{Measured input and capacitor voltage, nominal
-    \(R=10\,\Omega\) theory, and fitted response for the
-    \(10\,\mathrm{Hz}\)--\(5\,\mathrm{kHz}\) sweep. The nominal model has
-    \(R^2=-4.734\) and \(\mathrm{NRMSE}=40.70\%\); the fitted model has
-    \(R_{\mathrm{fit}}=49.95\,\Omega\), \(R^2=-1.697\), and
-    \(\mathrm{NRMSE}=27.92\%\).}
-    \label{fig:forced-sweep-5000}
-\end{figure}
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.9\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz_R10_with_theory.pdf}
-    \caption{Measured input and capacitor voltage, nominal
-    \(R=10\,\Omega\) theory, and fitted response for the
-    \(10\,\mathrm{Hz}\)--\(10\,\mathrm{kHz}\) sweep. The nominal model has
-    \(R^2=0.489\) and \(\mathrm{NRMSE}=10.25\%\); the fitted model has
-    \(R_{\mathrm{fit}}=27.90\,\Omega\), \(R^2=0.820\), and
-    \(\mathrm{NRMSE}=6.08\%\).}
-    \label{fig:forced-sweep-10000}
-\end{figure}
+we see for the measurement the characteristic peaks around the natural frequency, and the peak frequency, where the amplitude for the driven oscillation experience the highest constructive interference and buildup of voltage because the driving frequency follows the natural rhythm of the circuits' oscillation.
