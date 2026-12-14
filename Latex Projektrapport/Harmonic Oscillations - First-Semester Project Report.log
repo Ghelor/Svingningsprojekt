@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.5)  14 DEC 2026 22:41
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.5)  14 DEC 2026 23:37
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1558,14 +1558,14 @@ LaTeX Font Info:    Font shape `TS1/ntxtlf/m/n' will be
 (Font)              scaled to size 10.0pt on input line 305.
  (Harmonic Oscillations - First-Semester Project Report.toc
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 9.0pt on input line 7.
+(Font)              scaled to size 9.0pt on input line 9.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
-(Font)              scaled to size 9.0pt on input line 7.
+(Font)              scaled to size 9.0pt on input line 9.
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.i}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.7 ...derdamped Oscillation}{3}{subsection.3.1.2}
+l.9 ...ne {3.1.4}Overdamping}{3}{subsection.3.1.4}
                                                   % [1{C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tex-gyre/q-ts1.enc}] [2])
 \tf@toc=\write6
 \openout6 = `"Harmonic Oscillations - First-Semester Project Report.toc"'.
@@ -1821,9 +1821,9 @@ Chapter 7.
 
 ]
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
-(Font)              scaled to size 10.0pt on input line 372.
+(Font)              scaled to size 10.0pt on input line 387.
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/sc' will be
-(Font)              scaled to size 10.0pt on input line 372.
+(Font)              scaled to size 10.0pt on input line 387.
 Package microtype Info: Character `029' is missing
 (microtype)             in font `T1/ntxtlf/m/sc/10'.
 (microtype)             Ignoring protrusion settings for this character.
@@ -1845,15 +1845,15 @@ Package logreq Info: Writing requests to '"Harmonic Oscillations - First-Semeste
 
  ) 
 Here is how much of TeX's memory you used:
- 61946 strings out of 467392
- 1430711 string characters out of 5405639
- 2340898 words of memory out of 5000000
+ 61948 strings out of 467392
+ 1430751 string characters out of 5405639
+ 2339898 words of memory out of 5000000
  90049 multiletter control sequences out of 15000+600000
- 745099 words of font info for 262 fonts, out of 8000000 for 9000
+ 745191 words of font info for 263 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  107i,13n,131p,1065b,3836s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/NewTXMI.pfb><C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/NewTXMI5.pfb><C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/NewTXMI7.pfb><C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/tex-gyre/qtmr.pfb><C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/t1xtt.pfb><C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/txexs.pfb><C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/txmiaX.pfb><C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/txsys.pfb><C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/ztmb.pfb><C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/ztmr.pfb><C:/Users/sebas/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/ztmri.pfb>
-Output written on "Harmonic Oscillations - First-Semester Project Report.pdf" (37 pages, 14897372 bytes).
+Output written on "Harmonic Oscillations - First-Semester Project Report.pdf" (37 pages, 14895904 bytes).
 PDF statistics:
  1201 PDF objects out of 1440 (max. 8388607)
  172 named destinations out of 1000 (max. 500000)
