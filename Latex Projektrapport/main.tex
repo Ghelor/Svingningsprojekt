@@ -226,7 +226,11 @@ hyperref=false
 ]{biblatex}
 
 
-\addbibresource{references.bib}
+\IfFileExists{references.bib}{%
+  \addbibresource{references.bib}%
+}{%
+  \addbibresource{../references.bib}%
+}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % EGENE MILJØER

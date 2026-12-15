@@ -1,3 +1,45 @@
+\documentclass[../main.tex]{subfiles}
+
+\graphicspath{{Figurer/}{../Figurer/}}
+\def\groupcontractsignature{../../Gruppekontrakt underskrifter.png}
+
+\begin{document}
+\hypersetup{pageanchor=false}
+
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+\vspace*{1cm}
+\includegraphics[width=0.25\textwidth]{SDU_logo.png}
+
+\vspace{1.5cm}
+{\large\scshape\color{linkblue} Experimental project report}
+
+\vspace{0.6cm}
+{\Huge\bfseries\color{headingblue} Appendices}
+
+\vspace{0.5cm}
+{\Large\color{headingblue} Free and Driven Harmonic Oscillations}
+
+\vspace{0.8cm}
+{\color{linkblue}\rule{0.75\textwidth}{0.8pt}}
+
+\vfill
+{\large University of Southern Denmark}
+\end{center}
+\end{titlepage}
+
+\cleardoublepage
+\hypersetup{pageanchor=true}
+\pagenumbering{roman}
+
+\tableofcontents
+
+\clearpage
+\pagenumbering{arabic}
+
+\appendix
+
 \chapter{List of symbols}
 \begin{longtable}{@{}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.56\textwidth}>{\centering\arraybackslash}p{0.20\textwidth}@{}}
 \toprule
@@ -117,7 +159,7 @@ Alle skal føle, at de kan stå inde for og sige god for afleveringer.
 \vfill
 \begin{figure}[H]
 \centering
-\includegraphics[width=\textwidth,height=0.38\textheight,keepaspectratio]{../Gruppekontrakt underskrifter.png}
+\includegraphics[width=\textwidth,height=0.38\textheight,keepaspectratio]{\groupcontractsignature}
 \caption{Signatures for the group contract}
 \end{figure}
 
@@ -225,3 +267,5 @@ language=Matlab,
 caption={Transient-response analysis helper used by the RCL report generator},
 label={lst:rlc-transient}
 ]{\detokenize{../Målinger til svingningsprojektet/RCL kredsløbet/scripts/generateTransientResponseFigures.m}}
+
+\end{document}
