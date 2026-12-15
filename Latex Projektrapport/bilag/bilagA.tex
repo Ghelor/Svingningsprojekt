@@ -172,71 +172,25 @@ Aflevering af opgave & 10 & -- & -- & -- & -- \\
 %Ved brug af AI har vi været meget fokuseret på ikke at uddelegere arbejdsområder som potentielt kunne nedsætte vores læringsudbytte af vores projekt, og tænkt over hvor dette værktøj kunne højne produktiviteten i f.eks. At undgå at bruge timer på at opstille tabeller og indskrive vores allerede målte datapunkter fra en dokumenttype til en anden. Generelt har fokus ligget på at undgå at bruge AI til den videnstunge og lærerige proces, og mere på at give os mere tid til at fordybe os i de ting som virkelig betyder noget for projektet og skære ned i de ting som tager lang tid uden at skabe bedre forståelse for projektet og som et værktøj til at hjælpe med repetitive arbejdsopgaver.
 
 \clearpage
-\chapter{Author contribution list}
-\label{app:author-contribution-list}
-
-This contribution list was made with inspiration from the Wiley CRediT model:
-\url{https://authors.wiley.com/author-resources/Journal-Authors/open-access/credit.html}.
-
-
-
-\section*{Data Curation}
-
-
-The maintaining and production of empirical data were done by Holger for the RCL circuit and Sebastian for the torsion pendulum.
-
-\section*{Formal Analysis}
-
-
-Data analysis was done by Holger for the RCL circuit and Sebastian for the torsion pendulum.
-
-\section*{Investigation}
-
-
-The experiments were performed by Sebastian for the torsion pendulum and Holger for the RCL circuit.
-
-
-
-\section*{Project Administration}
-
-
-The administration and moderation of meetings, as well as the coordination and scheduling of our work processes, were done by Holger.
-
-Nicole, Holger, and Sebastian alternately wrote the logbook for the different meetings held every Friday and on other days when we met at the university to work on the project.
-
-The writing and communication in our message group were done by Sebastian, Holger, and Nicole.
-
-\section*{Software}
-
-
-The testing and development of the MATLAB code for data acquisition were done by Holger for the RCL circuit and Sebastian for the torsion pendulum.
-
-The technical support and help with setting up the working environment, IDE, finding the right software, and administering the file system for the group were done by Holger.
-
-Nicole, Sebastian, Liv, and Holger installed the software.
-
-\section*{Visualization}
-
-
-The presentation, preparation, and setup of the data and report, including writing and inclusion of the general components of the report, such as the front page, table of contents, references, list of figures, tables and signs, and inclusion of MATLAB scripts in the report, were done by Holger.
-
-\section*{Writing -- Review \& Editing}
-
-
-Nicole wrote the analogies chapter and the experimental setup for the torsion pendulum and RCL circuit in the report.
-
-Holger wrote the front page, introduction, general theory, theory for the RCL circuit, the results chapter for the RCL circuit, and the appendix chapters: project schedule, AI declaration, and contribution list.
-
-Sebastian wrote the theory chapter for the torsion pendulum, the results chapter for Torsion pendulum and General Theory.
-
-\clearpage
 \chapter{Matlab script code}
 \section*{Torsion pendulum}
 \lstinputlisting[
 language=Matlab,
 caption={Free torsion-pendulum analysis and curve fitting},
-label={lst:torsion-pendulum}
+label={lst:free-oscillations}
 ]{\detokenize{../Målinger til svingningsprojektet/Torsionspendul/ProjektFrieSvingninger.m}}
+
+\lstinputlisting[
+language=Matlab,
+caption={Driven torsion-pendulum analysis},
+label={lst:driven-oscillations}
+]{\detokenize{../Målinger til svingningsprojektet/Torsionspendul/Drivenoscillations.m}}
+
+\lstinputlisting[
+language=Matlab,
+caption={Experimental phase-angle analysis},
+label={lst:phase-angle}
+]{\detokenize{../Målinger til svingningsprojektet/Torsionspendul/Phaseangle.m}}
 
 \lstinputlisting[
 language=Matlab,
