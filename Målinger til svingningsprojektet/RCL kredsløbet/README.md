@@ -30,24 +30,21 @@ without a theoretical overlay. Each grouped transient PDF overlays all
 measured capacitor-voltage traces and theoretical fits for that damping regime
 on the same axes. Colors distinguish resistances, solid lines show measured
 data, dashed lines show fits, and the legend reports fit statistics. The
-forced-response plots use the channel marked `Relative: yes` directly as
-the measured transfer ratio. The R = 10 Ohm plot compares this with the
-capacitor-output particular solution. The measurement labelled R = 1000 Ohm
-uses the analytical inductor-output transfer function because the measured
-channel is the voltage across the inductor. Its nominal-resistance curve is
-shown alongside a diagnostic fit that adjusts the effective resistance for
-the magnitude response; this fitted value is not treated as the physical
-resistance. The selected CSV marks Channel 1 as relative and Channel 2 as
-absolute, while similarly named exports may reverse those flags. The CSVs do
-not identify whether absolute magnitudes are peak or RMS, so no peak/RMS
-conversion is applied. The
-`15_bode_magnitude_R1000_inductor_model_check.pdf` and
-`16_phase_response_R1000_inductor_model_check.pdf` plots apply the
-inductor-output model to the alternate Channel 1 export. The magnitude fit
-gives an effective resistance of about 33.95 Ohm and the corresponding phase
-RMSE is 15.67 degrees. That export has Channel 1 absolute and Channel 2
-relative; inverting the latter reconstructs the same Channel 1/Channel 2
-response, so it is not an independent capacitor-voltage measurement. The PDF
+forced-response plots use the channel marked `Relative: yes` to identify the
+measured transfer ratio. The R = 10 Ohm plot compares it directly with the
+capacitor-output particular solution. The R = 1000 Ohm export measures the
+inductor voltage rather than the capacitor voltage. The report plots infer
+the capacitor transfer from the inductor transfer using
+`H_C = -H_L/(omega^2 L C)`, then compare both magnitude and phase with the
+capacitor-output model. The resulting 33.95 Ohm fit is an effective fit
+parameter, not the physical resistance. The
+`15_bode_magnitude_R1000_capacitor_model_diagnostic.pdf` and
+`16_phase_response_R1000_capacitor_model_diagnostic.pdf` plots repeat this
+comparison for the alternate Channel 1 export. That export has Channel 1
+absolute and Channel 2 relative; inverting the latter reconstructs the same
+transfer, so the inferred capacitor response is not an independent
+capacitor-voltage measurement. The CSVs do not identify whether absolute
+magnitudes are peak or RMS, so no peak/RMS conversion is applied. The PDF
 names and `plots/` paths match the references in the LaTeX and Typst reports.
 
 The component scripts can still be run on their own for inspection or
@@ -58,10 +55,10 @@ one-off analyses:
 - `Plot_RCL_NetworkAnalyzer_Theory.m` generates supplementary network-analyzer
   comparisons for R = 10 and 0 Ohm.
 - `RCLMethod2Figures.m` generates the report figures, including the forced
-  responses: R = 10 Ohm capacitor-output plots, R = 1000 Ohm inductor-output
-  plots, and the R = 1000 Ohm capacitor-model diagnostic. The diagnostic fits
-  the Channel 1 transfer data; it does not treat the alternate export as a
-  separate capacitor measurement.
+  responses: R = 10 Ohm capacitor-output plots and R = 1000 Ohm capacitor
+  response plots inferred from the measured inductor voltage. The diagnostic
+  uses the alternate Channel 1 export; it is not a separate capacitor
+  measurement.
 - `Plot_all_RCL_CSV.m` plots all CSV measurements and overlays a theoretical
   response when the circuit values can be identified from the filename.
 - `Plot_all_RCL_CSV_Without_Theory.m` plots all CSV measurements without theory.

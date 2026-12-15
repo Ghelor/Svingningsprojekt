@@ -691,15 +691,6 @@ magnitude = 1 ./ hypot(denominatorReal, denominatorImaginary);
 phase = -atan2d(denominatorImaginary, denominatorReal);
 end
 
-function [magnitude, phase] = inductorOutputResponse( ...
-    omega, resistance, inductance, capacitance)
-denominatorReal = 1 - omega.^2*inductance*capacitance;
-denominatorImaginary = omega*resistance*capacitance;
-magnitude = omega.^2*inductance*capacitance ./ ...
-    hypot(denominatorReal, denominatorImaginary);
-phase = atan2d(denominatorImaginary, -denominatorReal);
-end
-
 function [magnitude, phase] = inductorToCapacitorTransfer( ...
     omega, magnitude, phase, inductance, capacitance)
 % For an ideal series L and C, H_C/H_L = -1/(omega^2 L C).

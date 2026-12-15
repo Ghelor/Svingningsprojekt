@@ -380,13 +380,13 @@ to see whether the peak magnitude disappears when the damping ratio is above
             \(\displaystyle V_C(t)=V_{C,h}(t)+
             |A_C(\omega)|\cos(\omega t+\arg A_C(\omega))\) \\
               Magnitude error &
-            \(R^2=0.960,\ \mathrm{NRMSE}=5.50\%\) \\
+            \(R^2=0.965,\ \mathrm{NRMSE}=5.97\%\) \\
             Phase error &
             \(\mathrm{RMSE}=15.67^\circ\) \\
         \bottomrule
     \end{tabular}
-    \caption{Measured-resistance model parameters for the
-    \(1000\,\Omega\) capacitor-output measurement.}
+    \caption{Model parameters for the \(1000\,\Omega\) capacitor-output
+    response inferred from the inductor-voltage measurement.}
     \label{tab:forced-response-theoretical-r1000}
 \end{table}
 \begin{figure}[H]
@@ -394,50 +394,28 @@ to see whether the peak magnitude disappears when the damping ratio is above
     \begin{subfigure}[t]{0.49\linewidth}
         \centering
         \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_measured_resistance.pdf}
-        \caption{Measured magnitude with the analytical particular solution.
+        \caption{Inferred capacitor magnitude with the analytical model.
         The vertical line marks \(f_n\).}
         \label{fig:forced-response-r1000-magnitude}
     \end{subfigure}\hfill
     \begin{subfigure}[t]{0.49\linewidth}
         \centering
         \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_measured_resistance.pdf}
-        \caption{Measured phase with the analytical particular solution.
+        \caption{Inferred capacitor phase with the analytical model.
         The vertical line marks \(f_n\).}
         \label{fig:forced-response-r1000-phase}
     \end{subfigure}
-    \caption{Bode analysis of the overdamped \(R=1000\,\Omega\) response.
-    The analytical model using \(R=1000\,\Omega\) has \(R^2=-1.682\) and
-    \ensuremath{\mathrm{NRMSE}=45.27\%} for the magnitude response and
-    \ensuremath{\mathrm{RMSE}=55.54^\circ} for the phase response.}
+    \caption{Capacitor-output Bode response inferred from the inductor-voltage
+    measurement for \(R=1000\,\Omega\). The nominal model has \(R^2=-1.034\)
+    and \ensuremath{\mathrm{NRMSE}=45.35\%} for magnitude and
+    \ensuremath{\mathrm{RMSE}=55.54^\circ} for phase. The fit gives
+    \(R_{\mathrm{fit}}=33.95\,\Omega\), \(R^2=0.965\), and
+    \ensuremath{\mathrm{NRMSE}=5.97\%}; its phase
+    \ensuremath{\mathrm{RMSE}=15.67^\circ}.}
     \label{fig:forced-response-r1000}
 \end{figure}
-For this measurement, we see that their is something wrong with the data, since the measured magnitude response still have a very high peak, even though the damping ratio are well above the threshold at \(\zeta=1/\sqrt{2}\), on the fitted model the magnitude response fits greater with a \(33,9 \Omega\) resistance.
+For this measurement, we see that there is something wrong with the data, since the measured magnitude response still have a very high peak, even though the damping ratio are well above the threshold at \(\zeta=1/\sqrt{2}\), on the fitted model the magnitude response fits greater with a \(33,9 \Omega\) resistance.
 
-\begin{figure}[H]
-    \centering
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_inductor_model_check.pdf}
-        \caption{Alternate Channel 1 magnitude with the inductor-output model.}
-        \label{fig:forced-response-r1000-inductor-magnitude}
-    \end{subfigure}\hfill
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_inductor_model_check.pdf}
-        \caption{Alternate Channel 1 phase with the inductor-output model.}
-        \label{fig:forced-response-r1000-inductor-phase}
-    \end{subfigure}
-    \caption{Inductor-output model comparison for the alternate Channel 1
-    export. The nominal \(R=1000\,\Omega\) model has \(R^2=-1.682\) and
-    \ensuremath{\mathrm{NRMSE}=45.27\%} for magnitude and
-    \ensuremath{\mathrm{RMSE}=55.54^\circ} for phase. The magnitude fit gives
-    \(R_{\mathrm{fit}}=33.95\,\Omega\), \(R^2=0.960\), and
-    \ensuremath{\mathrm{NRMSE}=5.50\%}; at this fitted resistance, the phase
-    \ensuremath{\mathrm{RMSE}=15.67^\circ}. This alternate export reverses
-    the channel ratio and is not an independent capacitor-voltage
-    measurement.}
-    \label{fig:forced-response-r1000-inductor-check}
-\end{figure}
 
 \subsection{Measured frequency sweep}
 
