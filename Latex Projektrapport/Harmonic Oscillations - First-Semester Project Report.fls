@@ -666,23 +666,23 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Bold-tlf-t1.tfm
 INPUT c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf-pc.enc
 INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Bold-tlf-t1.tfm
 INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/tex-gyre/ts1-qtmr.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Italic-tlf-t1.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc
 INPUT ./Harmonic Oscillations - First-Semester Project Report.toc
 INPUT ./Harmonic Oscillations - First-Semester Project Report.toc
 INPUT Harmonic Oscillations - First-Semester Project Report.toc
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Italic-tlf-t1.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc
 OUTPUT Harmonic Oscillations - First-Semester Project Report.toc
 INPUT ./kapitler/01_indledning.tex
 INPUT ./kapitler/01_indledning.tex
 INPUT ./kapitler/01_indledning.tex
 INPUT ./kapitler/01_indledning.tex
 INPUT kapitler/01_indledning.tex
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Bold-tlf-t1.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-t1.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1.tfm
@@ -904,16 +904,6 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/stxscr.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/vf/public/newtx/ntx-Regular-tlf-ot1.vf
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/txmiaX.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/newtx/ntx-Regular-tlf-ot1r.tfm
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_inductor_model_check.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_inductor_model_check.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_inductor_model_check.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_inductor_model_check.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_inductor_model_check.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_inductor_model_check.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_inductor_model_check.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_inductor_model_check.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_inductor_model_check.pdf
-INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_inductor_model_check.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz_R10_measured.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz_R10_measured.pdf
 INPUT ../Målinger til svingningsprojektet/RCL kredsløbet/plots/rcl_sweep_10kHz_R10_measured.pdf

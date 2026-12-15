@@ -1,20 +1,19 @@
 \babel@toc {english}{}\relax 
-\contentsline {figure}{\numberline {3.1}{\ignorespaces Graph showing the behavior of the damped harmonic oscillation for each damping ratio\footcite {encyclopedia_harmonic_response}}}{5}{figure.caption.1}%
-\contentsline {figure}{\numberline {3.2}{\ignorespaces Graphical definition of phaseangle}}{6}{figure.caption.3}%
-\contentsline {figure}{\numberline {3.3}{\ignorespaces Schematic of the torsion pendulum and the torques acting on the disc.}}{7}{figure.caption.4}%
-\contentsline {figure}{\numberline {3.4}{\ignorespaces https://www.electronics-tutorials.ws/accircuits/series-circuit.html}}{9}{figure.caption.5}%
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Experimental setup of the torsion pendulum.}}{11}{figure.caption.6}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces Curve fit of the experimental free oscillations.}}{14}{figure.caption.9}%
-\contentsline {figure}{\numberline {4.3}{\ignorespaces Angular velocity measured using PASCO.}}{16}{figure.caption.11}%
-\contentsline {figure}{\numberline {4.4}{\ignorespaces Combined amplitude response and theoretical curves.}}{17}{figure.caption.13}%
-\contentsline {figure}{\numberline {4.5}{\ignorespaces Combined phase response and theoretical curves.}}{18}{figure.caption.15}%
-\contentsline {figure}{\numberline {5.1}{\ignorespaces Overview of the Digilent measurement unit and RCL circuit board.}}{19}{figure.caption.16}%
-\contentsline {figure}{\numberline {5.2}{\ignorespaces Closer view of the RCL circuit board and measurement unit.}}{19}{figure.caption.16}%
-\contentsline {figure}{\numberline {5.3}{\ignorespaces Close-up of the circuit-board connections and attached component.}}{19}{figure.caption.16}%
-\contentsline {figure}{\numberline {5.4}{\ignorespaces Underdamped transient responses for \(R=10\,\Omega \) and \(R=100\,\Omega \), with measured and theoretical responses shown together.}}{20}{figure.caption.19}%
-\contentsline {figure}{\numberline {5.5}{\ignorespaces Measured and theoretical transient responses near critical damping for \(R=130\,\Omega \) and \(R=136.8\,\Omega \).}}{21}{figure.caption.21}%
-\contentsline {figure}{\numberline {5.6}{\ignorespaces Overdamped transient responses for \(R=150\,\Omega \), \(R=200\,\Omega \), and \(R=1000\,\Omega \), with measured and theoretical responses shown together.}}{21}{figure.caption.23}%
-\contentsline {figure}{\numberline {5.7}{\ignorespaces Bode analysis for the \(R=10\,\Omega \) forced response. The analytical model using \(R=10\,\Omega \) has \(R^2=-1.219\) and \ensuremath {\mathrm {NRMSE}=44.35\%} for the magnitude response. For the phase response, the same model has \(R^2=0.899\) and \ensuremath {\mathrm {NRMSE}=13.30\%}.}}{23}{figure.caption.25}%
-\contentsline {figure}{\numberline {5.8}{\ignorespaces Bode analysis of the overdamped \(R=1000\,\Omega \) response. The analytical model using \(R=1000\,\Omega \) has \(R^2=-1.682\) and \ensuremath {\mathrm {NRMSE}=45.27\%} for the magnitude response and \ensuremath {\mathrm {RMSE}=55.54^\circ } for the phase response.}}{24}{figure.caption.27}%
-\contentsline {figure}{\numberline {5.9}{\ignorespaces Inductor-output model comparison for the alternate Channel 1 export. The nominal \(R=1000\,\Omega \) model has \(R^2=-1.682\) and \ensuremath {\mathrm {NRMSE}=45.27\%} for magnitude and \ensuremath {\mathrm {RMSE}=55.54^\circ } for phase. The magnitude fit gives \(R_{\mathrm {fit}}=33.95\,\Omega \), \(R^2=0.960\), and \ensuremath {\mathrm {NRMSE}=5.50\%}; at this fitted resistance, the phase \ensuremath {\mathrm {RMSE}=15.67^\circ }. This alternate export reverses the channel ratio and is not an independent capacitor-voltage measurement.}}{25}{figure.caption.28}%
-\contentsline {figure}{\numberline {5.10}{\ignorespaces Measured frequency sweep up to 10\,kHz of the \(R=10\,\Omega \) RCL circuit. The vertical lines mark the theoretical natural frequency \(f_n\) and peak frequency \ensuremath {f_{\mathrm {peak}}}.}}{25}{figure.caption.29}%
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Graph showing the behavior of the damped harmonic oscillation for each damping ratio\footcite {encyclopedia_harmonic_response}}}{5}{figure.caption.1}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Graphical definition of phaseangle}}{6}{figure.caption.3}%
+\contentsline {figure}{\numberline {2.3}{\ignorespaces Schematic of the torsion pendulum and the torques acting on the disc.}}{7}{figure.caption.4}%
+\contentsline {figure}{\numberline {2.4}{\ignorespaces https://www.electronics-tutorials.ws/accircuits/series-circuit.html}}{9}{figure.caption.5}%
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Experimental setup of the torsion pendulum.}}{11}{figure.caption.6}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Curve fit of the experimental free oscillations.}}{14}{figure.caption.9}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Angular velocity measured using PASCO.}}{16}{figure.caption.11}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Combined amplitude response and theoretical curves.}}{17}{figure.caption.13}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Combined phase response and theoretical curves.}}{18}{figure.caption.15}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Overview of the Digilent measurement unit and RCL circuit board.}}{19}{figure.caption.16}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Closer view of the RCL circuit board and measurement unit.}}{19}{figure.caption.16}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Close-up of the circuit-board connections and attached component.}}{19}{figure.caption.16}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Underdamped transient responses for \(R=10\,\Omega \) and \(R=100\,\Omega \), with measured and theoretical responses shown together.}}{20}{figure.caption.19}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Measured and theoretical transient responses near critical damping for \(R=130\,\Omega \) and \(R=136.8\,\Omega \).}}{21}{figure.caption.21}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Overdamped transient responses for \(R=150\,\Omega \), \(R=200\,\Omega \), and \(R=1000\,\Omega \), with measured and theoretical responses shown together.}}{21}{figure.caption.23}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Bode analysis for the \(R=10\,\Omega \) forced response. The analytical model using \(R=10\,\Omega \) has \(R^2=-1.219\) and \ensuremath {\mathrm {NRMSE}=44.35\%} for the magnitude response. For the phase response, the same model has \(R^2=0.899\) and \ensuremath {\mathrm {NRMSE}=13.30\%}.}}{23}{figure.caption.25}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Capacitor-output Bode response inferred from the inductor-voltage measurement for \(R=1000\,\Omega \). The nominal model has \(R^2=-1.034\) and \ensuremath {\mathrm {NRMSE}=45.35\%} for magnitude and \ensuremath {\mathrm {RMSE}=55.54^\circ } for phase. The fit gives \(R_{\mathrm {fit}}=33.95\,\Omega \), \(R^2=0.965\), and \ensuremath {\mathrm {NRMSE}=5.97\%}; its phase \ensuremath {\mathrm {RMSE}=15.67^\circ }.}}{24}{figure.caption.27}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Measured frequency sweep up to 10\,kHz of the \(R=10\,\Omega \) RCL circuit. The vertical lines mark the theoretical natural frequency \(f_n\) and peak frequency \ensuremath {f_{\mathrm {peak}}}.}}{25}{figure.caption.28}%
