@@ -239,16 +239,16 @@ At the natural frequency, the impedance magnitude is equal to \(R\). For
 \(L=4.7\,\mathrm{mH}\), the natural frequency is
 \(f_n=2321.51\,\mathrm{Hz}\).
 
-When solving for the peak frequency, we get
+When solving for the resonance peak frequency, we get
 \begin{equation}
     \frac{\mathrm{d}|A|}{\mathrm{d}\omega}=0.
 \end{equation}
 The peak frequency is therefore
 \begin{equation}
-    \omega_{\mathrm{peak}}
+    \omega_{\mathrm{r}}
     =\omega_0\sqrt{1-2\zeta^2},
     \qquad
-    f_{\mathrm{peak}}
+    f_{\mathrm{r}}
     =\frac{\omega_0}{2\pi}\sqrt{1-2\zeta^2},
     \qquad \zeta<\frac{1}{\sqrt{2}}.
 \end{equation}
@@ -257,7 +257,7 @@ The forced-response voltage is
 \(V_C(t)=|A(\omega)|\cos(\omega t+\varphi)\). In a Bode analysis, the
 phase is
 \begin{equation}
-    \varphi=\operatorname{atan2}\left(
+    \varphi=-\operatorname{atan2}\left(
     2\zeta\omega_0\omega,\omega_0^2-\omega^2\right).
 \end{equation}
 
@@ -270,7 +270,7 @@ For the first measurement, we tried to measure and compare the inhomogeneous wav
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{@{}lp{11.2cm}@{}}
+    \begin{tabular}{@{}lp{10.5cm}@{}}
         \toprule
             Quantity & Value \\
         \midrule
@@ -290,10 +290,12 @@ For the first measurement, we tried to measure and compare the inhomogeneous wav
             \(\displaystyle V_C(t,\omega)=
             |A(\omega)|\cos(\omega t+\varphi)\) \\
             Underdamped parameters &
-            \ensuremath{\displaystyle \alpha=\frac{R}{2L}=1063.83\,
-            \mathrm{rad/s},\quad
-            \omega_d=\sqrt{\omega_0^2-\alpha^2}
-            =14547.65\,\mathrm{rad/s}} \\
+            \ensuremath{\displaystyle
+            \begin{aligned}
+            \alpha &= \frac{R}{2L}=1063.83\,\mathrm{rad/s}\\
+            \omega_d &= \sqrt{\omega_0^2-\alpha^2}
+            =14547.65\,\mathrm{rad/s}
+            \end{aligned}} \\
             Homogeneous solution &
             \(\displaystyle V_{C,h}(t)=e^{-\alpha t}
             \left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)\) \\
@@ -342,7 +344,7 @@ to see whether the peak magnitude disappears when the damping ratio is above
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{@{}lp{11.2cm}@{}}
+    \begin{tabular}{@{}lp{10.5cm}@{}}
         \toprule
             Quantity & Value \\
         \midrule
@@ -350,7 +352,8 @@ to see whether the peak magnitude disappears when the damping ratio is above
             Natural frequency \(f_n\) & \(2321.51\,\mathrm{Hz}\) \\
             Natural angular frequency \(\omega_0\) &
             \(14586.50\,\mathrm{rad\,s^{-1}}\) \\
-            Measured resistance & \(R=1000\,\Omega\) \\
+            Measured resistance &
+            \(R=1000\,\Omega,\ R_{\mathrm{fit}}=33.95\,\Omega\) \\
             Component values & \(L=4.7\,\mathrm{mH}\),
             \(C=1\,\mathrm{\mu F}\) \\
             Damping ratio & \(\zeta=7.293\) \\
@@ -363,11 +366,13 @@ to see whether the peak magnitude disappears when the damping ratio is above
             \(\displaystyle V_C(t,\omega)=
             |A_C(\omega)|\cos(\omega t+\arg A_C(\omega))\) \\
             Overdamped parameters &
-            \ensuremath{\displaystyle \alpha=\frac{R}{2L}=106382.98\,
-            \mathrm{rad/s},\quad
-            \beta=\sqrt{\alpha^2-\omega_0^2}
-            =105378.24\,\mathrm{rad/s},\quad
-            r_{1,2}=-\alpha\pm\beta} \\
+            \ensuremath{\displaystyle
+            \begin{aligned}
+            \alpha &= \frac{R}{2L}=106382.98\,\mathrm{rad/s}\\
+            \beta &= \sqrt{\alpha^2-\omega_0^2}
+            =105378.24\,\mathrm{rad/s}\\
+            r_{1,2} &= -\alpha\pm\beta
+            \end{aligned}} \\
             Homogeneous solution &
             \(\displaystyle V_{C,h}(t)=
             A e^{r_1t}+B e^{r_2t}\) \\
@@ -375,9 +380,9 @@ to see whether the peak magnitude disappears when the damping ratio is above
             \(\displaystyle V_C(t)=V_{C,h}(t)+
             |A_C(\omega)|\cos(\omega t+\arg A_C(\omega))\) \\
               Magnitude error &
-            \(R^2=-1.682,\ \mathrm{NRMSE}=45.27\%\) \\
+            \(R^2=0.960,\ \mathrm{NRMSE}=5.50\%\) \\
             Phase error &
-            \(\mathrm{RMSE}=55.54^\circ\) \\
+            \(\mathrm{RMSE}=15.67^\circ\) \\
         \bottomrule
     \end{tabular}
     \caption{Measured-resistance model parameters for the
@@ -408,7 +413,31 @@ to see whether the peak magnitude disappears when the damping ratio is above
 \end{figure}
 For this measurement, we see that their is something wrong with the data, since the measured magnitude response still have a very high peak, even though the damping ratio are well above the threshold at \(\zeta=1/\sqrt{2}\), on the fitted model the magnitude response fits greater with a \(33,9 \Omega\) resistance.
 
-
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/15_bode_magnitude_R1000_inductor_model_check.pdf}
+        \caption{Alternate Channel 1 magnitude with the inductor-output model.}
+        \label{fig:forced-response-r1000-inductor-magnitude}
+    \end{subfigure}\hfill
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{../Målinger til svingningsprojektet/RCL kredsløbet/plots/16_phase_response_R1000_inductor_model_check.pdf}
+        \caption{Alternate Channel 1 phase with the inductor-output model.}
+        \label{fig:forced-response-r1000-inductor-phase}
+    \end{subfigure}
+    \caption{Inductor-output model comparison for the alternate Channel 1
+    export. The nominal \(R=1000\,\Omega\) model has \(R^2=-1.682\) and
+    \ensuremath{\mathrm{NRMSE}=45.27\%} for magnitude and
+    \ensuremath{\mathrm{RMSE}=55.54^\circ} for phase. The magnitude fit gives
+    \(R_{\mathrm{fit}}=33.95\,\Omega\), \(R^2=0.960\), and
+    \ensuremath{\mathrm{NRMSE}=5.50\%}; at this fitted resistance, the phase
+    \ensuremath{\mathrm{RMSE}=15.67^\circ}. This alternate export reverses
+    the channel ratio and is not an independent capacitor-voltage
+    measurement.}
+    \label{fig:forced-response-r1000-inductor-check}
+\end{figure}
 
 \subsection{Measured frequency sweep}
 

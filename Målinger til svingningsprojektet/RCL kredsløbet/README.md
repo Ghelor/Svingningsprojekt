@@ -41,13 +41,14 @@ resistance. The selected CSV marks Channel 1 as relative and Channel 2 as
 absolute, while similarly named exports may reverse those flags. The CSVs do
 not identify whether absolute magnitudes are peak or RMS, so no peak/RMS
 conversion is applied. The
-`15_bode_magnitude_R1000_capacitor_model_diagnostic.pdf` and
-`16_phase_response_R1000_capacitor_model_diagnostic.pdf` plots apply the
-capacitor-output model to the alternate Channel 1 export for comparison. That
-export has Channel 1 absolute and Channel 2 relative; inverting the latter
-reconstructs the same Channel 1/Channel 2 response, so it is not an independent
-capacitor-voltage measurement. The PDF names and
-`plots/` paths match the references in the LaTeX and Typst reports.
+`15_bode_magnitude_R1000_inductor_model_check.pdf` and
+`16_phase_response_R1000_inductor_model_check.pdf` plots apply the
+inductor-output model to the alternate Channel 1 export. The magnitude fit
+gives an effective resistance of about 33.95 Ohm and the corresponding phase
+RMSE is 15.67 degrees. That export has Channel 1 absolute and Channel 2
+relative; inverting the latter reconstructs the same Channel 1/Channel 2
+response, so it is not an independent capacitor-voltage measurement. The PDF
+names and `plots/` paths match the references in the LaTeX and Typst reports.
 
 The component scripts can still be run on their own for inspection or
 one-off analyses:

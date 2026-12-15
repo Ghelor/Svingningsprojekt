@@ -35,7 +35,7 @@ setting Equation~\eqref{eq:generalsecond} equal to zero. The solution to a secon
 Then determine the
 roots of the second-order polynomial associated with
 Equation
-By insterting the solution in~\eqref{eq:generalsecond}. We get
+By inserting the solution in~\eqref{eq:generalsecond}. We get
 
 \begin{equation}
 	\begin{gathered}
@@ -46,14 +46,16 @@ By insterting the solution in~\eqref{eq:generalsecond}. We get
 \end{equation}
 
 To find the solution, one must find the roots, which can be found using the quadratic formula:
-\[
-    r=\frac{-2\zeta\omega_0\pm
+\begin{equation}
+	 r=\frac{-2\zeta\omega_0\pm
     \sqrt{\left(2\zeta\omega_0\right)^2-4\omega_0^2}}{2}
-\]
+\end{equation}
 Using the product rule of square roots, and factoring \(\omega_0\), we get
-\[
-    r=\omega_0\left(-\zeta\pm\sqrt{\zeta^2-1}\right)
-\]
+
+\begin{equation}
+	r=\omega_0\left(-\zeta\pm\sqrt{\zeta^2-1}\right)
+	\label{eq:andengrads}
+\end{equation}
 
 \subsection{Damped Oscillation}
 The motion of a damped system can be classified into three types of
@@ -61,7 +63,7 @@ oscillation, depending on the system's damping\footcite{electrical_engineering_t
 by the roots of the characteristic equation and the values of the
 parameters\footcite{physicsbootcamp_damping_resistance}:
 \begin{equation}
-	\alpha = \omega_0*\zeta
+	\alpha = \omega_0 \cdot \zeta
 \end{equation}
 
 and
@@ -77,12 +79,12 @@ ratio of:
 	\zeta=\frac{\alpha}{\omega_0}<1
 \end{equation}
 Under these conditions, the general solution to the homogeneous equation is
-given by the complex-conjugate roots of Equation~\eqref{eq:Andengrads}:
+given by the complex-conjugate roots of Equation~\eqref{eq:andengrads}:
 \begin{equation}
 	V_c(t)=e^{-\alpha t}\left(A\cos(\omega_d t)+B\sin(\omega_d t)\right)
 \end{equation}
-where \(\omega_d = \sqrt{\omega_0 ^2 - \alpha^2}\)
-\footcite{halliday_damped_rlc}.
+where:\footcite{halliday_damped_rlc} \(\omega_d = \sqrt{\omega_0 ^2 - \alpha^2}\)
+
 The oscillation envelope decays with time constant
 \(\tau_{\mathrm d}=1/\alpha=2L/R\), since
 \(e^{-\alpha t}=e^{-t/\tau_{\mathrm d}}\). Here \(t\) is elapsed time,
@@ -165,15 +167,15 @@ We define the amplitude and phase shift as
 \end{equation}
 and
 \begin{equation}
-	\varphi=\arg(Z_0)=\tan^{-1}\left(
-	\frac{2\zeta\omega_0\omega}{\omega_0^2-\omega^2}
+	\varphi=\arg(Z_0)=-\operatorname{atan2}\left(
+	2\zeta\omega_0\omega,\omega_0^2-\omega^2
 	\right).
 \end{equation}
 The real particular solution is therefore
 \begin{equation}
 	z_{\mathrm{p}}(t)=|Z_0|\cos(\omega t+\varphi).
 \end{equation}
-Below are two graphs representing the amplitude and phase-angle as a function of the driving frequency, where the 
+Below are two graphs representing the amplitude and phase-angle as a function of the driving frequency, where the value of \(\zeta\) corresponds to different damping ratios.
 \begin{figure}[H]
 	\centering
 	\begin{subfigure}[t]{0.5\linewidth}
@@ -193,7 +195,7 @@ Below are two graphs representing the amplitude and phase-angle as a function of
 	\label{fig:damping-response}
 \end{figure}
 
-As can be seen in Figure~\ref{fig:theoretical-amplitude}, there is a single point where the amplitude is at its maximum. The corresponding frequency is the resonance frequency, \(\omega_r\). We can easily derive a formula for \(\omega_r\) by differentiating the equation for the amplitude with reference to \(\omega\), and setting it equal to zero. We can simplify by only differentiating the denominator, since the numerator is a constant. We get
+As seen on Figure~\ref{fig:theoretical-amplitude}, there is a single point where the amplitude is at its maximum. The corresponding frequency is the resonance frequency, \(\omega_r\). We can easily derive a formula for \(\omega_r\) by differentiating the equation for the amplitude with reference to \(\omega\), and setting it equal to zero. We can simplify by only differentiating the denominator, since the numerator is a constant. We get
 \begin{equation}
     \frac{d}{d\omega}\left((\omega_0^2-\omega^2)^2+(2\zeta\omega_0\omega)^2\right)=0
 \end{equation}
@@ -203,7 +205,7 @@ When evaluating the equation, we get
 \end{equation}
 This is our formula for the resonance frequency. 
 
-Please note, if \(\zeta<1/\sqrt{2}\), there will be no real solution. This also means that there exists no resonance frequency unless the system is significantly underdamped. 
+Please note, if \(\zeta>1/\sqrt{2}\), there will be no real solution. This also means that there exists no resonance frequency unless the system is significantly underdamped.
 This is the reason why in Figure~\ref{fig:theoretical-amplitude}, the resonance frequency decreases, as the damping decreases, eventually disappearing by \(\zeta\) = 0.8. 
 Therefore, one is able to have an underdamped system without a real resonance frequency. 
 
@@ -348,7 +350,7 @@ we know that all previous equations, such as for the amplitude, phaseangle and r
 
 \section{Electrical Harmonic Oscillation in an RCL Circuit}
 
-An RCL circuit consists of three components, as shown in
+A series RCL circuit consists of three components, as shown in
 Figure~     \ref{fig:screenshot002}:
 \begin{figure} [H]
 	\centering
@@ -360,7 +362,7 @@ Figure~     \ref{fig:screenshot002}:
 
 \begin{itemize}
     \item a resistor;
-    \item an inductor; and
+    \item an inductor; 
     \item a capacitor.
 \end{itemize}
 
@@ -431,30 +433,31 @@ Making this substitution and dividing by \(LC\) gives:
 \end{equation}
 Let
 
+
 \[
-\omega_0=\frac{1}{\sqrt{LC}},
+	\omega_0=\frac{1}{\sqrt{LC}},
 \qquad
-\zeta=\frac{R\sqrt{LC}}{2L},
+\zeta=\frac{R}{2} \sqrt{ \frac{C}{L}},
 \qquad
 f=\frac{1}{LC}V_{\mathrm{S}}.
 \]
 
 Then we can rearrange the equation to
 
-\[
-\frac{d^2V_c}{dt^2}
+\begin{equation}
+	\frac{d^2V_c}{dt^2}
 +
 2\zeta\omega_0\frac{dV_c}{dt}
 +
 \omega_0^2V_c
 =
 f.
-\]
+\end{equation}
 
-Thereby, the RLC circuit can also be described by the standard form. Just
+Thereby, the RCL circuit can also be described by the standard form. Just
 like the mechanical system, all solutions and derivations stemming
 therefrom also apply here.
-
+\newpage
 
 %This gives an inhomogeneous second-order differential equation. The
 %corresponding homogeneous characteristic equation is:
